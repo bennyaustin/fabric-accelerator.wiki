@@ -1,5 +1,7 @@
 Welcome to the fabric-accelerator wiki!
 
+The Fabric Accelerator uses a medallion architecture. The medallion layers can be configured as files, a lakehouse, or a data warehouse, allowing for seamless switching through configuration. In this setup, the bronze layer consists of files, the silver layer is a lakehouse, and the gold layer is a data warehouse.
+
 * [Set‐up](https://github.com/bennyaustin/fabric-accelerator/wiki/01-Set%E2%80%90up)
 * [Architecture](https://github.com/bennyaustin/fabric-accelerator/wiki/02-Architecture)
 * [Metadata‐driven Orchestration](https://github.com/bennyaustin/fabric-accelerator/wiki/03-Metadata%E2%80%90driven-Orchestration)
