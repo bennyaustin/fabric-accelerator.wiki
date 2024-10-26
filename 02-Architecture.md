@@ -1,7 +1,9 @@
+# Architecture 
 The Fabric Accelerator uses a medallion architecture. The medallion layers can be configured as files, a lakehouse, or a data warehouse, allowing for seamless switching through configuration. In this setup, the bronze layer consists of files, the silver layer is a lakehouse, and the gold layer is a data warehouse.
 
 ![Architecture Diagram](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/Architecture.png)
 
+# Dataflow and Components
 1. Data Factory pipelines ingest data from both cloud and on-premises sources into the data platform, with on-premises sources requiring an [OPDG](https://learn.microsoft.com/en-us/fabric/data-factory/how-to-access-on-premises-data). 
 2. Data lands in the bronze layer as files, preferably in parquet format, without any transformation. 
 3. Spark notebooks then transform the raw data in the bronze layer into curated data in the silver layer as Lakehouse tables. In the silver layer, data is cleansed, flattened, and standardized while maintaining its grain, and can be transformed one-to-one or one-to-many Lakehouse table(s).
