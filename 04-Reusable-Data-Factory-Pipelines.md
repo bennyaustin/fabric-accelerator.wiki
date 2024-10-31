@@ -9,7 +9,7 @@ File Ingestion Pipelines
 A generic pipeline to ingest data from a file dropped in OneLake. Planned for future release
 
 API Ingestion Pipelines
-A generic pipeline to ingest data from REST APIs. Planned for future release
+A generic pipeline to ingest data from REST APIs lading data as JSON in OneLake bronze layer. Planned for future release
 
 Transformation Pipelines
 Level 1 Transformation Pipelines
