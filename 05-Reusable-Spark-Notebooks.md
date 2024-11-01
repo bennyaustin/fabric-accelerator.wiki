@@ -30,7 +30,7 @@ Supported functions include:
 Supported functions include:
 - **getBearerToken**: Returns a bearer token for service principal Entra authentication.
 
-### Optimize Delta Lake Tables
+# Optimize Delta Lake Tables
 [This notebook](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/Optimize%20Delta%20Lake%20Tables.Notebook) iterates through all tables in the Lakehouse and runs OPTIMIZE and VACUUM commands. It is recommended to schedule this notebook weekly to keep your Lakehouses healthy and performing optimally by addressing the problem of small files and removing unused historical versions.
 
 # L1Transform-Generic-Fabric
