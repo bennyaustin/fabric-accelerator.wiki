@@ -34,4 +34,7 @@ Supported functions include:
 [This notebook](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/Optimize%20Delta%20Lake%20Tables.Notebook) iterates through all tables in the Lakehouse and runs OPTIMIZE and VACUUM commands. It is recommended to schedule this notebook weekly to keep your Lakehouses healthy and performing optimally by addressing the problem of small files and removing unused historical versions.
 
 ### L1Transform-Generic-Fabric
-[This notebook](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/L1Transform-Generic-Fabric.Notebook) exemplifies a typical Level 1 Transformation. It calls functions from the CommonTransforms notebook to cleanse, enrich, and curate raw data from the OneLake bronze layer. It then calls functions from the DeltaLakeFunctions notebook to insert, update, or upsert data into the Lakehouse in the OneLake silver layer. The number of rows impacted is returned to the calling pipeline.
+[This notebook](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/L1Transform-Generic-Fabric.Notebook) exemplifies a typical Level 1 Transformation. 
+* It calls functions from the CommonTransforms notebook to cleanse, enrich, and curate raw data from the OneLake bronze layer. 
+* It then calls functions from the DeltaLakeFunctions notebook to insert, update, or upsert data into the Lakehouse in the OneLake silver layer. 
+* The number of rows impacted is returned to the calling data factory pipeline.
