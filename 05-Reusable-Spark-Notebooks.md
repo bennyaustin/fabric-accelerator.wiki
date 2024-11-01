@@ -1,4 +1,4 @@
-This accelerator comes with pre-built Spark Notebooks that can be used as-is. Our overarching design principle is to write resuable code for data pattersn that are reapeatable. Examples of thsi could be upserts, Type 2 SCD, replacing empty values with defaults, time zone conversions 
+This accelerator comes with pre-built Spark Notebooks that can be called from data factor pipelines with minimal configuration updates. Our overarching design principle is to write resuable code for data pattersn that are reapeatable. Examples of thsi could be upserts, Type 2 SCD, replacing empty values with defaults, time zone conversions 
 
 # 1. CommonTransforms
 CommonTransforms is a Python class that uses PySpark to apply common transformations to a Spark dataframe. PySpark has built in capabilities to cleanse and enrich data at column level. This library extends PySpark capability from column to the dataframe scope. As a result, common actvities like trim and repacling empty with default values can be performed witha single function call for the dataframe instead of calling multiple functions for each column. It is adapted from https://github.com/bennyaustin/pyspark-utils/blob/main/CommonTransforms/README.md.
@@ -34,3 +34,7 @@ Supported functions
 This notebook iterates through all tables in lakehouse and run OPTIMIZE and VACCUM commands. Recommended to schedule this notebook weekly to keep your lakhouses healthy and performing at their best by addressing the problem of small files and removing unused historical versions.
 
 # 5. L1Transform-Generic-Fabric
+This notebook is an example of typical  Level 1 Transformation. 
+* It calls functions from commonTransforms notebook to cleanse, enrich and curate the raw data from brone layer of OneLake
+* Thens call functions from DeltaLakeFunctions notebook to Insert, Update or Upsert data to Lakehouse in Silver layer of OneLake.
+* Return the number of rows impacted back to the calling Pipeline
