@@ -15,8 +15,8 @@ Supported functions at the dataframe scope include:
 - **julian_to_calendar**: Converts a 5-digit or 7-digit Julian date to a calendar date.
 - **addLitCols**: Adds a set of literal value columns to the dataframe, passed as a dictionary parameter (e.g., adding audit columns to a dataframe).
 
-### DeltaLakeFunctions
-DeltaLakeFunctions is a collection of functions for common Lakehouse tasks, such as reading, writing, and upserting data to a Lakehouse table.
+# DeltaLakeFunctions
+[DeltaLakeFunctions](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/DeltaLakeFunctions%26%2332%3B.Notebook) is a collection of functions for common Lakehouse tasks, such as reading, writing, and upserting data to a Lakehouse table.
 
 Supported functions include:
 - **readFile**: Reads a data file from OneLake and returns it as a Spark dataframe.
