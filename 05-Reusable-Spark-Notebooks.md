@@ -22,10 +22,13 @@ Supported functions
 * readFile - Reads a data file from OneLake and returns as spark dataframe
 * insertDelta - Inserts a dataframe to Lakehouse table as append or overwrite. Creates a table with the schema of dataframe if the table doesn't already exist
 * upsertDelta - Inserts/Updates a dataframe to Lakehousetable. Inserts record if they don't exist, updates existing if the version is newer than existing
-* optimizeDelta() - implements the compaction of small files for Delta Tables and removes unused files beyond default retention period
-
+* optimizeDelta - implements the compaction of small files for Delta Tables and removes unused files beyond default retention period
 
 
 # 3. entra-functions
+entra-functions is a collection of functions for common Entra tasks like getting bearer token.
+Supported functions 
+* getBearerToken - returns a bearer token for a service principal Entra authentication
+
 # 4. Optimize Delta Lake Tables
 # 5. L1Transform-Generic-Fabric
