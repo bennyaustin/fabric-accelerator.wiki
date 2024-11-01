@@ -1,26 +1,22 @@
-The accelerator includes pre-built data factory pipelines for ingestion and transformation. These data factory pipelines can be readily deployed with configuration updates to ELT Framework metadata and connection strings.
+The accelerator features pre-built data factory pipelines for both ingestion and transformation. These pipelines can be easily deployed with updates to the ELT Framework metadata and connection strings.
 
-## Ingestion Pipelines - Source to Bronze
-Ingestion pipelines land the data as-is from source systems to OneLake bronze layer. The design thinking we would like to promote is to build generic data factory pipelines for a kind of data source that can be reused and scaled using metadata from ELT Framework.
+### Ingestion Pipelines - Source to Bronze
+Ingestion pipelines transfer data as-is from source systems to the OneLake bronze layer. Our design philosophy encourages the creation of generic data factory pipelines for various data sources, which can be reused and scaled using metadata from the ELT Framework.
 
-### SQL Server Ingestion Pipelines
-A generic pipeline that connects to a SQL Server and ingests data from tables, views and queries in either a full or delta load. The SQL Server instance can be in cloud or on-premise. Data is landed in bronze layer of OneLake as parquet files. The pipeline works with the metadata provided by ELT Framework that supplies the source queries for both full and increment load, file, folder and partition management of parquet files in OneLake bronze layer, creates the metadata required by subsequent transformation pipelines
+#### SQL Server Ingestion Pipelines
+This generic pipeline connects to a SQL Server and ingests data from tables, views, and queries, supporting both full and delta loads. The SQL Server instance can be either cloud-based or on-premise. Data is stored in the OneLake bronze layer as parquet files. The pipeline utilizes metadata from the ELT Framework to manage source queries for both full and incremental loads, as well as file, folder, and partition management of parquet files in the OneLake bronze layer. It also creates the necessary metadata for subsequent transformation pipelines.
 
-### File Ingestion Pipelines
-A generic pipeline to ingest data from a file dropped in OneLake or any HDFS compliant storage. Planned for future release
+#### File Ingestion Pipelines
+This generic pipeline ingests data from files dropped in OneLake or any HDFS-compliant storage. This feature is planned for a future release.
 
-### REST API Ingestion Pipelines
-A generic pipeline to ingest data from REST APIs landing data as JSON in OneLake bronze layer. Planned for future release
+#### REST API Ingestion Pipelines
+This generic pipeline ingests data from REST APIs, landing the data as JSON in the OneLake bronze layer. This feature is planned for a future release.
 
-## Transformation Pipelines
+### Transformation Pipelines
+Transformation pipelines process data from the OneLake bronze layer, cleansing, enriching, curating, and applying business rules to make the data available in the silver and gold layers of OneLake through Level 1 and Level 2 transformations, respectively.
 
-Transformation pipelines works on the data from OneLake bronze layer, cleanse, enrich, curate and apply business rules and makes the data available in silver and gold layers of OneLake through Level 1 and Level 1 transforms respectively.
+#### Level 1 Transformation Pipelines - Bronze to Silver
+Level 1 transformation pipelines are reusable data factory pipelines that take data from the OneLake bronze layer, cleanse, enrich, curate, and land it in the OneLake silver layer while maintaining data granularity. Only one instance of these pipelines is needed in your data platform. Spark notebooks handle the heavy-lifting data transformations and can be switched in and out of this pipeline using metadata from the ELT Framework. This accelerator includes pre-built spark notebooks that can be used with minimal configuration changes. You can also add new spark notebooks and orchestrate them through the ELT Framework configuration.
 
-### Level 1 Transformation Pipelines - Bronze to Silver
-
-Level 1 transformation pipelines are reusable data factory pipelines that takes data in bronze layer of OneLake as input then cleanse, enrich, curate and land the data in silver layer of onelake maintaining the granularity of the data. You only need one instance of these pipelines in your data platform. The spark notebooks do the heavy-lifting data transformations. The spark notebooks can be switched in and out of this pipeline when used with the metadata from ELT Framework, so you only ever need one instance of Level 1 Transformation pipelines for your data platform.
-This accelerator includes pre-built spark notebooks that you can readily use with minimum configuration changes. You can also add new spark notebooks and orchestrate them though the ELT Framework configuration.
-
-### Level 2 Transformation Pipelines - Silver to Gold
-
-Level 1 transformation pipelines are reusable data factory pipelines that takes data from silver and occasionally from bronze layer of OneLake as input then apply custom business rules to land the data in gold layer of onelake. The granularity of the original data is usually lost in this layer by application of business rules. Typical transformations in this layer are aggregation, consolidation, mash/merge data different source systems, snapshots and star schema. You only need one instance of these pipelines in your data platform. Either spark notebooks or stored procedures do the heavy-lifting business rules data transformations. The spark notebooks or stored procedures can be switched in and out of this pipeline when used with the metadata from ELT Framework, so you only ever need one instance of Level 2 Transformation pipelines for your data platform.
+#### Level 2 Transformation Pipelines - Silver to Gold
+Level 2 transformation pipelines are reusable data factory pipelines that take data from the OneLake silver layer, and occasionally from the bronze layer, and apply custom business rules to land the data in the OneLake gold layer. The original data granularity is usually lost in this layer due to the application of business rules. Typical transformations include aggregation, consolidation, merging data from different source systems, snapshots, and star schema. Only one instance of these pipelines is needed in your data platform. Either spark notebooks or stored procedures handle the heavy-lifting business rules data transformations and can be switched in and out of this pipeline using metadata from the ELT Framework.
