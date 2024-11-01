@@ -19,10 +19,10 @@ Supported functions at dataframe scope
 # 2. DeltaLakeFunctions 
 DeltaLakeFunctions is a collection of functions for common Lakehouse tasks like reading, writing and upserting data to Lakehouse table.
 Supported functions
-readFile - Reads a data file from OneLake and returns as spark dataframe
-insertDelta - Inserts a dataframe to Lakehouse table as append or overwrite. Creates a table with the schema of dataframe if the table doesn't already exist
-upsertDelta - Inserts/Updates a dataframe to Lakehousetable. Inserts record if they don't exist, updates existing if the version is newer than existing
-optimizeDelta() - implements the compaction of small files for Delta Tables and removes unused files beyond default retention period
+* readFile - Reads a data file from OneLake and returns as spark dataframe
+* insertDelta - Inserts a dataframe to Lakehouse table as append or overwrite. Creates a table with the schema of dataframe if the table doesn't already exist
+* upsertDelta - Inserts/Updates a dataframe to Lakehousetable. Inserts record if they don't exist, updates existing if the version is newer than existing
+* optimizeDelta() - implements the compaction of small files for Delta Tables and removes unused files beyond default retention period
 
 
 
