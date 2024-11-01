@@ -12,6 +12,8 @@ This generic pipeline ingests data from files dropped in OneLake or any HDFS-com
 ## REST API Ingestion Pipelines
 This generic pipeline ingests data from REST APIs, landing the data as JSON in the OneLake bronze layer. This feature is planned for a future release.
 
+***
+
 # Transformation Pipelines
 Transformation pipelines process data from the OneLake bronze layer, cleansing, enriching, curating, and applying business rules to make the data available in the silver and gold layers of OneLake through Level 1 and Level 2 transformations, respectively.
 
