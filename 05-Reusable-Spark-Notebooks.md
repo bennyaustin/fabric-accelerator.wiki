@@ -1,6 +1,21 @@
 This accelerator comes with pre-built Spark Notebooks that can be used as-is. Our overarching design principle is to write resuable code for data pattersn that are reapeatable. Examples of thsi could be upserts, Type 2 SCD, replacing empty values with defaults, time zone conversions 
 
 # 1. CommonTransforms
+CommonTransforms is a Python class that uses PySpark to apply common transformations to a Spark dataframe. PySpark has built in capabilities to cleanse and enrich data at column level. This library extends that capability to the dataframe level. As a result, common actvities like trim and repacling empty with deafult values can be performed witha single function call for the dataframe instead of calling multiple functions for each column. It is adapted from https://github.com/bennyaustin/pyspark-utils/blob/main/CommonTransforms/README.md.
+
+Supported dataframe functions
+* trim - Removes leading and trailing spaces from all string columns in the dataframe
+* replaceNull - Replace null values in dataframe with a default value. The default value is applied to all columns or a subset of columns passed as a list. The default value could be numeric, string, date, timestamp, boolean or dictionary object. When dictionary object is passed, custom default values can be applied to specified columns. The default value is only applied to the columns of same data type. For e.g. if the default value is a string only the string columns which are null are replaced and the numeric columns are untouched.
+* deDuplicate - Delete duplicate records from dataframe with option to consider a subset of key columns.
+* utc_to_local - Convert all or a subset of timestamp columns from UTC to timestamp in local timezone
+* local_to_utc - Convert all or a subset of timestamp columns from local timezone to UTC
+* changeTimezone - Converts all or selected timestamps in dataframe from one timezone to another.
+* dropSysColumns - Drop columns that are either system or non-business from dataframe
+* addChecksumCol - Create a checksum column using all columns of the dataframe
+* julian_to_calendar - Converts a 5-digit or 7-digit Julian date to a calendar date
+* addLitCols - Add a set of literal value columns to dataframe passed as dictionary parameter. For e.g adding audit columns to a dataframe
+
+
 # 2. DeltaLakeFunctions 
 # 3. entra-functions
 # 4. Optimize Delta Lake Tables
