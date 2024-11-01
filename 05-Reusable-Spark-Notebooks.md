@@ -3,7 +3,7 @@ This accelerator comes with pre-built Spark Notebooks that can be used as-is. Ou
 # 1. CommonTransforms
 CommonTransforms is a Python class that uses PySpark to apply common transformations to a Spark dataframe. PySpark has built in capabilities to cleanse and enrich data at column level. This library extends PySpark capability from column to the dataframe scope. As a result, common actvities like trim and repacling empty with default values can be performed witha single function call for the dataframe instead of calling multiple functions for each column. It is adapted from https://github.com/bennyaustin/pyspark-utils/blob/main/CommonTransforms/README.md.
 
-Supported dataframe functions
+Supported functions at dataframe scope
 * trim - Removes leading and trailing spaces from all string columns in the dataframe
 * replaceNull - Replace null values in dataframe with a default value. The default value is applied to all columns or a subset of columns passed as a list. The default value could be numeric, string, date, timestamp, boolean or dictionary object. When dictionary object is passed, custom default values can be applied to specified columns. The default value is only applied to the columns of same data type. For e.g. if the default value is a string only the string columns which are null are replaced and the numeric columns are untouched.
 * deDuplicate - Delete duplicate records from dataframe with option to consider a subset of key columns.
@@ -17,6 +17,15 @@ Supported dataframe functions
 
 
 # 2. DeltaLakeFunctions 
+DeltaLakeFunctions is a collection of functions for common Lakehouse tasks like reading, writing and upserting data to Lakehouse table.
+Supported functions
+readFile - Reads a data file from OneLake and returns as spark dataframe
+insertDelta - Inserts a dataframe to Lakehouse table as append or overwrite. Creates a table with the schema of dataframe if the table doesn't already exist
+upsertDelta - Inserts/Updates a dataframe to Lakehousetable. Inserts record if they don't exist, updates existing if the version is newer than existing
+optimizeDelta() - implements the compaction of small files for Delta Tables and removes unused files beyond default retention period
+
+
+
 # 3. entra-functions
 # 4. Optimize Delta Lake Tables
 # 5. L1Transform-Generic-Fabric
