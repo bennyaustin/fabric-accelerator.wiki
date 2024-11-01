@@ -1,7 +1,7 @@
 This accelerator comes with pre-built Spark Notebooks that can be used as-is. Our overarching design principle is to write resuable code for data pattersn that are reapeatable. Examples of thsi could be upserts, Type 2 SCD, replacing empty values with defaults, time zone conversions 
 
 # 1. CommonTransforms
-CommonTransforms is a Python class that uses PySpark to apply common transformations to a Spark dataframe. PySpark has built in capabilities to cleanse and enrich data at column level. This library extends that capability to the dataframe level. As a result, common actvities like trim and repacling empty with deafult values can be performed witha single function call for the dataframe instead of calling multiple functions for each column. It is adapted from https://github.com/bennyaustin/pyspark-utils/blob/main/CommonTransforms/README.md.
+CommonTransforms is a Python class that uses PySpark to apply common transformations to a Spark dataframe. PySpark has built in capabilities to cleanse and enrich data at column level. This library extends PySpark capability from column to the dataframe scope. As a result, common actvities like trim and repacling empty with default values can be performed witha single function call for the dataframe instead of calling multiple functions for each column. It is adapted from https://github.com/bennyaustin/pyspark-utils/blob/main/CommonTransforms/README.md.
 
 Supported dataframe functions
 * trim - Removes leading and trailing spaces from all string columns in the dataframe
