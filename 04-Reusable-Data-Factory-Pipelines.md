@@ -1,24 +1,24 @@
 The accelerator includes pre-built data factory pipelines for ingestion and transformation. These data factory pipelines can be readily deployed with configuration updates to ELT Framework metadata and connection strings.
 
-Ingestion Pipelines
+## Ingestion Pipelines
 Ingestion pipelines land the data as-is from source systems to OneLake bronze layer. The design thinking we would like to promote is to build generic data factory pipelines for a kind of data source that can be reused and scaled using metadata from ELT Framework.
 
-SQL Server Ingestion Pipelines
+### SQL Server Ingestion Pipelines
 A generic pipeline that connects to a SQL Server and ingests data from tables, views and queries in either a full or delta load. The SQL Server instance can be in cloud or on-premise. Data is landed in bronze layer of OneLake as parquet files. The pipeline works with the metadata provided by ELT Framework that supplies the source queries for both full and increment load, file, folder and partition management of parquet files in OneLake bronze layer, creates the metadata required by subsequent transformation pipelines
 
-File Ingestion Pipelines
+### File Ingestion Pipelines
 A generic pipeline to ingest data from a file dropped in OneLake or any HDFS compliant storage. Planned for future release
 
-API Ingestion Pipelines
+### REST API Ingestion Pipelines
 A generic pipeline to ingest data from REST APIs landing data as JSON in OneLake bronze layer. Planned for future release
 
-Transformation Pipelines
+## Transformation Pipelines
 
 Transformation pipelines works on the data from OneLake bronze layer, cleanse, enrich, curate and apply business rules and makes the data available in silver and gold layers of OneLake through Level 1 and Level 1 transforms respectively.
 
-Level 1 Transformation Pipelines
+### Level 1 Transformation Pipelines
 
 Level 1 transformation pipelines are reusable data factory pipelines that takes data in bronze layer of OneLake as input then cleanse, enrich, curate and land the data in silver layer of onelake maintaining the granularity of the data. You only need one instance of these pipelines in your data platform. The spark notebooks do the heavy-lifting data transformations. The spark notebooks can be switched in and out of this pipeline when used with the metadata from ELT Framework, so you only ever need one instance of Level 1 Transformation pipelines for your data platform.
 This accelerator includes pre-built spark notebooks that you can readily use with minimum configuration changes
 
-Level 2 Transformation Pipelines
+### Level 2 Transformation Pipelines
