@@ -1,4 +1,4 @@
-The accelerator features pre-built data factory pipelines for both ingestion and transformation. These pipelines can be easily deployed with updates to the [ELT Framework](https://github.com/bennyaustin/elt-framework/wiki) metadata and connection strings.
+The accelerator features pre-built data factory pipelines for both ingestion and transformation. These pipelines can be easily deployed with configuration updates to the [ELT Framework](https://github.com/bennyaustin/elt-framework/wiki) metadata and connection strings.
 
 # Ingestion Pipelines - Source to Bronze
 Ingestion pipelines transfer data as-is from source systems to the OneLake bronze layer. Our design philosophy encourages the creation of generic data factory pipelines for various data sources, which can be reused and scaled using metadata from the ELT Framework.
