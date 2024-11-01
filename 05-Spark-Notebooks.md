@@ -22,7 +22,8 @@ Supported functions include:
 - **readFile**: Reads a data file from OneLake and returns it as a Spark dataframe.
 - **insertDelta**: Inserts a dataframe into a Lakehouse table as an append or overwrite. If the table doesn't already exist, a new one is created with the schema of the dataframe.
 - **upsertDelta**: Inserts or updates a dataframe in a Lakehouse table. Inserts new records and updates existing records if the version is newer than the existing one.
-- **optimizeDelta**: Implements the compaction of small files for Lakehouse tables and removes unused files beyond the default retention period.
+- **optimizeDelta**: Compacts small files and removes unused files beyond the default retention period for a Delta table.
+
 
 # entra-functions
 [entra-functions](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/entra-functions.Notebook) is a collection of functions for common Entra tasks, such as obtaining a bearer token.
