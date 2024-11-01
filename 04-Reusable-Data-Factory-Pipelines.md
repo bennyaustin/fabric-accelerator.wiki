@@ -19,6 +19,8 @@ Transformation pipelines works on the data from OneLake bronze layer, cleanse, e
 ### Level 1 Transformation Pipelines - Bronze to Silver
 
 Level 1 transformation pipelines are reusable data factory pipelines that takes data in bronze layer of OneLake as input then cleanse, enrich, curate and land the data in silver layer of onelake maintaining the granularity of the data. You only need one instance of these pipelines in your data platform. The spark notebooks do the heavy-lifting data transformations. The spark notebooks can be switched in and out of this pipeline when used with the metadata from ELT Framework, so you only ever need one instance of Level 1 Transformation pipelines for your data platform.
-This accelerator includes pre-built spark notebooks that you can readily use with minimum configuration changes
+This accelerator includes pre-built spark notebooks that you can readily use with minimum configuration changes. You can also add new spark notebooks and orchestrate them though the ELT Framework configuration.
 
 ### Level 2 Transformation Pipelines - Silver to Gold
+
+Level 1 transformation pipelines are reusable data factory pipelines that takes data from silver and occasionally from bronze layer of OneLake as input then apply custom business rules to land the data in gold layer of onelake. The granularity of the original data is usually lost in this layer by application of business rules. Typical transformations in this layer are aggregation, consolidation, mash/merge data different source systems, snapshots and star schema. You only need one instance of these pipelines in your data platform. Either spark notebooks or stored procedures do the heavy-lifting business rules data transformations. The spark notebooks or stored procedures can be switched in and out of this pipeline when used with the metadata from ELT Framework, so you only ever need one instance of Level 2 Transformation pipelines for your data platform.
