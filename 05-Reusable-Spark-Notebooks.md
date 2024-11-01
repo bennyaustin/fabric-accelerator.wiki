@@ -24,7 +24,7 @@ Supported functions include:
 - **upsertDelta**: Inserts or updates a dataframe in a Lakehouse table. Inserts new records and updates existing records if the version is newer than the existing one.
 - **optimizeDelta**: Implements the compaction of small files for Lakehouse tables and removes unused files beyond the default retention period.
 
-### entra-functions
+# entra-functions
 [entra-functions](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/entra-functions.Notebook) is a collection of functions for common Entra tasks, such as obtaining a bearer token.
 
 Supported functions include:
@@ -33,7 +33,7 @@ Supported functions include:
 ### Optimize Delta Lake Tables
 [This notebook](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/Optimize%20Delta%20Lake%20Tables.Notebook) iterates through all tables in the Lakehouse and runs OPTIMIZE and VACUUM commands. It is recommended to schedule this notebook weekly to keep your Lakehouses healthy and performing optimally by addressing the problem of small files and removing unused historical versions.
 
-### L1Transform-Generic-Fabric
+# L1Transform-Generic-Fabric
 [This notebook](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/L1Transform-Generic-Fabric.Notebook) exemplifies a typical Level 1 Transformation. 
 * It calls functions from the CommonTransforms notebook to cleanse, enrich, and curate raw data from the OneLake bronze layer. 
 * It then calls functions from the DeltaLakeFunctions notebook to insert, update, or upsert data into the Lakehouse in the OneLake silver layer. 
