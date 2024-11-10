@@ -25,5 +25,5 @@ Level 2 transformation pipelines are reusable data factory pipelines that take d
 
 # Utility Pipelines
 
-## wwi-elt-framework
+## [wwi-elt-framework](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/wwi-elt-framework.DataPipeline)
 A pipeline that serves as a useful reference for populating ELT Framework metadata. In this instance preparing metadata for all tables in Wide World Importers (WWI) SQL database.
