@@ -1,6 +1,6 @@
 # Provisioning Cloud Resources
 
-Bicep scripts to provision cloud resources available at [iac/bicep](https://github.com/bennyaustin/fabric-accelerator/tree/main/iac/bicep). The [main](https://github.com/bennyaustin/fabric-accelerator/blob/main/iac/bicep/main.bicep) calls these modules
+Bicep scripts to provision cloud resources available at [iac/bicep](https://github.com/bennyaustin/fabric-accelerator/tree/main/iac/bicep). The [main.bicep](https://github.com/bennyaustin/fabric-accelerator/blob/main/iac/bicep/main.bicep) calls these modules
 
 * [audit](https://github.com/bennyaustin/fabric-accelerator/blob/main/iac/bicep/modules/audit.bicep) module creates an Azure DataLake Storage Gen2 Storage account and a Log Analytics workspace for auditing purposes.
 * [fabric-capacity](https://github.com/bennyaustin/fabric-accelerator/blob/main/iac/bicep/modules/fabric-capacity.bicep) creates a Fabric SKU in Azure.
