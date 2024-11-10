@@ -22,3 +22,8 @@ Level 1 transformation pipelines are reusable data factory pipelines that take d
 
 ## [b] [Level 2 Transformation Pipelines - Silver to Gold](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/Master%20Level2%20Transform.DataPipeline)
 Level 2 transformation pipelines are reusable data factory pipelines that take data from the OneLake silver layer, and occasionally from the bronze layer, and apply custom business rules to land the data in the OneLake gold layer. The original data granularity is usually lost in this layer due to the application of business rules. Typical transformations include aggregation, consolidation, merging data from different source systems, snapshots, and star schema. Only one instance of these pipelines is needed in your data platform. Either spark notebooks or stored procedures handle the heavy-lifting business rules data transformations and can be switched in and out of this pipeline using metadata from the ELT Framework.
+
+# Utility Pipelines
+
+## wwi-elt-framework
+A pipeline that serves as a useful reference for populating ELT Framework metadata. In this instance preparing metadata for all tables in Wide World Importers (WWI) SQL database.
