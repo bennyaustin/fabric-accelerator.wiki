@@ -3,7 +3,7 @@ The accelerator features pre-built data factory pipelines for both ingestion and
 # Ingestion Pipelines - Source to Bronze
 Ingestion pipelines transfer data as-is from source systems to the OneLake bronze layer. Our design philosophy encourages the creation of generic data factory pipelines for various data sources, which can be reused and scaled using metadata from the ELT Framework.
 
-## [a] SQL Server Ingestion Pipelines
+## [a] [SQL Server Ingestion Pipelines](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/Master%20ELT%20ASQL.DataPipeline)
 This generic pipeline connects to a SQL Server and ingests data from tables, views, and queries, supporting both full and delta loads. The SQL Server instance can be either cloud-based or on-premise. Data is stored in the OneLake bronze layer as parquet files. The pipeline utilizes metadata from the ELT Framework to manage source queries for both full and incremental loads, as well as file, folder, and partition management of parquet files in the OneLake bronze layer. It also creates the necessary metadata for subsequent transformation pipelines.
 
 ## [b] File Ingestion Pipelines
