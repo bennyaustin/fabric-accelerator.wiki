@@ -1,4 +1,4 @@
-# Steps to Set Up the Fabric Accelerator
+# Steps to Set-up the Fabric Accelerator
 
 1. **Clone or Fork the Repository**: Start by cloning or forking the repository from [github.com/bennyaustin/fabric-accelerator](github.com/bennyaustin/fabric-accelerator).
 2. **Provision Fabric Capacity**: Run the GitHub Action Workflow [iac-fabric-dataplatform.yml](https://github.com/bennyaustin/fabric-accelerator/blob/main/.github/workflows/iac-fabric-dataplatform.yml) to provision Fabric Capacity and related cloud resources. Follow the instructions in [Infrastructure as Code (IaC) Bicep](https://github.com/bennyaustin/fabric-accelerator/wiki/07-IaC-Bicep) to configure and execute the workflow.
