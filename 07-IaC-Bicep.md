@@ -8,3 +8,5 @@ Bicep scripts to provision cloud resources available at [iac/bicep](https://gith
 * [purview](https://github.com/bennyaustin/fabric-accelerator/blob/main/iac/bicep/modules/purview.bicep) module creates a reference to a new or existing Microsoft Purview instance for Data Governance purposes. 
 * [audit](https://github.com/bennyaustin/fabric-accelerator/blob/main/iac/bicep/modules/audit.bicep) module creates an Azure DataLake Storage Gen2 Storage account and a Log Analytics workspace for auditing purposes.
 
+# GitHub Action
+The GitHub action [workflows/iac-fabric-dataplatform.yml](https://github.com/bennyaustin/fabric-accelerator/blob/main/.github/workflows/iac-fabric-dataplatform.yml) triggers to IaC bicep
