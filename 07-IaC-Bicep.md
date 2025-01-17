@@ -27,7 +27,7 @@ The main.bicep script calls the following modules:
 ## Follow these steps:
 1. Review the parameters in the main.bicep. Update and override the default _param_ values as per your naming convention. The parameter @description tells you what those parameters represent. 
 1. While in main.bicep, also review the parameters passed to modules if you need to override the default values. For e.g. keyvault_name, audit_storage_name, audit_loganalytics_name, sqlserver_name, database_name. 
-1. Edit the keyvault.bicep and update the access policies section. In particular, take note of the object id of the Service Principal created previously and update here. The Service Principal should have _list _and _get_ permissions to secrets. Also add yourself and any other user/security groups that might require access to the Key Vault secrets with appropriate permissions
+1. Edit the keyvault.bicep and update the access policies section. In particular, take note of the object id of the Service Principal created previously and update here. The Service Principal should have _list_ and _get_ permissions to secrets. Also add yourself and any other user/security groups that might require access to the Key Vault secrets with appropriate permissions
 ```
     // Default Access Policies. Replace the ObjectID's with your user/group id
     accessPolicies:[
