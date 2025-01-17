@@ -12,7 +12,7 @@ The main.bicep script calls the following modules:
 
 ## Follow these steps:
 1. Review the parameters in the main.bicep. Update and override the default _param_ values as per your naming convention. The parameter @description tells you what those parameters represent. 
-1. While in main.bicep, also review the parameters passed to modules if you need to override the default values. Once done, save the main.bicep.
+1. While in main.bicep, also review the parameters passed to modules if you need to override the default values. For e.g. keyvault_name, audit_storage_name, audit_loganalytics_name, sqlserver_name, database_name. Once done, save the main.bicep.
 
 # GitHub Action
 
