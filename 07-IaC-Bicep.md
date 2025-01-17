@@ -27,6 +27,24 @@ The main.bicep script calls the following modules:
 ## Follow these steps:
 1. Review the parameters in the main.bicep. Update and override the default _param_ values as per your naming convention. The parameter @description tells you what those parameters represent. 
 1. While in main.bicep, also review the parameters passed to modules if you need to override the default values. For e.g. keyvault_name, audit_storage_name, audit_loganalytics_name, sqlserver_name, database_name. 
-1. Once done, commit and pull request the updates. This will trigger the GitHub action.
+1. Edit the keyvault.bicep and update the access policies section. In particular, take note of the object id of the Service Principal created previously and update here. The Service Principal should have _list _and _get_ permissions to secrets. Also add yourself and any other user/security groups that might require access to the Key Vault secrets with appropriate permissions
+```
+    // Default Access Policies. Replace the ObjectID's with your user/group id
+    accessPolicies:[
+      { tenantId: subscription().tenantId
+        objectId: '01e16ca5-e5da-49f3-ac27-a46f1cc68ede' // Replace this with your user/group ObjectID
+        permissions: {secrets:['list','get','set']}
+      }
+      { tenantId: subscription().tenantId
+        objectId: '688ad7c8-d7bb-4f32-884a-05601c9762a2' // Replace this with your user/group ObjectID
+        permissions: {secrets:['list','get','set']}
+      }
+      { tenantId: subscription().tenantId
+        objectId: '703595dd-9298-4ef8-ab80-a64f10e8ea07' // Replace this with your user/group ObjectID
+        permissions: {secrets:['list','get']}
+      }
+    ]
+```
+Once done, commit and pull request the updates. This will trigger the GitHub action.
 
 
