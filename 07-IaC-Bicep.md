@@ -45,7 +45,7 @@ The main.bicep script calls the following modules:
       }
     ]
 ```
-Once done, commit and pull request the updates. This will trigger the GitHub action workflow.
+Once done, commit and pull request the updates. Navigate to _Actions -> All Workflows -> Provision Fabric Data Platform_ and click _Run Workflow_ to kick-off provisioning.
 
 ## Please Note
 When the action workflow runs for the first time, it is perfectly normal to fail with secret not found exception. That's because when the key vault is created for the first time it will not have the secret entries. When this happens, create these key vault secrets and re-run the failed action workflow.
