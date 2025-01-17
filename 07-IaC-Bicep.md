@@ -1,3 +1,17 @@
+# GitHub Action
+
+The GitHub Action [workflows/iac-fabric-dataplatform.yml](https://github.com/bennyaustin/fabric-accelerator/blob/main/.github/workflows/iac-fabric-dataplatform.yml) triggers the IaC Bicep scripts to deploy cloud resources. A pull request to the bicep folder automatically triggers this action.
+
+**Pre-Requisite:** Create a Service Principal with Contributor and User Access Administrator roles to the subscription <sup>[1](https://learn.microsoft.com/en-us/entra/identity-platform/howto-create-service-principal-portal)</sup>.
+
+This GitHub Action requires the following repository secrets:
+
+- **ACTION_SPN_CLIENTID**: Client/Application ID of the Service Principal.
+- **ACTION_SPN_SECRET**: Service Principal Secret.
+- **AZURE_RG**: Resource Group where the Fabric capacity in Azure will be provisioned. 
+- **SUBSCRIPTION_ID**: ID of the Azure Subscription where the resources will be provisioned. The Service Principal requires Contributor and User Access Administrator roles to this subscription.
+- **TENANT_ID**: ID of the Entra Tenant where the resources will be provisioned.
+
 # Provisioning Cloud Resources
 
 To provision cloud resources, use the Bicep scripts available in the [iac/bicep](https://github.com/bennyaustin/fabric-accelerator/tree/main/iac/bicep) directory of the repository. The [main.bicep](https://github.com/bennyaustin/fabric-accelerator/blob/main/iac/bicep/main.bicep) is the script called by the [workflow file](https://github.com/bennyaustin/fabric-accelerator/blob/main/.github/workflows/iac-fabric-dataplatform.yml).
@@ -12,18 +26,7 @@ The main.bicep script calls the following modules:
 
 ## Follow these steps:
 1. Review the parameters in the main.bicep. Update and override the default _param_ values as per your naming convention. The parameter @description tells you what those parameters represent. 
-1. While in main.bicep, also review the parameters passed to modules if you need to override the default values. For e.g. keyvault_name, audit_storage_name, audit_loganalytics_name, sqlserver_name, database_name. Once done, save the main.bicep.
+1. While in main.bicep, also review the parameters passed to modules if you need to override the default values. For e.g. keyvault_name, audit_storage_name, audit_loganalytics_name, sqlserver_name, database_name. 
+1. Once done, commit and pull request the updates. This will trigger the GitHub action.
 
-# GitHub Action
 
-The GitHub Action [workflows/iac-fabric-dataplatform.yml](https://github.com/bennyaustin/fabric-accelerator/blob/main/.github/workflows/iac-fabric-dataplatform.yml) triggers the IaC Bicep scripts.
-
-**Pre-Requisite:** Create a Service Principal with Contributor and User Access Administrator roles to the subscription <sup>[1](https://learn.microsoft.com/en-us/entra/identity-platform/howto-create-service-principal-portal)</sup>.
-
-This GitHub Action requires the following repository secrets:
-
-- **ACTION_SPN_CLIENTID**: Client/Application ID of the Service Principal.
-- **ACTION_SPN_SECRET**: Service Principal Secret.
-- **AZURE_RG**: Resource Group where the Fabric capacity in Azure will be provisioned. 
-- **SUBSCRIPTION_ID**: ID of the Azure Subscription where the resources will be provisioned. The Service Principal requires Contributor and User Access Administrator roles to this subscription.
-- **TENANT_ID**: ID of the Entra Tenant where the resources will be provisioned.
