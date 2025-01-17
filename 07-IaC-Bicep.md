@@ -1,3 +1,17 @@
+# GitHub Action
+
+The GitHub Action [workflows/iac-fabric-dataplatform.yml](https://github.com/bennyaustin/fabric-accelerator/blob/main/.github/workflows/iac-fabric-dataplatform.yml) triggers the IaC Bicep scripts.
+
+**Pre-Requisite:** Create a Service Principal with Contributor and User Access Administrator roles to the subscription <sup>[1](https://learn.microsoft.com/en-us/entra/identity-platform/howto-create-service-principal-portal)</sup>.
+
+This GitHub Action requires the following repository secrets:
+
+- **ACTION_SPN_CLIENTID**: Client/Application ID of the Service Principal.
+- **ACTION_SPN_SECRET**: Service Principal Secret.
+- **AZURE_RG**: Resource Group where the Fabric capacity in Azure will be provisioned. 
+- **SUBSCRIPTION_ID**: ID of the Azure Subscription where the resources will be provisioned. The Service Principal requires Contributor and User Access Administrator roles to this subscription.
+- **TENANT_ID**: ID of the Entra Tenant where the resources will be provisioned.
+
 # Provisioning Cloud Resources
 
 To provision cloud resources, use the Bicep scripts available in the [iac/bicep](https://github.com/bennyaustin/fabric-accelerator/tree/main/iac/bicep) directory of the repository. The [main.bicep](https://github.com/bennyaustin/fabric-accelerator/blob/main/iac/bicep/main.bicep) is the script called by the [workflow file](https://github.com/bennyaustin/fabric-accelerator/blob/main/.github/workflows/iac-fabric-dataplatform.yml).
@@ -12,16 +26,4 @@ The main.bicep script calls the following modules:
 - **[purview](https://github.com/bennyaustin/fabric-accelerator/blob/main/iac/bicep/modules/purview.bicep)**: Creates a reference to a new or existing Microsoft Purview instance for data governance purposes.
 - **[audit](https://github.com/bennyaustin/fabric-accelerator/blob/main/iac/bicep/modules/audit.bicep)**: Creates an Azure DataLake Storage Gen2 Storage account and a Log Analytics workspace for auditing purposes.
 
-# GitHub Action
 
-The GitHub Action [workflows/iac-fabric-dataplatform.yml](https://github.com/bennyaustin/fabric-accelerator/blob/main/.github/workflows/iac-fabric-dataplatform.yml) triggers the IaC Bicep scripts.
-
-**Pre-Requisite:** Create a Service Principal with Contributor and User Access Administrator roles to the subscription <sup>[1](https://learn.microsoft.com/en-us/entra/identity-platform/howto-create-service-principal-portal)</sup>.
-
-This GitHub Action requires the following repository secrets:
-
-- **ACTION_SPN_CLIENTID**: Client/Application ID of the Service Principal.
-- **ACTION_SPN_SECRET**: Service Principal Secret.
-- **AZURE_RG**: Resource Group where the Fabric capacity in Azure will be provisioned. 
-- **SUBSCRIPTION_ID**: ID of the Azure Subscription where the resources will be provisioned. The Service Principal requires Contributor and User Access Administrator roles to this subscription.
-- **TENANT_ID**: ID of the Entra Tenant where the resources will be provisioned.
