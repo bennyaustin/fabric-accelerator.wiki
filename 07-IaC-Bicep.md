@@ -18,6 +18,6 @@ This GitHub Action requires the following repository secrets:
 
 - **ACTION_SPN_CLIENTID**: Client/Application ID of the Service Principal.
 - **ACTION_SPN_SECRET**: Service Principal Secret.
-- **AZURE_RG**: Resource Group where the cloud resources will be provisioned. The Service Principal requires contributor access to this resource group.
+- **AZURE_RG**: Resource Group where the cloud resources will be provisioned. The Service Principal requires Contributor and User Access Administrator to this resource group.
 - **SUBSCRIPTION_ID**: ID of the Azure Subscription where the resources will be provisioned.
 - **TENANT_ID**: ID of the Entra Tenant where the resources will be provisioned.
