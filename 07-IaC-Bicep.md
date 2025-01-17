@@ -2,8 +2,6 @@
 
 To provision cloud resources, use the Bicep scripts available in the [iac/bicep](https://github.com/bennyaustin/fabric-accelerator/tree/main/iac/bicep) directory of the repository. The [main.bicep](https://github.com/bennyaustin/fabric-accelerator/blob/main/iac/bicep/main.bicep) is the script called by the [workflow file](https://github.com/bennyaustin/fabric-accelerator/blob/main/.github/workflows/iac-fabric-dataplatform.yml).
 
-Review the parameters in the main.bicep. Update and override the default _param_ values as per your naming convention. The parameter @description tells you what those parameters represent. While in main.bicep, also review the parameters passed to modules if you need to override the default values. Once done, save the main.bicep.
-
 The main.bicep script calls the following modules:
 
 - **[fabric-capacity](https://github.com/bennyaustin/fabric-accelerator/blob/main/iac/bicep/modules/fabric-capacity.bicep)**: Creates a Fabric SKU in Azure.
@@ -11,6 +9,10 @@ The main.bicep script calls the following modules:
 - **[keyvault](https://github.com/bennyaustin/fabric-accelerator/blob/main/iac/bicep/modules/keyvault.bicep)**: Creates a Key Vault and manages access policies.
 - **[purview](https://github.com/bennyaustin/fabric-accelerator/blob/main/iac/bicep/modules/purview.bicep)**: Creates a reference to a new or existing Microsoft Purview instance for data governance purposes.
 - **[audit](https://github.com/bennyaustin/fabric-accelerator/blob/main/iac/bicep/modules/audit.bicep)**: Creates an Azure DataLake Storage Gen2 Storage account and a Log Analytics workspace for auditing purposes.
+
+## Follow these steps:
+1. Review the parameters in the main.bicep. Update and override the default _param_ values as per your naming convention. The parameter @description tells you what those parameters represent. 
+1. While in main.bicep, also review the parameters passed to modules if you need to override the default values. Once done, save the main.bicep.
 
 # GitHub Action
 
