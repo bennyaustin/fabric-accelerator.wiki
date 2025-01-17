@@ -1,6 +1,11 @@
 # Provisioning Cloud Resources
 
-To provision cloud resources, use the Bicep scripts available in the [iac/bicep](https://github.com/bennyaustin/fabric-accelerator/tree/main/iac/bicep) directory of the repository. The [main.bicep](https://github.com/bennyaustin/fabric-accelerator/blob/main/iac/bicep/main.bicep) script calls the following modules:
+To provision cloud resources, use the Bicep scripts available in the [iac/bicep](https://github.com/bennyaustin/fabric-accelerator/tree/main/iac/bicep) directory of the repository. The [main.bicep](https://github.com/bennyaustin/fabric-accelerator/blob/main/iac/bicep/main.bicep) is the script called by the [workflow file](https://github.com/bennyaustin/fabric-accelerator/blob/main/.github/workflows/iac-fabric-dataplatform.yml).
+
+Review the parameters in the main.bicep. Update and override the default _param_ values as per your naming convention. The parameter @description tells you what those parameters represent.
+
+
+The main.bicep script calls the following modules:
 
 - **[fabric-capacity](https://github.com/bennyaustin/fabric-accelerator/blob/main/iac/bicep/modules/fabric-capacity.bicep)**: Creates a Fabric SKU in Azure.
 - **[sqldb](https://github.com/bennyaustin/fabric-accelerator/blob/main/iac/bicep/modules/sqldb.bicep)**: Creates an Azure SQL database for the ELT Framework metadata.
