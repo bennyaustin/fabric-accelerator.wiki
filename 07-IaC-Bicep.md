@@ -53,8 +53,6 @@ When the action workflow runs for the first time, it is perfectly normal to fail
 |Secret|Value|
 |------|-----|
 |fabric-capacity-admin-username|Entra username of Fabric Capacity Administrator as name@email.domain|
-|sqlserver-admin-username|SQL Server Administrator name|
-|sqlserver-admin-password|strong password for SQL Server Administrator|
 |sqlserver-ad-admin-username|Entra username of SQL Server Administrator as name@email.domain|
 |sqlserver-ad-admin-sid|Object ID of Entra username of SQL Server Administrator|
 
