@@ -42,16 +42,15 @@ GO
 
 This GitHub Action requires the following repository secrets:
 
-- **CLIENT_ID**: Client/Application ID of the Service Principal.
-- **CLIENT_SECRET**: Service Principal Secret.
-- **CONTROLDB_CONNECTIONSTRING**: controlDB connection string in service principal authentication format.
+1. **CLIENT_ID**: Client/Application ID of the Service Principal.
+1. **CLIENT_SECRET**: Service Principal Secret.
+1. **SUBSCRIPTION_ID**: Azure Subscription ID of controlDB
+1. **TENANT_ID**: Entra Tenant ID of controlDB
+1. **CONTROLDB_CONNECTIONSTRING**: controlDB connection string in service principal authentication format.
 ```
 Server=<SQL Server>;Authentication=Active Directory Service Principal; Encrypt=True;Database=controlDB;User Id=<Service Principal Client/Application ID>;Password=<Service Principal Secret>
 ```
-- **SUBSCRIPTION_ID**: Azure Subscription ID of controlDB
-- **TENANT_ID**: Entra Tenant ID of controlDB
-
-Hit the Run Workflow on GitHub action [ControlDB-deployment.yml](https://github.com/bennyaustin/elt-framework/actions/workflows/ControlDB-deployment.yml) to deploy database objects.
+Now, hit the Run Workflow on GitHub action [ControlDB-deployment.yml](https://github.com/bennyaustin/elt-framework/actions/workflows/ControlDB-deployment.yml) to deploy database objects.
 
 
 ***
