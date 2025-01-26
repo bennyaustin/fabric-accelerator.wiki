@@ -24,7 +24,7 @@ GO
 * Grant the Service Principal created earlier _db_owner_ permission to Wide World Importers using the same SQL script in step 5
 * From the Fabric portal, create connection to Wide World Importers. Authenticate using Service Principal method. Take note of the Connection ID, you will need this later.
 
-7. **Refactor Connection IDs**:
+7. **Refactor Connection IDs**: Open the repo folder in VS Code. Create a branch from main. On this branch, search and replace all these GUIDs with the values you took note.
 
 |Description|Find|Replace All|
 |-----------|----|-------|
@@ -34,7 +34,9 @@ GO
 |controlDB Connection ID|91ecdff4-3ab7-4bbb-b6e0-682881c0540d|your control DB Connection ID from step 5|
 |Wide World Importers Connection ID|a0a57e51-5032-4e46-b0f0-493c9d2f51c9|your WWI Connection ID from step 6|
 
-8. **Connect Git Repository**: Connect your workspace to your Git repository <sup>[7](https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-get-started?tabs=github%2CGitHub%2Ccommit-to-git#connect-a-workspace-to-a-git-repo)</sup>. Set your preferred branch and Git folder as *workspace*, then connect and sync.
+Commit and push the updates to branch. Hold the pull request till next step.
+
+8. **Connect Git Repository**: Connect your workspace to your Git repository <sup>[7](https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-get-started?tabs=github%2CGitHub%2Ccommit-to-git#connect-a-workspace-to-a-git-repo)</sup>. Set your preferred branch to the one in previous step that has the refactored IDs. Set the Git folder as *workspace*, then connect and sync. Once the sync is successful, PR this branch to main. This will be you baseline code going forward.
 
 9. **Sync Updates**: From your Fabric workspace, sync updates to get the latest version of the accelerator artifacts in these workspace folders -  **lakehouse, notebook, pipeline, warehouse**.
 
