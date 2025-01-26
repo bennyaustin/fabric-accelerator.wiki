@@ -12,7 +12,8 @@ GO
 EXEC sp_addrolemember 'db_owner', [<service_principal>]
 GO
 ```
-** From Fabric portal create connection 
+    - From Fabric portal create connection to controlDB<sup>[4](https://learn.microsoft.com/en-us/fabric/data-factory/connector-azure-sql-database#set-up-your-connection-in-a-data-pipeline)</sup>. Authenticate using Service Principal method using credentials from step 4.
+
 6. **Connect Git Repository**: Connect your workspace to your Git repository <sup>[2](https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-get-started?tabs=github%2CGitHub%2Ccommit-to-git#connect-a-workspace-to-a-git-repo)</sup>. Set your preferred branch and Git folder as *workspace*, then connect and sync.
 7. **Sync Updates**: From your Fabric workspace, sync updates to get the latest version of the accelerator artifacts in these workspace folders -  **lakehouse, notebook, pipeline, warehouse**.
 
