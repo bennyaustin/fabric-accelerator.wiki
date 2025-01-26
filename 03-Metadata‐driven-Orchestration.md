@@ -27,18 +27,20 @@ The [Extract Load Transform (ELT) framework](https://github.com/bennyaustin/elt-
 
 1. **Clone or Fork the Repository**: Start by cloning or forking the repository from [github.com/bennyaustin/elt-framework](https://github.com/bennyaustin/elt-framework).
 
-2. **Run the ControlDB Deployment**: The GitHub Action [bennyaustin/elt-framework/blob/main/.github/workflows/ControlDB-deployment.yml](https://github.com/bennyaustin/elt-framework/blob/main/.github/workflows/ControlDB-deployment.yml) triggers the IaC Bicep scripts to deploy cloud resources. Hit the _Run Workflow_ on Provision Fabric Data Platform action to trigger the workflow.
+2. **Run the ControlDB Deployment**: The GitHub Action [bennyaustin/elt-framework/blob/main/.github/workflows/ControlDB-deployment.yml](https://github.com/bennyaustin/elt-framework/blob/main/.github/workflows/ControlDB-deployment.yml) executes the workflow to deploy controlDB objects.
 
-
-**Pre-Requisite:** Create a Service Principal with Contributor and User Access Administrator roles to the subscription <sup>[1](https://learn.microsoft.com/en-us/entra/identity-platform/howto-create-service-principal-portal)</sup>.
+**Pre-Requisite:** 
 
 This GitHub Action requires the following repository secrets:
 
-- **ACTION_SPN_CLIENTID**: Client/Application ID of the Service Principal.
-- **ACTION_SPN_SECRET**: Service Principal Secret.
-- **AZURE_RG**: Resource Group where the Fabric capacity in Azure will be provisioned. 
-- **SUBSCRIPTION_ID**: ID of the Azure Subscription where the resources will be provisioned. The Service Principal requires Contributor and User Access Administrator roles to this subscription.
-- **TENANT_ID**: ID of the Entra Tenant where the resources will be provisioned.
+- **CLIENT_ID*: Client/Application ID of the Service Principal.
+- **CLIENT_SECRET**: Service Principal Secret.
+- **CONTROLDB_CONNECTIONSTRING**: controlDB connection string in service principal authentication format.
+```
+Server=<SQL Server>;Authentication=Active Directory Service Principal; Encrypt=True;Database=controlDB;User Id=<Service Principal Client/Application ID>;Password=<Service Principal Secret>
+```
+- **SUBSCRIPTION_ID**: Azure Subscription ID of controlDB
+- **TENANT_ID**: Entra Tenant ID of controlDB
 
 Hit the Run Workflow on GitHub action [ControlDB-deployment.yml](https://github.com/bennyaustin/elt-framework/actions/workflows/ControlDB-deployment.yml) to deploy database objects.
 
