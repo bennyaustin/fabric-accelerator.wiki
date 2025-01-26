@@ -30,6 +30,14 @@ The [Extract Load Transform (ELT) framework](https://github.com/bennyaustin/elt-
 2. **Run the ControlDB Deployment**: The GitHub Action [bennyaustin/elt-framework/blob/main/.github/workflows/ControlDB-deployment.yml](https://github.com/bennyaustin/elt-framework/blob/main/.github/workflows/ControlDB-deployment.yml) executes the workflow to deploy controlDB objects.
 
 **Pre-Requisite:** 
+** Create <sup>[4](https://learn.microsoft.com/en-us/entra/identity-platform/howto-create-service-principal-portal)</sup> or reuse an existing Service Principal. Take note of the Application (client) ID and the secret, they will be required later.
+** Grant _db_owner_ permission to the Service Principal
+```sql
+CREATE USER [<service_principal>] FROM EXTERNAL PROVIDER
+GO
+EXEC sp_addrolemember 'db_owner', [<service_principal>]
+GO
+```
 
 This GitHub Action requires the following repository secrets:
 
