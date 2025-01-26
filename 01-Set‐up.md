@@ -5,13 +5,13 @@
 3. **Create a Workspace**: From your Fabric portal at [fabric.microsoft.com](fabric.microsoft.com), create a new workspace. Assign the Fabric capacity created in step 2 to your workspace <sup>[1](https://learn.microsoft.com/en-us/fabric/get-started/workspaces#license-mode)</sup>. Take note of the workspace ID <sup>[2](https://learn.microsoft.com/en-us/fabric/admin/portal-workspace#identify-your-workspace-id)</sup>, you will need this later.
 4. **Create a Service Principal**: Create <sup>[3](https://learn.microsoft.com/en-us/entra/identity-platform/howto-create-service-principal-portal)</sup> or reuse an existing Service Principal. Take note of the Application (client) ID and the secret, as they will be used to authenticate the Azure SQL database provisioned in step 2.
 5. **Create controlDB connection**: 
-** Connect to controlDB Azure SQL database and grant _db_owner_ permission to the Service Principal
-```sql
+    - Connect to controlDB Azure SQL database and grant _db_owner_ permission to the Service Principal
+    ```sql
 CREATE USER [github-action-spn] FROM EXTERNAL PROVIDER
 GO
 EXEC sp_addrolemember 'db_owner', [github-action-spn]
 GO
-```
+   ```
 ** From Fabric portal create connection 
 6. **Connect Git Repository**: Connect your workspace to your Git repository <sup>[2](https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-get-started?tabs=github%2CGitHub%2Ccommit-to-git#connect-a-workspace-to-a-git-repo)</sup>. Set your preferred branch and Git folder as *workspace*, then connect and sync.
 7. **Sync Updates**: From your Fabric workspace, sync updates to get the latest version of the accelerator artifacts in these workspace folders -  **lakehouse, notebook, pipeline, warehouse**.
