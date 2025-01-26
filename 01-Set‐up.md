@@ -5,7 +5,7 @@
 2. **Provision Fabric Capacity**: Run the GitHub Action Workflow [iac-fabric-dataplatform.yml](https://github.com/bennyaustin/fabric-accelerator/blob/main/.github/workflows/iac-fabric-dataplatform.yml) to provision Fabric Capacity and related cloud resources. Follow the instructions in [Infrastructure as Code (IaC) Bicep](https://github.com/bennyaustin/fabric-accelerator/wiki/07-IaC-Bicep) to configure and execute the workflow.
 From the Fabric admin portal navigate to the Capacity Settings and take note of the Capacity ID <sup>[1](https://learn.microsoft.com/en-us/fabric/admin/capacity-settings?tabs=power-bi-premium#capacity-settings)</sup>, you will need this later.
 
-3. **Create a Workspace**: From your Fabric portal at [fabric.microsoft.com](fabric.microsoft.com), create a new workspace. Assign the Fabric capacity created in step 2 to your workspace <sup>[2](https://learn.microsoft.com/en-us/fabric/get-started/workspaces#license-mode)</sup>. Take note of the workspace ID <sup>[3](https://learn.microsoft.com/en-us/fabric/admin/portal-workspace#identify-your-workspace-id)</sup>, you will need this later.
+3. **Create a Workspace**: From your Fabric portal at [fabric.microsoft.com](fabric.microsoft.com), create a new workspace. Assign the Fabric capacity created in step 2 to your workspace <sup>[2](https://learn.microsoft.com/en-us/fabric/get-started/workspaces#license-mode)</sup>. Take note of the Workspace ID <sup>[3](https://learn.microsoft.com/en-us/fabric/admin/portal-workspace#identify-your-workspace-id)</sup>, you will need this later.
 
 4. **Create a Service Principal**: Create <sup>[4](https://learn.microsoft.com/en-us/entra/identity-platform/howto-create-service-principal-portal)</sup> or reuse an existing Service Principal. Take note of the Application (client) ID and the secret, as they will be used to authenticate the Azure SQL database provisioned in step 2.
 
@@ -26,9 +26,13 @@ GO
 
 7. **Refactor Connection IDs**:
 
-|Description|Find|Replace|
+|Description|Find|Replace All|
 |-----------|----|-------|
-|Capacity ID|e4eb626a-4082-4143-983d-6fc9284b74cd|your Capacity ID from step2|
+|Fabric Capacity ID|e4eb626a-4082-4143-983d-6fc9284b74cd|your Capacity ID from step 2|
+|Fabric Workspace ID|00000000-0000-0000-0000-000000000000|your Workspace ID from step 3|
+|Fabric Workspace ID|8d8d00a7-0e8a-4e3b-8c0e-8dcafac7adec|your Workspace ID from step 3|
+|controlDB Connection ID|91ecdff4-3ab7-4bbb-b6e0-682881c0540d|your control DB Connection ID from step 5|
+|Wide World Importers Connection ID|a0a57e51-5032-4e46-b0f0-493c9d2f51c9|your WWI Connection ID from step 6|
 
 8. **Connect Git Repository**: Connect your workspace to your Git repository <sup>[7](https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-get-started?tabs=github%2CGitHub%2Ccommit-to-git#connect-a-workspace-to-a-git-repo)</sup>. Set your preferred branch and Git folder as *workspace*, then connect and sync.
 
