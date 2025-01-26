@@ -24,9 +24,11 @@ GO
 * Grant the Service Principal created earlier _db_owner_ permission to Wide World Importers using the same SQL script in step 5
 * From the Fabric portal, create connection to Wide World Importers. Authenticate using Service Principal method. Take note of the Connection ID, you will need this later.
 
-7. **Connect Git Repository**: Connect your workspace to your Git repository <sup>[7](https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-get-started?tabs=github%2CGitHub%2Ccommit-to-git#connect-a-workspace-to-a-git-repo)</sup>. Set your preferred branch and Git folder as *workspace*, then connect and sync.
+7. **Refactor Connection IDs**:
 
-8. **Sync Updates**: From your Fabric workspace, sync updates to get the latest version of the accelerator artifacts in these workspace folders -  **lakehouse, notebook, pipeline, warehouse**.
+8. **Connect Git Repository**: Connect your workspace to your Git repository <sup>[7](https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-get-started?tabs=github%2CGitHub%2Ccommit-to-git#connect-a-workspace-to-a-git-repo)</sup>. Set your preferred branch and Git folder as *workspace*, then connect and sync.
 
-9. **Update Connection String**: Update the data source connection string by navigating to Settings --> Manage Connections and Gateways.
+9. **Sync Updates**: From your Fabric workspace, sync updates to get the latest version of the accelerator artifacts in these workspace folders -  **lakehouse, notebook, pipeline, warehouse**.
+
+10. **Deploy controlDB objects**: 
 
