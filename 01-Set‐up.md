@@ -21,7 +21,7 @@ GO
 
 6. **Wide World Importers**: This accelerator uses Wide World Importer database as a sample data source. 
 * If you don't already have it, install Wide World Importers<sup>[6](https://learn.microsoft.com/en-us/sql/samples/wide-world-importers-oltp-install-configure?view=sql-server-ver16#azure-sql-database)</sup> as Azure SQL database. An S0 DTU on Standard tier with 50GB would be sufficient.
-* Grant the Service Principal created earlier _db_owner_ permission to Wide World Importers similar to SQL script in step 5
+* Grant the Service Principal created earlier _db_owner_ permission to Wide World Importers using the same SQL script in step 5
 * From the Fabric portal, create connection to Wide World Importers. Authenticate using Service Principal method. Take note of the Connection ID, you will need this later.
 
 7. **Connect Git Repository**: Connect your workspace to your Git repository <sup>[7](https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-get-started?tabs=github%2CGitHub%2Ccommit-to-git#connect-a-workspace-to-a-git-repo)</sup>. Set your preferred branch and Git folder as *workspace*, then connect and sync.
