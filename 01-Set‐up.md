@@ -4,15 +4,14 @@
 2. **Provision Fabric Capacity**: Run the GitHub Action Workflow [iac-fabric-dataplatform.yml](https://github.com/bennyaustin/fabric-accelerator/blob/main/.github/workflows/iac-fabric-dataplatform.yml) to provision Fabric Capacity and related cloud resources. Follow the instructions in [Infrastructure as Code (IaC) Bicep](https://github.com/bennyaustin/fabric-accelerator/wiki/07-IaC-Bicep) to configure and execute the workflow.
 3. **Create a Workspace**: From your Fabric portal at [fabric.microsoft.com](fabric.microsoft.com), create a new workspace. Assign the Fabric capacity created in step 2 to your workspace <sup>[1](https://learn.microsoft.com/en-us/fabric/get-started/workspaces#license-mode)</sup>. Take note of the workspace ID <sup>[2](https://learn.microsoft.com/en-us/fabric/admin/portal-workspace#identify-your-workspace-id)</sup>, you will need this later.
 4. **Create a Service Principal**: Create <sup>[3](https://learn.microsoft.com/en-us/entra/identity-platform/howto-create-service-principal-portal)</sup> or reuse an existing Service Principal. Take note of the Application (client) ID and the secret, as they will be used to authenticate the Azure SQL database provisioned in step 2.
-5. **Create controlDB connection**: 
-    - Connect to controlDB Azure SQL database and grant _db_owner_ permission to the Service Principal
+5. **Create controlDB connection**: Connect to controlDB Azure SQL database and grant _db_owner_ permission to the Service Principal
 ```sql
 CREATE USER [<service_principal>] FROM EXTERNAL PROVIDER
 GO
 EXEC sp_addrolemember 'db_owner', [<service_principal>]
 GO
 ```
-    - From Fabric portal create connection to controlDB<sup>[4](https://learn.microsoft.com/en-us/fabric/data-factory/connector-azure-sql-database#set-up-your-connection-in-a-data-pipeline)</sup>. Authenticate using Service Principal method using credentials from step 4.
+Then from Fabric portal create connection to controlDB<sup>[4](https://learn.microsoft.com/en-us/fabric/data-factory/connector-azure-sql-database#set-up-your-connection-in-a-data-pipeline)</sup>. Authenticate using Service Principal method using credentials from step 4. Take note of the connection ID, you will need this later.
 
 6. **Connect Git Repository**: Connect your workspace to your Git repository <sup>[2](https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-get-started?tabs=github%2CGitHub%2Ccommit-to-git#connect-a-workspace-to-a-git-repo)</sup>. Set your preferred branch and Git folder as *workspace*, then connect and sync.
 7. **Sync Updates**: From your Fabric workspace, sync updates to get the latest version of the accelerator artifacts in these workspace folders -  **lakehouse, notebook, pipeline, warehouse**.
