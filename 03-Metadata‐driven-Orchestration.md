@@ -25,5 +25,10 @@ The [Extract Load Transform (ELT) framework](https://github.com/bennyaustin/elt-
 ***
 # Deploy controlDB
 
+1. **Clone or Fork the Repository**: Start by cloning or forking the repository from [github.com/bennyaustin/elt-framework](https://github.com/bennyaustin/elt-framework).
+
+2. **Run the ControlDB Deployment**: Hit the Run Workflow on GitHub cction [ControlDB-deployment.yml](https://github.com/bennyaustin/elt-framework/actions/workflows/ControlDB-deployment.yml) to deploy database objects.
+
+
 ***
 For more details, visit [ELT Framework Wiki](https://github.com/bennyaustin/elt-framework/wiki)
