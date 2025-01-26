@@ -33,7 +33,7 @@ The [Extract Load Transform (ELT) framework](https://github.com/bennyaustin/elt-
 
 This GitHub Action requires the following repository secrets:
 
-- **CLIENT_ID*: Client/Application ID of the Service Principal.
+- **CLIENT_ID**: Client/Application ID of the Service Principal.
 - **CLIENT_SECRET**: Service Principal Secret.
 - **CONTROLDB_CONNECTIONSTRING**: controlDB connection string in service principal authentication format.
 ```
