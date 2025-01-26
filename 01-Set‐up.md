@@ -40,7 +40,7 @@ Commit and push the updates to branch. Hold off the pull request until next step
 
 9. **Sync Updates**: From your Fabric workspace, sync updates to get the latest version of the accelerator Fabric items.
 
-10. **Deploy controlDB objects**: 
+10. **Deploy controlDB objects**: Follow the instructions in [Deploy controlDB](https://github.com/bennyaustin/fabric-accelerator/wiki/03-Metadata%E2%80%90driven-Orchestration#deploy-controldb) to deploy ELT Framework database objects.
 
 11. **Run pipeline to create sample ELT Framework metadata**:
 
