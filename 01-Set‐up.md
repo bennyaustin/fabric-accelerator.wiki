@@ -3,7 +3,7 @@
 1. **Clone or Fork the Repository**: Start by cloning or forking the repository from [github.com/bennyaustin/fabric-accelerator](github.com/bennyaustin/fabric-accelerator).
 
 2. **Provision Fabric Capacity**: Run the GitHub Action Workflow [iac-fabric-dataplatform.yml](https://github.com/bennyaustin/fabric-accelerator/blob/main/.github/workflows/iac-fabric-dataplatform.yml) to provision Fabric Capacity and related cloud resources. Follow the instructions in [Infrastructure as Code (IaC) Bicep](https://github.com/bennyaustin/fabric-accelerator/wiki/07-IaC-Bicep) to configure and execute the workflow.
-From the Fabric admin portal navigate to the Capacity Settings and take note of the Capacity ID <sup>[1](https://learn.microsoft.com/en-us/fabric/admin/capacity-settings?tabs=power-bi-premium#capacity-settings)</sup>, you will need this later.
+Once provisioning is done, from the Fabric admin portal navigate to the Capacity Settings and take note of the Capacity ID <sup>[1](https://learn.microsoft.com/en-us/fabric/admin/capacity-settings?tabs=power-bi-premium#capacity-settings)</sup>, you will need this later.
 
 3. **Create a Workspace**: From your Fabric portal at [fabric.microsoft.com](fabric.microsoft.com), create a new workspace. Assign the Fabric capacity created in step 2 to your workspace <sup>[2](https://learn.microsoft.com/en-us/fabric/get-started/workspaces#license-mode)</sup>. Take note of the Workspace ID <sup>[3](https://learn.microsoft.com/en-us/fabric/admin/portal-workspace#identify-your-workspace-id)</sup>, you will need this later.
 
