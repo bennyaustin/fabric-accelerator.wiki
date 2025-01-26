@@ -38,7 +38,7 @@ Commit and push the updates to branch. Hold the pull request till next step.
 
 8. **Connect Git Repository**: Connect your workspace to your Git repository <sup>[7](https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-get-started?tabs=github%2CGitHub%2Ccommit-to-git#connect-a-workspace-to-a-git-repo)</sup>. Set your preferred branch to the one in previous step that has the refactored IDs. Set the Git folder as *workspace*, then connect and sync. Once the sync is successful, PR this branch to main. This will be you baseline code going forward.
 
-9. **Sync Updates**: From your Fabric workspace, sync updates to get the latest version of the accelerator artifacts in these workspace folders -  **lakehouse, notebook, pipeline, warehouse**.
+9. **Sync Updates**: From your Fabric workspace, sync updates to get the latest version of the accelerator Fabric items.
 
 10. **Deploy controlDB objects**: 
 
