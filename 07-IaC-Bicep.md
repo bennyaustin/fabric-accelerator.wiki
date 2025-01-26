@@ -1,6 +1,6 @@
 # GitHub Action
 
-The GitHub Action [workflows/iac-fabric-dataplatform.yml](https://github.com/bennyaustin/fabric-accelerator/blob/main/.github/workflows/iac-fabric-dataplatform.yml) triggers the IaC Bicep scripts to deploy cloud resources. A pull request to the bicep folder automatically triggers this action.
+The GitHub Action [workflows/iac-fabric-dataplatform.yml](https://github.com/bennyaustin/fabric-accelerator/blob/main/.github/workflows/iac-fabric-dataplatform.yml) triggers the IaC Bicep scripts to deploy cloud resources. Hit the _Run Workflow_ on Provision Fabric Data Platform action to trigger the workflow.
 
 **Pre-Requisite:** Create a Service Principal with Contributor and User Access Administrator roles to the subscription <sup>[1](https://learn.microsoft.com/en-us/entra/identity-platform/howto-create-service-principal-portal)</sup>.
 
