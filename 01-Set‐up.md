@@ -26,6 +26,10 @@ GO
 
 7. **Refactor Connection IDs**:
 
+|Description|Find|Replace|
+|-----------|----|-------|
+|Capacity ID|e4eb626a-4082-4143-983d-6fc9284b74cd|your Capacity ID from step2|
+
 8. **Connect Git Repository**: Connect your workspace to your Git repository <sup>[7](https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-get-started?tabs=github%2CGitHub%2Ccommit-to-git#connect-a-workspace-to-a-git-repo)</sup>. Set your preferred branch and Git folder as *workspace*, then connect and sync.
 
 9. **Sync Updates**: From your Fabric workspace, sync updates to get the latest version of the accelerator artifacts in these workspace folders -  **lakehouse, notebook, pipeline, warehouse**.
