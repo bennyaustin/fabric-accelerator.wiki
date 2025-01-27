@@ -47,7 +47,7 @@ order by L1TransformInstanceID
 
 ```
 
-**Understand ELT Framework Concepts**: It is recommended to read the wiki of the ELT framework to understand the concepts of ingestion definition, instances, L1 Transformation, and L2 Transformation.
+**Understand ELT Framework Concepts**: It is recommended to read the wiki of the ELT framework to understand the [concepts](https://github.com/bennyaustin/elt-framework/wiki/02-Concepts) of ingestion definition, instances, L1 Transformation, and L2 Transformation.
 
 Then run the generic _Master ELT ASQL_ pipeline that uses this metadata. Observe how the pipeline is built to integrate with the ELT Framework. Monitor the pipeline execution to understand the sequence of execution.
 
