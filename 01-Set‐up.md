@@ -23,7 +23,7 @@ GO
 * Grant the Service Principal created earlier _db_owner_ permission to Wide World Importers using the same SQL script in step 5
 * From the Fabric portal, create connection to Wide World Importers. Authenticate using Service Principal method. Take note of the Connection ID, you will need this later.
 
-7. **Refactor Connection IDs**: Open the repo folder in VS Code. Create a branch from main. On this branch, search and replace all these GUIDs with the values you took note.
+7. **Refactor Connection IDs**: Open the repo folder in VS Code. Create a branch from main. Search and replace all these GUIDs with the values you took note earlier.
 
 |Description|Find|Replace All|
 |-----------|----|-------|
