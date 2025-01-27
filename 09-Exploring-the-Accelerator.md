@@ -1,6 +1,6 @@
-**Create Metadata for ELT Framework**: Begin by creating sample metadata to extract data from Wide World Importers. Navigate to the data factory pipeline _wwi-elt-framework pipeline_. Set the variable _NotebookID_L1Transform-Generic-Fabric_ to ID of _L1Transform-Generic-Fabric_ notebook, then run the pipeline
+1. **Create Metadata for ELT Framework**: Begin by creating sample metadata to extract data from Wide World Importers. Navigate to the data factory pipeline _wwi-elt-framework pipeline_. Set the variable _NotebookID_L1Transform-Generic-Fabric_ to ID of _L1Transform-Generic-Fabric_ notebook, then run the pipeline
 
-**SQL Queries to Understand Metadata**: Execute the following SQL queries one at a time to understand what the metadata represents. 
+2. **SQL Queries to Understand Metadata**: Execute the following SQL queries one at a time to understand what the metadata represents. 
 
 ```sql
 Declare @SourceSystem VARCHAR(50), @StreamName VARCHAR(100)
@@ -47,9 +47,9 @@ order by L1TransformInstanceID
 
 ```
 
-**Understand ELT Framework Concepts**: It is recommended to read the wiki of the ELT framework to understand the [concepts](https://github.com/bennyaustin/elt-framework/wiki/02-Concepts) of ingestion definition, instances, L1 Transformation, and L2 Transformation.
+3. **Understand ELT Framework Concepts**: It is recommended to read the wiki of the ELT framework to understand the [concepts](https://github.com/bennyaustin/elt-framework/wiki/02-Concepts) of ingestion definition, instances, L1 Transformation, and L2 Transformation.
 
-**Run Master ELT ASQL Pipeline**: After running the above queries, execute the generic _Master ELT ASQL_ pipeline that uses this metadata. Observe how the pipeline integrates with the ELT Framework and monitor its execution to understand the sequence.
+4. **Run Master ELT ASQL Pipeline**: After running the above queries, execute the generic _Master ELT ASQL_ pipeline that uses this metadata. Observe how the pipeline integrates with the ELT Framework and monitor its execution to understand the sequence.
 
 |Parameter|Description|Recommended Default Value|
 |---------|-----------|-------------|
