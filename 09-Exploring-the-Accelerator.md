@@ -63,4 +63,6 @@ Then run the generic _Master ELT ASQL_ pipeline that uses this metadata. Observe
 |GoldWorkspaceID|Gold Workspace ID|Replace with value relevant for your Workspace ID for e.g. 7e89660-0646-4c6d-b003-185d3a3234b6|
 |GoldDWEndpoint|Gold DW Endpoint|Replace with value relevant for your Workspace ID for e.g. 2ipjetq4tn6elkixc3xundvzbi-u4ai3dmkby5u5daorxfpvr5n5q.datawarehouse.fabric.microsoft.com|
 
+With these parameters the pipeline will fetch other metadat from controlB, land data from Wide World Importer tables to OneLake lh_bronze, then does a Level 1 transformation to OneLake lh_silver using Spark notebooks and finally does an aggregated snapshot as Level 2 Transformation in dw_gold using stored procedures
+
 
