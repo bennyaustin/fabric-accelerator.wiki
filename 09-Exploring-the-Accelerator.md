@@ -50,11 +50,17 @@ order by L1TransformInstanceID
 ```
 Then run the generic _Master ELT ASQL_ pipeline that uses this metadata. Observe how the pipeline is built to integrate with the ELT Framework. Monitor the pipeline execution to understand the sequence of execution.
 
-|Parameter|Description|Default Value|
+|Parameter|Description|Recommended Default Value|
 |---------|-----------|-------------|
 |SourceSystemName|Metadata of data source|WWI|
 |StreamName|Metadata of table/entity name|Usually left blank to load all tables. For now maybe set it to a Stream Name like Colors to run end to end on one table|
 |DelayTransformation|Flag to indicate whether the Level 1 Transformation of data is done as part of ingestion or delayed and done in another schedule|0|
-
+|BronzeObjectID|Bronze Lakehouse ID|Replace with value relevant for your lh_bronze Lakehouse ID for e.g. c6c5024f-de55-45ca-a79a-decbe16235e3|
+|BronzeWorkspaceID|Bronze Workspace ID|Replace with value relevant for your Workspace ID for e.g. 7e89660-0646-4c6d-b003-185d3a3234b6|
+|SilverObjectID|Silver Lakehouse ID|Replace with value relevant for your lh_silver Lakehouse ID for e.g. c6c5024f-de55-45ca-a79a-decbe16235e3|
+|SilverWorkspaceID|Silver Workspace ID|Replace with value relevant for your Workspace ID for e.g. 7e89660-0646-4c6d-b003-185d3a3234b6|
+|GoldObjectID|Gold DW ID|Replace with value relevant for your dw_gold Lakehouse ID for e.g. 7e2bbf6b-43fb-498c-90e3-56199c8c3b5e|
+|GoldWorkspaceID|Gold Workspace ID|Replace with value relevant for your Workspace ID for e.g. 7e89660-0646-4c6d-b003-185d3a3234b6|
+|GoldDWEndpoint|Gold DW Endpoint|Replace with value relevant for your Workspace ID for e.g. 2ipjetq4tn6elkixc3xundvzbi-u4ai3dmkby5u5daorxfpvr5n5q.datawarehouse.fabric.microsoft.com|
 
 
