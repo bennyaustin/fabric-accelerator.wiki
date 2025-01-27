@@ -1,4 +1,4 @@
-**Extract data from Wide World Importers**: Begin by creating sample metadata to extract data from Wide World Importers. Navigate to the data factory pipeline _wwi-elt-framework pipeline_. Set the variable _NotebookID_L1Transform-Generic-Fabric_ to ID of _L1Transform-Generic-Fabric_ notebook, then run the pipeline
+**Create Metadata for ELT Framework**: Begin by creating sample metadata to extract data from Wide World Importers. Navigate to the data factory pipeline _wwi-elt-framework pipeline_. Set the variable _NotebookID_L1Transform-Generic-Fabric_ to ID of _L1Transform-Generic-Fabric_ notebook, then run the pipeline
 
 **SQL Queries to Understand Metadata**: Execute the following SQL queries one at a time to understand what the metadata represents. 
 
