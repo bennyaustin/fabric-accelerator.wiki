@@ -39,7 +39,11 @@ Commit and push the updates to branch. Hold off the pull request until next step
 
 9. **Sync Updates**: From your Fabric workspace, sync updates to get the latest version of the accelerator Fabric items.
 
-10. **Deploy controlDB objects**: Follow the instructions in [Deploy controlDB](https://github.com/bennyaustin/fabric-accelerator/wiki/03-Metadata%E2%80%90driven-Orchestration#deploy-controldb) to deploy ELT Framework database objects.
+10. **Update Lakehouse References**: Once sync is successful, update the missing Lakehouse references in these notebooks to _lh_silver_.
+    - L1Transform-Generic-Fabric
+    - Optimize Delta Lake Tables
 
-11. **Run pipeline to create sample ELT Framework metadata**:
+11. **Deploy controlDB objects**: Follow the instructions in [Deploy controlDB](https://github.com/bennyaustin/fabric-accelerator/wiki/03-Metadata%E2%80%90driven-Orchestration#deploy-controldb) to deploy ELT Framework database objects.
+
+12. **Run pipeline to create sample ELT Framework metadata**:
 
