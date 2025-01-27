@@ -45,5 +45,10 @@ Commit and push the updates to branch. Hold off the pull request until next step
 
 11. **Deploy controlDB objects**: Follow the instructions in [Deploy controlDB](https://github.com/bennyaustin/fabric-accelerator/wiki/03-Metadata%E2%80%90driven-Orchestration#deploy-controldb) to deploy ELT Framework database objects.
 
-12. **Run pipeline to create sample ELT Framework metadata**:
+The baseline deployment of the Fabric Accelerator is complete. You can now explore its features and extend them as needed.
+
+***
+# Exploring the Accelerator
+
+1. **Run pipeline to create sample ELT Framework metadata**:
 
