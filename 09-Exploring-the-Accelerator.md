@@ -1,6 +1,6 @@
-**Extract data from Wide World Importers: ** Begin by creating sample metadata to extract data from Wide World Importers. Navigate to the data factory pipeline _wwi-elt-framework pipeline_. Set the variable _NotebookID_L1Transform-Generic-Fabric_ to ID of _L1Transform-Generic-Fabric_ notebook, then run the pipeline
+**Extract data from Wide World Importers**: Begin by creating sample metadata to extract data from Wide World Importers. Navigate to the data factory pipeline _wwi-elt-framework pipeline_. Set the variable _NotebookID_L1Transform-Generic-Fabric_ to ID of _L1Transform-Generic-Fabric_ notebook, then run the pipeline
 
-**SQL Queries to Understand Metadata: ** Execute the following SQL queries one at a time to understand what the metadata represents. 
+**SQL Queries to Understand Metadata**: Execute the following SQL queries one at a time to understand what the metadata represents. 
 
 ```sql
 Declare @SourceSystem VARCHAR(50), @StreamName VARCHAR(100)
@@ -47,7 +47,7 @@ order by L1TransformInstanceID
 
 ```
 
-**Understand ELT Framework Concepts: ** It is recommended to read the wiki of the ELT framework to understand the concepts of ingestion definition, instances, L1 Transformation, and L2 Transformation.
+**Understand ELT Framework Concepts**: It is recommended to read the wiki of the ELT framework to understand the concepts of ingestion definition, instances, L1 Transformation, and L2 Transformation.
 
 Then run the generic _Master ELT ASQL_ pipeline that uses this metadata. Observe how the pipeline is built to integrate with the ELT Framework. Monitor the pipeline execution to understand the sequence of execution.
 
