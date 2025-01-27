@@ -1,1 +1,52 @@
-Test
+Create sample metadata to extract data from Wide World Importers.
+Navigate to the data factory pipeline _wwi-elt-framework pipeline_. 
+Update variable _NotebookID_L1Transform-Generic-Fabric_ to ID of _L1Transform-Generic-Fabric_ notebook and the run the pipeline
+
+Run these SQL queries one at a time to understand what the metadata represents. Would recommended reading the wiki of ELT framework to understand the concepts of ingestion definition, instances, L1 Transformation and L2 Transformation
+
+```sql
+Declare @SourceSystem VARCHAR(50), @StreamName VARCHAR(100)
+
+SET @SourceSystem='WWI'
+SET @StreamName = NULL
+
+ -- Ingest Definition
+ select * from  ELT.IngestDefinition
+ where SourceSystemName = @SourceSystem
+ and StreamName like  ISNULL(@StreamName,'%')
+
+ --Next Ingestion
+EXEC ELT.GetIngestDefinition @SourceSystem,@StreamName,50
+
+--Historical Ingest Instances
+ select * from ELT.IngestInstance
+ where IngestID IN (SELECT IngestID from  ELT.IngestDefinition where SourceSystemName = @SourceSystem and StreamName like  ISNULL(@StreamName,'%'))
+ Order by IngestInstanceID DESC
+
+--L1 Transform Definition
+ select * from ELT.L1TransformDefinition
+ where IngestID IN (SELECT IngestID from  ELT.IngestDefinition where SourceSystemName = @SourceSystem and StreamName like  ISNULL(@StreamName,'%'))
+
+--Next L1 Transform Instances
+EXEC ELT.GetTransformInstance_L1 @SourceSystem, @StreamName
+
+--Historical L1 Transform Instances
+select * from ELT.L1TransformInstance
+where IngestID IN (SELECT IngestID from  ELT.IngestDefinition where SourceSystemName = @SourceSystem and StreamName like  ISNULL(@StreamName,'%'))
+order by L1TransformInstanceID
+
+--L2 Transform Definition
+ select * from ELT.L2TransformDefinition
+ where IngestID IN (SELECT IngestID from  ELT.IngestDefinition where SourceSystemName = @SourceSystem and StreamName like  ISNULL(@StreamName,'%'))
+
+ --Next L2 Transform Instances
+ EXEC ELT.GetTransformInstance_L2 @SourceSystem, @StreamName
+
+ --Historical L1 Transform Instances
+ select * from ELT.L2TransformInstance
+ where IngestID IN (SELECT IngestID from  ELT.IngestDefinition where SourceSystemName = @SourceSystem and StreamName like  ISNULL(@StreamName,'%'))
+ order by L2TransformInstanceID
+
+```
+
+
