@@ -22,6 +22,8 @@ The [Extract Load Transform (ELT) framework](https://github.com/bennyaustin/elt-
 
 * **On-demand Pipeline and Transformation Management:** Enable or disable pipelines and transformations as needed.
 
+To know more about ELT Framework, visit [ELT Framework Wiki](https://github.com/bennyaustin/elt-framework/wiki)
+
 ***
 # Deploy controlDB
 
@@ -51,7 +53,3 @@ This GitHub Action requires the following repository secrets:
 Server=<SQL Server>;Authentication=Active Directory Service Principal; Encrypt=True;Database=controlDB;User Id=<Service Principal Client/Application ID>;Password=<Service Principal Secret>
 ```
 Now, hit the Run Workflow on GitHub action [ControlDB-deployment.yml](https://github.com/bennyaustin/elt-framework/actions/workflows/ControlDB-deployment.yml) to deploy database objects.
-
-
-***
-To know more about ELT Framework, visit [ELT Framework Wiki](https://github.com/bennyaustin/elt-framework/wiki)
