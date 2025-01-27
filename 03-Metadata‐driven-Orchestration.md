@@ -54,4 +54,4 @@ Now, hit the Run Workflow on GitHub action [ControlDB-deployment.yml](https://gi
 
 
 ***
-For more details, visit [ELT Framework Wiki](https://github.com/bennyaustin/elt-framework/wiki)
+To know more about ELT Framework, visit [ELT Framework Wiki](https://github.com/bennyaustin/elt-framework/wiki)
