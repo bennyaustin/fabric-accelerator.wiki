@@ -54,5 +54,7 @@ Then run the generic _Master ELT ASQL_ pipeline that uses this metadata. Observe
 |---------|-----------|-------------|
 |SourceSystemName|Metadata of data source|WWI|
 |StreamName|Metadata of table/entity name|Usually left blank to load all tables. For now maybe set it to a Stream Name like Colors to run end to end on one table|
+|DelayTransformation|Flag to indicate whether the Level 1 Transformation of data is done as part of ingestion or delayed and done in another schedule|0|
+
 
 
