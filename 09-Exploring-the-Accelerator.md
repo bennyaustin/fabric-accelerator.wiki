@@ -48,5 +48,11 @@ order by L1TransformInstanceID
  order by L2TransformInstanceID
 
 ```
+Then run the generic _Master ELT ASQL_ pipeline that uses this metadata. Observe how the pipeline is built to integrate with the ELT Framework. Monitor the pipeline execution to understand the sequence of execution.
+
+|Parameter|Description|Default Value|
+|---------|-----------|-------------|
+|SourceSystemName|Metadata of data source|WWI|
+|StreamName|Metadata of table/entity name|Usually left blank to load all tables. For now maybe set it to a Stream Name like Colors to run end to end on one table|
 
 
