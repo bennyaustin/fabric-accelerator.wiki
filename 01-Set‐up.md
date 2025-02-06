@@ -44,8 +44,18 @@ Commit and push the updates to branch. Hold off the pull request until next step
     - Optimize Delta Lake Tables
 
 11. **Update EnvSettings Notebook**: From your workspace, navigate to EnvSettings notebook and update these variables
+
 |Variable|Description|Default Value|
 |--------|-----------|-------------|
+|bronzeWorkspaceId| Fabric Workspace ID for the Bronze medallion layer|your Workspace ID from step 3|
+|bronzeLakehouseName| Bronze Lakehouse name. Set to None if not applicable.
+|bronzeDatawarehouseName| Bronze data warehouse name. Set to None if not applicable| None
+|silverWorkspaceId| Fabric Workspace ID for the Silver medallion layer. Use the same ID if all medallion layers are in the same workspace| your Workspace ID from step 3|
+|silverLakehouseName| Silver Lakehouse name. Set to None if not applicable.| 
+|silverDatawarehouseName| Silver data warehouse name. Set to None if not applicable| None
+|goldWorkspaceId| Fabric Workspace ID for the Gold medallion layer. Use the same ID if all medallion layers are in the same workspace| your Workspace ID from step 3|
+|goldLakehouseName| Gold Lakehouse name. Set to None if not applicable| None
+|goldDatawarehouseName| Gold data warehouse name. Set to None if not applicable.
 
 12. **Deploy controlDB objects**: Follow the instructions in [Deploy controlDB](https://github.com/bennyaustin/fabric-accelerator/wiki/03-Metadata%E2%80%90driven-Orchestration#deploy-controldb) to deploy ELT Framework database objects.
 
