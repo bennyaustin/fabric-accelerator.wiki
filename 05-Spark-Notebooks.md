@@ -41,7 +41,7 @@ Supported functions include:
 * The number of rows impacted is returned to the calling data factory pipeline.
 
 # EnvSettings
-Use the EnvSettings notebook to set environment (prod/non-prod) specific variables that can be referenced in other spark notebooks. These variables need to set once in each environment
+Use the [EnvSettings](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/EnvSettings.Notebook) notebook to set environment (prod/non-prod) specific variables that can be referenced in other spark notebooks. These variables need to set once in each environment
 - **bronzeWorkspaceId**: Fabric Workspace ID for the Bronze medallion layer
 - **bronzeLakehouseName**: Bronze Lakehouse name. Set to None if not applicable.
 - **bronzeDatawarehouseName**: Bronze data warehouse name. Set to None if not applicable
