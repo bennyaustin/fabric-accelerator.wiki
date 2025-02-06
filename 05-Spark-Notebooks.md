@@ -39,3 +39,6 @@ Supported functions include:
 * It calls functions from the CommonTransforms notebook to cleanse, enrich, and curate raw data from the OneLake bronze layer. 
 * It then calls functions from the DeltaLakeFunctions notebook to insert, update, or upsert data into the Lakehouse in the OneLake silver layer. 
 * The number of rows impacted is returned to the calling data factory pipeline.
+
+# EnvSettings
+Use the EnvSettings notebook to set environment (prod/non-prod) specific variables that can be referenced in other spark notebooks. These variables need to set once in each environment
