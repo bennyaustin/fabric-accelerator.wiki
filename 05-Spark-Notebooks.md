@@ -42,3 +42,14 @@ Supported functions include:
 
 # EnvSettings
 Use the EnvSettings notebook to set environment (prod/non-prod) specific variables that can be referenced in other spark notebooks. These variables need to set once in each environment
+- **bronzeWorkspaceId**: Fabric Workspace ID for the Bronze medallion layer
+- **bronzeLakehouseName**: Bronze Lakehouse name. Set to None if not applicable.
+- **bronzeDatawarehouseName**: Bronze data warehouse name. Set to None if not applicable
+
+- **silverWorkspaceId**: Fabric Workspace ID for the Silver medallion layer. Use the same ID if all medallion layers are in the same workspace.
+- **silverLakehouseName**: Silver Lakehouse name. Set to None if not applicable.
+- **silverDatawarehouseName**: Silver data warehouse name. Set to None if not applicable.
+
+- **goldWorkspaceId**: Fabric Workspace ID for the Gold medallion layer. Use the same ID if all medallion layers are in the same workspace.
+- **goldLakehouseName**: Gold Lakehouse name. Set to None if not applicable.
+- **goldDatawarehouseName**: Gold data warehouse name. Set to None if not applicable.
