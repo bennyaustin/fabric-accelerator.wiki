@@ -1,6 +1,3 @@
-# Table of Contents
-***
-
 ## Getting Started
 ### Set-up
 ### Explore
