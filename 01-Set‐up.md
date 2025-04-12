@@ -8,7 +8,7 @@
 
 4. **Create a Service Principal**: Create <sup>[4](https://learn.microsoft.com/en-us/entra/identity-platform/howto-create-service-principal-portal)</sup> or reuse an existing Service Principal. Take note of the Application (client) ID and the secret, as they will be used to authenticate the Azure SQL database provisioned in step 2.
 
-5. **Create controlDB connection**: Next, create a Fabric connection to controlDB
+5. **Create controlDB connection**: Next, create a Fabric connection to controlDB by following these steps
 * Connect to controlDB Azure SQL database and grant _db_owner_ permission to the Service Principal
 ```sql
 CREATE USER [<service_principal>] FROM EXTERNAL PROVIDER
