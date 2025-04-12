@@ -23,7 +23,7 @@ GO
 * Grant the Service Principal created earlier _db_owner_ permission to Wide World Importers using the same SQL script in step 5
 * From the Fabric portal, create connection to Wide World Importers. Authenticate using Service Principal method. Take note of the Connection ID, you will need this later.
 
-7. **Refactor Connection IDs**: Open the repo folder in VS Code. Create a branch from main. Search and replace all these GUIDs with the values you took note earlier.
+7. **Refactor Connection IDs**: Create a branch from main. Open the repo folder in VS Code and connect to the newly created branch. Search and replace all these GUIDs with the values you took note earlier.
 
 |Description|Find|Replace All|
 |-----------|----|-------|
@@ -32,6 +32,7 @@ GO
 |Fabric Workspace ID|8d8d00a7-0e8a-4e3b-8c0e-8dcafac7adec|your Workspace ID from step 3|
 |controlDB Connection ID|91ecdff4-3ab7-4bbb-b6e0-682881c0540d|your control DB Connection ID from step 5|
 |Wide World Importers Connection ID|a0a57e51-5032-4e46-b0f0-493c9d2f51c9|your WWI Connection ID from step 6|
+|Fabric Tenant Id|4e921ed2-9b1c-457c-a917-16ef468eb90a|From the Fabric portal, click the Help & Support icon (?) and select About Fabric. Take note of the Fabric Tenant Id from the ctid part of Tenant URL: <span>https://app.fabric.microsoft.com/home?ctid=FabricTenantId</span>|
 
 Commit and push the updates to branch. Hold off the pull request until next step.
 
