@@ -17,4 +17,6 @@
 ### Analytics
 * [ELT Insights](https://github.com/bennyaustin/fabric-accelerator/wiki/08-ELT-Insights)
 
+***
+
 [Home](https://github.com/bennyaustin/fabric-accelerator/wiki)
