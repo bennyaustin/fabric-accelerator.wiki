@@ -4,7 +4,8 @@
 ### Architecture
 * Hot Path
 * Cold Path
-## Metadata-driven ELT Framework
+### Metadata-driven Orchestration
+* [ELT Framework](https://github.com/bennyaustin/fabric-accelerator/wiki/03-Metadata%E2%80%90driven-Orchestration)
 ## Reusable Fabric Items
 ## Monitoring and Alerts
 ## Analytics
