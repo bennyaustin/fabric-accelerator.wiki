@@ -1,6 +1,6 @@
 # Architecture Diagram
 The accelerator uses a medallion architecture for both the batch and real-time workloads. 
-* **Hot Path:** For real-time workloads
+* **Hot Path:** For real-time workloads.
 * **Cold Path:** For batch workloads.
 
 ![Architecture Diagram](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/Architecture.png)
