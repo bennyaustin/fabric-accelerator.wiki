@@ -1,5 +1,5 @@
 # Architecture Diagram
-The accelerator uses a medallion architecture. The medallion layers can be configured as either files, Lakehouse, or Data Warehouse in OneLake. In this setup, the bronze layer consists of files, the silver layer is a Lakehouse, and the gold layer is a Data Warehouse
+The accelerator uses a medallion architecture for both the cold and hot paths. The medallion layers can be configured as either files, Lakehouse, or Data Warehouse in OneLake. In this setup, the bronze layer consists of files, the silver layer is a Lakehouse, and the gold layer is a Data Warehouse
 
 ![Architecture Diagram](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/Architecture.png)
 
