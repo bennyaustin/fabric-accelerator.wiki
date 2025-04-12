@@ -6,6 +6,9 @@
 * Cold Path
 ### Metadata-driven Orchestration
 * [ELT Framework](https://github.com/bennyaustin/fabric-accelerator/wiki/03-Metadata%E2%80%90driven-Orchestration)
-## Reusable Fabric Items
-## Monitoring and Alerts
-## Analytics
+### Reusable Fabric Items
+* [Reusable Data Factory Pipelines](https://github.com/bennyaustin/fabric-accelerator/wiki/04-Data-Factory-Pipelines)
+* [Reusable Spark Notebooks](https://github.com/bennyaustin/fabric-accelerator/wiki/05-Spark-Notebooks)
+* [IaC Bicep](https://github.com/bennyaustin/fabric-accelerator/wiki/07-IaC-Bicep)
+### Monitoring and Alerts
+### Analytics
