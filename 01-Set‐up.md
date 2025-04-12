@@ -61,5 +61,5 @@ Commit and push the updates to branch. Hold off the pull request until next step
 
 **The baseline deployment of the Fabric Accelerator is now complete.** 
 
-You can now explore the features and extend them as needed. I recommend taking a [quick look at the accelerator](09-Exploring-the-Accelerator) before moving forward.
+You can now explore the features and extend them as needed. To get a good feel of how all these hang together, it's highly recommended to take a [quick look at the accelerator](09-Exploring-the-Accelerator) before moving forward.
 
