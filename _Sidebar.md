@@ -9,6 +9,7 @@
 ### Reusable Fabric Items
 * [Reusable Data Factory Pipelines](https://github.com/bennyaustin/fabric-accelerator/wiki/04-Data-Factory-Pipelines)
 * [Reusable Spark Notebooks](https://github.com/bennyaustin/fabric-accelerator/wiki/05-Spark-Notebooks)
+* Reusable RTI items
 * [IaC Bicep](https://github.com/bennyaustin/fabric-accelerator/wiki/07-IaC-Bicep)
 ### Monitoring and Alerts
 ### Analytics
