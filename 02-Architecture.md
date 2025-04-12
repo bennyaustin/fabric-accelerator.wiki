@@ -3,10 +3,10 @@ The accelerator uses a medallion architecture for both the cold and hot paths.
 * **Hot Path:** The medallion layers in the hot path consist of KQL database tables. Streaming data first lands as raw Kusto tables in the bronze layer, is processed by update policies into silver tables, and is then served to the analytics gold layer via materialized views.
 * **Cold Path:** The medallion layers in the cold path can be configured as files, Lakehouse, or Data Warehouse in OneLake. To demonstrate Fabric's seamless integration between different storage types in OneLake, this accelerator uses files for the bronze layer, Lakehouse for the silver layer, and Data Warehouse for the gold layer. You can easily reconfigure the medallion layers in any combination of files, Lakehouses, and Data Warehouses.
 
-![Architecture Diagram](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/ColdPath.png)
+![Architecture Diagram](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/Architecture.png)
 
 # Cold Path
-![Cold Path](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/Architecture.png)
+![Cold Path](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/ColdPath.png)
 1. The Data Factory pipelines ingest data from both cloud and on-premises sources into OneLake bronze layer. The on-premises sources need an [OPDG](https://learn.microsoft.com/en-us/fabric/data-factory/how-to-access-on-premises-data). 
 2. Data lands in the bronze layer in OneLake as files, where possible in parquet format as-is, without any transformation.
 3. The Spark notebooks then transform the raw data from the bronze layer. The curated data is then stored in silver layer of OneLake as Lakehouse tables. Here, the data is cleansed, flattened, and standardized while maintaining its grain. The bronze data can be transformed into one-to-one or one-to-many Lakehouse table(s).
