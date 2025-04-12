@@ -34,7 +34,7 @@ GO
 |Wide World Importers Connection ID|a0a57e51-5032-4e46-b0f0-493c9d2f51c9|your WWI Connection ID from step 6|
 |Fabric Tenant Id|4e921ed2-9b1c-457c-a917-16ef468eb90a|From Fabric portal, click the Help & Support icon (?) and select About Fabric. Take note of the Fabric Tenant Id from the **ctid** part of Tenant URL: https<nolink>://app.fabric.microsoft.com/home?ctid=FabricTenantId|
 
-After completing the find and replace, delete and move the folder **_es_fabricEvents.Eventstream_** to the recycle bin. Do not permanently delete it, as it is needed for the next step. This is a temporary workaround while Git sync issues are being addressed by the Fabric platform. Once done, commit and push the updates to branch. Hold off the pull request until next step.
+After completing the find and replace, delete and move the folder **_es_fabricEvents.Eventstream_** to the recycle bin. Do not permanently delete it, as it is needed for the next step. This is a temporary workaround while Git sync issues are being addressed by the Fabric platform. Once done, commit and push the updates to branch.
 
 8. **Connect Git Repository**: Connect your workspace to your Git repository <sup>[7](https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-get-started?tabs=github%2CGitHub%2Ccommit-to-git#connect-a-workspace-to-a-git-repo)</sup>. Set your preferred branch to the one in previous step that has the refactored IDs. Set the Git folder as *_workspace_*, then connect and sync. 
 
@@ -51,7 +51,9 @@ After completing the find and replace, delete and move the folder **_es_fabricEv
 |workspaceEvents|b22b1edd-6292-97ea-4089-fe9314ea1177|Object Id of kdb_fabricEvents KQL database. Open the KQL database in your workspace, and the ID is after /databases/ in the URL|
 |jobEvents|b22b1edd-6292-97ea-4089-fe9314ea1177|Object Id of kdb_fabricEvents KQL database. Open the KQL database in your workspace, and the ID is after /databases/ in the URL|
 
-10. **Sync Updates**: From your Fabric workspace, sync updates to get the latest version of the accelerator Fabric items. Once the sync is successful, PR this branch to main. This will be you baseline code going forward.
+Once done, commit and push the updates to branch.
+
+10. **Sync Updates**: From your Fabric workspace, sync updates to get the latest version of the accelerator Fabric items. Once the sync is successful, merge this branch to main through a Pull Request. This will be you baseline code going forward.
 
 11. **Update Lakehouse References**: Once sync is successful, update the missing Lakehouse references in these notebooks to _lh_silver_ as default.
     - L1Transform-Generic-Fabric
@@ -73,7 +75,7 @@ After completing the find and replace, delete and move the folder **_es_fabricEv
 
 13. **Deploy controlDB objects**: Follow the instructions in [Deploy controlDB](https://github.com/bennyaustin/fabric-accelerator/wiki/03-Metadata%E2%80%90driven-Orchestration#deploy-controldb) to deploy ELT Framework database objects.
 
-**The baseline deployment of the Fabric Accelerator is now complete.** 
+**The baseline deployment of the Fabric Accelerator is now complete. ** 
 
 You can now explore the features and extend them as needed. To get a good feel of how all these hang together, it's highly recommended to take a [quick look at the accelerator](09-Exploring-the-Accelerator) before taking the plunge.
 
