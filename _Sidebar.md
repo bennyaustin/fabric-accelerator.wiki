@@ -11,5 +11,7 @@
 * [Reusable Spark Notebooks](https://github.com/bennyaustin/fabric-accelerator/wiki/05-Spark-Notebooks)
 * Reusable RTI items
 * [IaC Bicep](https://github.com/bennyaustin/fabric-accelerator/wiki/07-IaC-Bicep)
-### Monitoring and Alerts
+### Observability
+* Fabric Events and Alerts
 ### Analytics
+* [ELT Insights](https://github.com/bennyaustin/fabric-accelerator/wiki/08-ELT-Insights)
