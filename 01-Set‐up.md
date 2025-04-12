@@ -34,9 +34,7 @@ GO
 |Wide World Importers Connection ID|a0a57e51-5032-4e46-b0f0-493c9d2f51c9|your WWI Connection ID from step 6|
 |Fabric Tenant Id|4e921ed2-9b1c-457c-a917-16ef468eb90a|From Fabric portal, click the Help & Support icon (?) and select About Fabric. Take note of the Fabric Tenant Id from the **ctid** part of Tenant URL: https<nolink>://app.fabric.microsoft.com/home?ctid=FabricTenantId|
 
-After completing the find and replace, delete and move the folder **_es_fabricEvents.Eventstream_** to the recycle bin. Do not permanently delete it, as it is needed for the next step. This is a temporary workaround while Git sync issues are being addressed by the Fabric platform.
-
-Commit and push the updates to branch. Hold off the pull request until next step.
+After completing the find and replace, delete and move the folder **_es_fabricEvents.Eventstream_** to the recycle bin. Do not permanently delete it, as it is needed for the next step. This is a temporary workaround while Git sync issues are being addressed by the Fabric platform. Once done, commit and push the updates to branch. Hold off the pull request until next step.
 
 8. **Connect Git Repository**: Connect your workspace to your Git repository <sup>[7](https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-get-started?tabs=github%2CGitHub%2Ccommit-to-git#connect-a-workspace-to-a-git-repo)</sup>. Set your preferred branch to the one in previous step that has the refactored IDs. Set the Git folder as *_workspace_*, then connect and sync. 
 
