@@ -1,6 +1,9 @@
 # Table of Contents
+***
 
 ## Getting Started
+### Set-up
+### Explore
 ## Architecture
 ### Hot Path
 ### Cold Path
