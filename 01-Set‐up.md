@@ -38,9 +38,9 @@ After completing the find and replace, delete and move the folder **_es_fabricEv
 
 8. **Connect Git Repository**: Connect your workspace to your Git repository <sup>[7](https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-get-started?tabs=github%2CGitHub%2Ccommit-to-git#connect-a-workspace-to-a-git-repo)</sup>. Set your preferred branch to the one in previous step that has the refactored IDs. Set the Git folder as *_workspace_*, then connect and sync. 
 
-9. **Sync Updates**: From your Fabric workspace, sync updates to get the latest version of the accelerator Fabric items. Once the sync is successful, PR this branch to main. This will be you baseline code going forward.
+10. **Sync Updates**: From your Fabric workspace, sync updates to get the latest version of the accelerator Fabric items. Once the sync is successful, PR this branch to main. This will be you baseline code going forward.
 
-10. **Update Lakehouse References**: Once sync is successful, update the missing Lakehouse references in these notebooks to _lh_silver_ as default.
+11. **Update Lakehouse References**: Once sync is successful, update the missing Lakehouse references in these notebooks to _lh_silver_ as default.
     - L1Transform-Generic-Fabric
     - Optimize Delta Lake Tables
 
@@ -58,9 +58,9 @@ After completing the find and replace, delete and move the folder **_es_fabricEv
 |goldLakehouseName| Gold Lakehouse name. Set to None if not applicable| None|
 |goldDatawarehouseName| Gold data warehouse name. Set to None if not applicable| dw_gold|
 
-12. **Deploy controlDB objects**: Follow the instructions in [Deploy controlDB](https://github.com/bennyaustin/fabric-accelerator/wiki/03-Metadata%E2%80%90driven-Orchestration#deploy-controldb) to deploy ELT Framework database objects.
+13. **Deploy controlDB objects**: Follow the instructions in [Deploy controlDB](https://github.com/bennyaustin/fabric-accelerator/wiki/03-Metadata%E2%80%90driven-Orchestration#deploy-controldb) to deploy ELT Framework database objects.
 
 **The baseline deployment of the Fabric Accelerator is now complete.** 
 
-You can now explore the features and extend them as needed. To get a good feel of how all these hang together, it's highly recommended to take a [quick look at the accelerator](09-Exploring-the-Accelerator) before moving forward.
+You can now explore the features and extend them as needed. To get a good feel of how all these hang together, it's highly recommended to take a [quick look at the accelerator](09-Exploring-the-Accelerator) before taking the plunge.
 
