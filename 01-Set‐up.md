@@ -38,9 +38,9 @@ After completing the find and replace, delete and move the folder **_es_fabricEv
 
 8. **Connect Git Repository**: Connect your workspace to your Git repository <sup>[7](https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-get-started?tabs=github%2CGitHub%2Ccommit-to-git#connect-a-workspace-to-a-git-repo)</sup>. Set your preferred branch to the one in previous step that has the refactored IDs. Set the Git folder as *_workspace_*, then connect and sync. 
 
-9. **Configure es_fabricEvents.Eventstream itemId**: From recycle bin, restore es_fabricEvents.Eventstream folder. Open evenstream.json file in VS Code. You will need the Object Id of Lakehouse, Data Warehouse and KQL Database. To get Object Id, open the Lakehouse/Data Warehouse/KQL Database in your workspace, and the ID is after /lakehouses/or /datawarehouses/ or /databases/ in your URL.
+9. **Configure es_fabricEvents.Eventstream itemId**: From recycle bin, restore es_fabricEvents.Eventstream folder. Open evenstream.json file in VS Code. You will need to replace **_itemId_** of the following entries in JSON file.
 
-|Description|Find|Replace itemId|
+|Description|Find itemId|Replace itemId|
 |-----------|----|-------|
 |lh-bronze-storage|c6c5024f-de55-45ca-a79a-decbe16235e3|Object Id of lh_bronze lakehouse. Open the lakehouse in your workspace, and the ID is after /lakehouses/ in the URL|
 |lh-silver-storage|cc80a0ab-603d-4df9-bdfc-c35a7e8ab095|Object Id of lh_silver lakehouse. Open the lakehouse in your workspace, and the ID is after /lakehouses/ in the URL|
