@@ -2,7 +2,7 @@
 * [Set-up](https://github.com/bennyaustin/fabric-accelerator/wiki/01-Set%E2%80%90up)
 * [Explore](https://github.com/bennyaustin/fabric-accelerator/wiki/09-Exploring-the-Accelerator)
 ### Architecture
-* Hot Path
+* [Hot Path](https://github.com/bennyaustin/fabric-accelerator/wiki/02-Architecture#hot-path)
 * [Cold Path](https://github.com/bennyaustin/fabric-accelerator/wiki/02-Architecture#cold-path)
 ### Metadata-driven Orchestration
 * [ELT Framework](https://github.com/bennyaustin/fabric-accelerator/wiki/03-Metadata%E2%80%90driven-Orchestration)
