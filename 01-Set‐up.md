@@ -43,9 +43,13 @@ After completing the find and replace, delete and move the folder **_es_fabricEv
 |Description|Find|Replace itemId|
 |-----------|----|-------|
 |lh-bronze-storage|c6c5024f-de55-45ca-a79a-decbe16235e3|Object Id of lh_bronze lakehouse. Open the lakehouse in your workspace, and the ID is after /lakehouses/ in the URL|
+|lh-silver-storage|cc80a0ab-603d-4df9-bdfc-c35a7e8ab095|Object Id of lh_silver lakehouse. Open the lakehouse in your workspace, and the ID is after /lakehouses/ in the URL|
 |dw-gold|7e2bbf6b-43fb-498c-90e3-56199c8c3b5e|Object Id of dw-gold data warehouse. Open the data warehouse in your workspace, and the ID is after /databases/ in the URL|
 |Master-ELT-ASQL|02b37a75-fb44-4efb-9d88-b6171a4d0d7d|Object Id of Master ETL ASQL data pipeline. Open the data pipeline in your workspace, and the ID is after /pipelines/ in the URL|
 |Optimize-DeltaLake-Tables|dcbe357b-2a94-4d28-a21f-8e2300e33f89|Object Id of Optimize DeltaLake Tables notebook. Open the notebook in your workspace, and the ID is after /synapsenotebooks/ in the URL|
+|storageEvents|b22b1edd-6292-97ea-4089-fe9314ea1177|Object Id of kdb_fabricEvents KQL database. Open the KQL database in your workspace, and the ID is after /databases/ in the URL|
+|workspaceEvents|b22b1edd-6292-97ea-4089-fe9314ea1177|Object Id of kdb_fabricEvents KQL database. Open the KQL database in your workspace, and the ID is after /databases/ in the URL|
+|jobEvents|b22b1edd-6292-97ea-4089-fe9314ea1177|Object Id of kdb_fabricEvents KQL database. Open the KQL database in your workspace, and the ID is after /databases/ in the URL|
 
 10. **Sync Updates**: From your Fabric workspace, sync updates to get the latest version of the accelerator Fabric items. Once the sync is successful, PR this branch to main. This will be you baseline code going forward.
 
