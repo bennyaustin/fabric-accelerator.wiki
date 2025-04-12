@@ -6,16 +6,15 @@ The accelerator uses a medallion architecture for both the batch and real-time w
 ![Architecture Diagram](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/Architecture.png)
 
 # Hot Path
-The medallion layers in the hot path consist of Kusto Query Language (KQL) database tables. Streaming data first lands as raw Kusto tables in the bronze layer, is processed by update policies into silver tables, and is then served to the analytics gold layer via materialized views.
+The medallion layers in the hot path consist of Kusto Query Language (KQL) database tables and materialized views. Streaming data first lands as raw Kusto tables in the bronze layer, is processed by update policies into silver tables, and is then served to the analytics gold layer via materialized views.
 
 ![Hot Path](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/HotPath.png)
-1. Streaming data sources from a variety of data sources are ingested using Event Streams. Organisation wide data sources as well as streaming data from Microsoft products and Fabric events are discovered through Real-Time Hub.
-2. Event Streams ingests, filters and routes data to different low latency write destinations like KQL database. The raw data in Kusto table constitutes the bronze layer.
-3. Update policies on Kusto tables transform and process the data from bronze tables to silver tables. The update policies are automatically triggered when new data is written to bronze table eliminating the need for special orchestration.
-4. Data from silver Kusto tables are aggregated by materialized views and this forms the gold layer for analytics.
-5. Analytics served by Real-Time Dashboards using KQL queries or Power BI Reports.
-6. Activator Alerts can be triggered for observability purposed for Event Streams, Real-Time Dashboards and Power BI Reports.
-
+1. Event Streams ingest data from various sources, including organization-wide data and streaming data from Microsoft products and Fabric events, discovered through Real-Time Hub.
+2. Event Streams filters and routes data to low latency destinations like KQL databases, where raw data forms the bronze layer.
+3. Update policies on Kusto tables transform data from bronze tables to silver tables. The update policies are automatically triggered when new data is written to bronze table eliminating the need for special orchestration.
+4. Data from silver Kusto tables are aggregated by materialized views to form the gold layer for analytics.
+5. Real-Time Dashboards serve analytics using KQL queries.
+6. Activator Alerts can be triggered for observability purposed from Event Streams, Real-Time Dashboards and Power BI Reports.
 
 # Cold Path
 The medallion layers in the cold path can be configured as files, Lakehouse, or Data Warehouse in OneLake. To demonstrate Fabric's seamless integration between different storage types in OneLake, this accelerator uses files for the bronze layer, Lakehouse for the silver layer, and Data Warehouse for the gold layer. You can easily reconfigure the medallion layers in any combination of files, Lakehouses, and Data Warehouses.
