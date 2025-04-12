@@ -3,7 +3,7 @@
 * [Explore](https://github.com/bennyaustin/fabric-accelerator/wiki/09-Exploring-the-Accelerator)
 ### Architecture
 * Hot Path
-* Cold Path
+* [Cold Path](https://github.com/bennyaustin/fabric-accelerator/wiki/02-Architecture#cold-path)
 ### Metadata-driven Orchestration
 * [ELT Framework](https://github.com/bennyaustin/fabric-accelerator/wiki/03-Metadata%E2%80%90driven-Orchestration)
 ### Reusable Fabric Items
