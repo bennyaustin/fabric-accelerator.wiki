@@ -1,7 +1,7 @@
 # Architecture Diagram
 The accelerator uses a medallion architecture for both the cold and hot paths. 
 * **Hot Path:** The medallion layers in the hot path consist of KQL database tables. Streaming data first lands as raw Kusto tables in the bronze layer, is processed by update policies into silver tables, and is then served to the analytics gold layer via materialized views.
-* **Cold Path:** The medallion layers in cold path can be configured as either files, Lakehouse, or Data Warehouse in OneLake. For this accelerator, the bronze layer consists of files, the silver layer is a Lakehouse, and the gold layer is a Data Warehouse
+* **Cold Path:** The medallion layers in the cold path can be configured as files, Lakehouse, or Data Warehouse in OneLake. To demonstrate Fabric's seamless integration between different storage types in OneLake, this accelerator uses files for the bronze layer, Lakehouse for the silver layer, and Data Warehouse for the gold layer. You can easily reconfigure the medallion layers in any combination of files, Lakehouses, and Data Warehouses.
 
 ![Architecture Diagram](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/Architecture.png)
 
