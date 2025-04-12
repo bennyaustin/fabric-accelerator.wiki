@@ -1,6 +1,6 @@
 # Steps to Set-up the Fabric Accelerator
 
-1. **Fork the Repository**: Start by forking the repository [github.com/bennyaustin/fabric-accelerator](github.com/bennyaustin/fabric-accelerator).
+1. **Fork the Repository**: Start by forking the repository [github.com/bennyaustin/fabric-accelerator](github.com/bennyaustin/fabric-accelerator)
 
 2. **Provision Fabric Capacity**: Run the GitHub Action Workflow [iac-fabric-dataplatform.yml](https://github.com/bennyaustin/fabric-accelerator/blob/main/.github/workflows/iac-fabric-dataplatform.yml) to provision Fabric Capacity and related cloud resources. Follow the instructions in [Infrastructure as Code (IaC) Bicep](https://github.com/bennyaustin/fabric-accelerator/wiki/07-IaC-Bicep) to configure and execute the workflow. Once provisioning is done, from the Fabric admin portal navigate to the Capacity Settings and take note of the Capacity ID <sup>[1](https://learn.microsoft.com/en-us/fabric/admin/capacity-settings?tabs=power-bi-premium#capacity-settings)</sup>, you will need this later.
 
