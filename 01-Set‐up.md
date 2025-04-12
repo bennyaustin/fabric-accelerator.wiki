@@ -38,11 +38,11 @@ After completing the find and replace, delete and move the folder **_es_fabricEv
 
 8. **Connect Git Repository**: Connect your workspace to your Git repository <sup>[7](https://learn.microsoft.com/en-us/fabric/cicd/git-integration/git-get-started?tabs=github%2CGitHub%2Ccommit-to-git#connect-a-workspace-to-a-git-repo)</sup>. Set your preferred branch to the one in previous step that has the refactored IDs. Set the Git folder as *_workspace_*, then connect and sync. 
 
-9. **Configure es_fabricEvents.Eventstream itemId**: From recycle bin, restore es_fabricEvents.Eventstream folder. Open evenstream.json file in VS Code.
+9. **Configure es_fabricEvents.Eventstream itemId**: From recycle bin, restore es_fabricEvents.Eventstream folder. Open evenstream.json file in VS Code. You will need the Object Id of Lakehouse, Data Warehouse and KQL Database. To get Object Id, open the Lakehouse/Data Warehouse/KQL Database in your workspace, and the ID is after /lakehouses/or /datawarehouses/ or /databases/ in your URL.
 
 |Description|Find|Replace itemId|
 |-----------|----|-------|
-|dw-gold|7e2bbf6b-43fb-498c-90e3-56199c8c3b5e|Object Id of dw-gold datawarehouse <sup>[8](https://learn.microsoft.com/en-us/fabric/data-factory/copy-data-activity?branch=main&branchFallbackFrom=pr-en-us-1825#configure-parameters-in-a-copy-activity)</sup>|
+|dw-gold|7e2bbf6b-43fb-498c-90e3-56199c8c3b5e|Object Id of dw-gold data warehous. Open the data Warehouse in your workspace, and the ID is after /databases/ in your URL.|
 
 10. **Sync Updates**: From your Fabric workspace, sync updates to get the latest version of the accelerator Fabric items. Once the sync is successful, PR this branch to main. This will be you baseline code going forward.
 
