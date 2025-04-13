@@ -13,7 +13,7 @@
 * Reusable RTI items
 * [Lakehouse Optimizations](https://github.com/bennyaustin/fabric-accelerator/wiki/06-Lakehouse-Optimizations)
 ### Observability
-* Fabric Events and Alerts
+* [Fabric Events and Alerts](https://github.com/bennyaustin/fabric-accelerator/wiki/10-Monitoring-and-Alerts-using-Fabric-Events)
 ### Analytics
 * [ELT Insights](https://github.com/bennyaustin/fabric-accelerator/wiki/08-ELT-Insights)
 
