@@ -36,5 +36,15 @@ In summary, the mapping from source to destination looks like this
 6. The Real-Time Dashboard is created from gold layer materialized views, with each tile representing a KQL query.
 7. Data Activator alerts is created from Real-Time Dashboard tiles. 
 
-## What's the output look like?
-## Alerts
+## What's the currently monitored?
+### Frequently used Fabric workspaces, item types, items, users, and user actions.
+### Frequently run data pipelines and Spark notebooks, including elapsed duration, execution status, trigger types, job types, and schedules.
+### Frequently used OneLake actions by users.
+### Job execution anomalies
+### OneLake usage anomalies
+
+## What's the currently notified?
+### Alerts for jobs showing regression trends compared to the last 60 days.
+### Alerts for job execution anomalies
+### Alerts for OneLake usage anomalies
+### Alerts for new users
