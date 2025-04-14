@@ -36,12 +36,17 @@ In summary, the mapping from source to destination looks like this
 6. The Real-Time Dashboard [fabricEventsDashboard](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/fabricEventsDashboard.KQLDashboard) is created from gold layer materialized views, with each tile representing a KQL query.
 7. Data Activator alerts is created from Real-Time Dashboard tiles. 
 
-## What's the currently monitored?
-### Frequently used Fabric workspaces, item types, items, users, and user actions.
-### Frequently run data pipelines and Spark notebooks, including elapsed duration, execution status, trigger types, job types, and schedules.
-### Frequently used OneLake actions by users.
-### Job execution anomalies
-### OneLake usage anomalies
+## What's currently monitored?
+### Workspace Events
+Frequently used Fabric workspaces, item types, items, users, and user actions.
+### Job Events
+Frequently run data pipelines and Spark notebooks, including elapsed duration, execution status, trigger types, job types, and schedules.
+### OneLake Events
+Frequently used OneLake actions by users.
+### Job Anomalies
+Data pipeline and Spark jobs execution anomalies
+### OneLake Anomalies
+Unusual patterns in OneLake usage
 
 ## What's currently notified?
 ### Alerts for jobs showing regression trends compared to the last 60 days.
