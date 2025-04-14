@@ -59,4 +59,8 @@ Unusual patterns in OneLake usage
 * Alerts for job execution anomalies
 * Alerts for OneLake usage anomalies
 * Alerts for new users
+
+If you don't see data in the alert tiles, it means there are no issues to report, which is a positive outcome.
+Use the tiles in the alert page of Real-Time dashboard to configure your [alerts](https://learn.microsoft.com/en-us/fabric/real-time-intelligence/data-activator/activator-get-data-real-time-dashboard). The configuration of Data Activator alerts is not included in this accelerator due to the varying choices of alert channels and groups you may have.
+
 ![Data Activator Alerts](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/observability/Alerts.png)
