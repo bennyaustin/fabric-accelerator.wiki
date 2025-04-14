@@ -10,10 +10,11 @@ The Fabric Accelerator leverages real-time Fabric events to monitor and alert si
 
 ## How this is done.
 ![Fabric Events and Alerts](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/Observability.png)
-
 Event Stream
 KQL Database
 Update Policies
 Materialized Tables
 Real-Time Dashboards
 Alerts
+## What's the output look like?
+## Alerts
