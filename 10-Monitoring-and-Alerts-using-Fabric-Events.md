@@ -22,13 +22,14 @@ The Fabric Accelerator leverages real-time Fabric events to monitor and alert si
 
 3. The Eventstream then filters data based on the schema of data source type (workspace/job/OneLake) and lands them as-is in [kdb_fabricEvents](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/kdb_fabricEvents.KQLDatabase) KQL database in the Eventhouse [eh_fabricAccelerator](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/eh_fabricAccelerator.Eventhouse). This is the bronze layer. Each data source type has a dedicated Kusto table named **workspaceEvents**, **jobEvents**, and **storageEvents** respectively.
 
-4. Data in bronze Kusto tables embed key information in JSON columns and may contain duplicates. Update Policies are used to extract data from JSON columns and de-duplicate it in real-time from bronze tables. Each Events table has a corresponding Update Policy that calls a Kusto function Expand...() to create Expanded... Kusto tables as the silver layer. At the end of this stage, **workspaceEventsExpanded**, **jobEventsExpanded**, and **storageEventsExpanded** are created.
+4. Data in bronze Kusto tables embed key information in JSON columns and may contain duplicates. Update Policies are used to extract data from JSON columns and de-duplicate it in real-time from bronze tables. Each Events table has a corresponding Update Policy that calls a Kusto function expand...() to create Expanded... Kusto tables as the silver layer. At the end of this stage, **workspaceEventsExpanded**, **jobEventsExpanded**, and **storageEventsExpanded** are created.
 
-|Connector|Data source|Bronze (KQL Database)|
-|---------|-----------|------|
-|Fabric Workspace Item Events| The default workspace for this accelerator|workspaceEvent|
-|Fabric Job Events|Master ETL ASQL data pipeline<br> Optimize DeltaLake Tables Spark notebook|jobEvent|
-|Fabric OneLake Events|lh_bronze lakehouse<br>lh_silver lakehouse<br>dw_gold datawarehouse|storageEvent|
+In summary, the final mapping looks like this
+|Connector|Data source|Bronze (Kusto table)|Update Policy Function|Silver(Kusto table)|Gold (kusto materialized view)|
+|---------|-----------|--------------------||---------------------||------------------||-----------------------------|
+|Fabric Workspace Item Events| The default workspace for this accelerator|workspaceEvent|expandWorkspaceEvents()|workspaceEventsExpanded|
+|Fabric Job Events|Master ETL ASQL data pipeline<br> Optimize DeltaLake Tables Spark notebook|jobEvent|expandJobEvents()|jobEventsExpanded|
+|Fabric OneLake Events|lh_bronze lakehouse<br>lh_silver lakehouse<br>dw_gold datawarehouse|storageEvent|expandStorageEvents()|storageEventsExpanded|
 
 Event Stream
 KQL Database
