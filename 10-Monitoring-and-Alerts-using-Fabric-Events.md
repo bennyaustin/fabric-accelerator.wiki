@@ -43,7 +43,7 @@ In summary, the mapping from source to destination looks like this
 ### Job execution anomalies
 ### OneLake usage anomalies
 
-## What's the currently notified?
+## What's currently notified?
 ### Alerts for jobs showing regression trends compared to the last 60 days.
 ### Alerts for job execution anomalies
 ### Alerts for OneLake usage anomalies
