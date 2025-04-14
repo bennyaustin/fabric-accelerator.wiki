@@ -8,7 +8,7 @@ The Fabric Accelerator leverages real-time Fabric events to monitor and alert si
 * Alerts for OneLake usage anomalies.
 * Alerts for new users, among others.
 
-
+## How this is done.
 ![Fabric Events and Alerts](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/Observability.png)
 
 Event Stream
