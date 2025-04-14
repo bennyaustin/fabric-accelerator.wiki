@@ -39,6 +39,7 @@ In summary, the mapping from source to destination looks like this
 ## What's currently monitored?
 ### Workspace Events
 Frequently used Fabric workspaces, item types, items, users, and user actions.
+![Workspace Events](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/observability/WorkspaceEvents.png)
 ### Job Events
 Frequently run data pipelines and Spark notebooks, including elapsed duration, execution status, trigger types, job types, and schedules.
 ### OneLake Events
