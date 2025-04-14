@@ -7,7 +7,7 @@ Fabric items created to implement [observability](https://github.com/bennyaustin
 |Connector|Data source|Destination|
 |---------|-----------|--------------------|
 |Fabric Workspace Item Events| The default workspace for this accelerator|KQL Database [kdb_fabricEvents](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/kdb_fabricEvents.KQLDatabase), Kusto table **workspaceEvent**|
-|Fabric Job Events|Master ETL ASQL data pipeline<br> Optimize DeltaLake Tables Spark notebook|KQL Database [kdb_fabricEvents](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/kdb_fabricEvents.KQLDatabase), Kusto table **jobEvent**|
+|Fabric Job Events|[Master ETL ASQL](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/Master%20ELT%20ASQL.DataPipeline) data pipeline<br> [Optimize DeltaLake Tables](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/Optimize%20Delta%20Lake%20Tables.Notebook) Spark notebook|KQL Database [kdb_fabricEvents](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/kdb_fabricEvents.KQLDatabase), Kusto table **jobEvent**|
 |Fabric OneLake Events|lh_bronze lakehouse<br>lh_silver lakehouse<br>dw_gold datawarehouse|KQL Database [kdb_fabricEvents](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/kdb_fabricEvents.KQLDatabase), Kusto table **storageEvent**|
 
 ## 1.2 KQL Database [kdb_fabricEvents](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/kdb_fabricEvents.KQLDatabase)
