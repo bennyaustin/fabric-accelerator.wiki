@@ -49,7 +49,8 @@ Data pipeline and Spark jobs execution anomalies
 Unusual patterns in OneLake usage
 
 ## What's currently notified?
-### Alerts for jobs showing regression trends compared to the last 60 days.
-### Alerts for job execution anomalies
-### Alerts for OneLake usage anomalies
-### Alerts for new users
+### Alerts
+* Alerts for jobs showing regression trends compared to the last 60 days.
+* Alerts for job execution anomalies
+* Alerts for OneLake usage anomalies
+* Alerts for new users
