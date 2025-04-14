@@ -18,3 +18,6 @@ The medallion layers for this RTI workload are implemented in this KQL database,
 |workspaceEvent|expandWorkspaceEvents()|workspaceEventsExpanded|dailyAggWorkspaceEvents|
 |jobEvent|expandJobEvents()|jobEventsExpanded|dailyAggJobEvents|
 |storageEvent|expandStorageEvents()|storageEventsExpanded|dailyAggStorageEvents|
+
+## 1.3 Real-Time Dashboard [fabricEventsDashboard](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/fabricEventsDashboard.KQLDashboard)
+Data Activator alerts for notification are triggered from tiles in this dashboard.
