@@ -42,12 +42,16 @@ Frequently used Fabric workspaces, item types, items, users, and user actions.
 ![Workspace Events](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/observability/WorkspaceEvents.png)
 ### Job Events
 Frequently run data pipelines and Spark notebooks, including elapsed duration, execution status, trigger types, job types, and schedules.
+![Job Events](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/observability/JobEvents.png)
 ### OneLake Events
 Frequently used OneLake actions by users.
+![OneLake Events](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/observability/OneLakeEvents.png)
 ### Job Anomalies
 Data pipeline and Spark jobs execution anomalies
+![Job Anomalies](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/observability/JobAnomalies.png)
 ### OneLake Anomalies
 Unusual patterns in OneLake usage
+![OneLake Anomalies](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/observability/OneLakeAnomaliespng.png)
 
 ## What's currently notified?
 ### Alerts
@@ -55,3 +59,4 @@ Unusual patterns in OneLake usage
 * Alerts for job execution anomalies
 * Alerts for OneLake usage anomalies
 * Alerts for new users
+![Data Activator Alerts](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/observability/Alerts.png)
