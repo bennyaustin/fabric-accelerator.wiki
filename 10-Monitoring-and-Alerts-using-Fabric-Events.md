@@ -25,7 +25,7 @@ The Fabric Accelerator leverages real-time Fabric events to monitor and alert si
 4. Data in bronze Kusto tables embed key information in JSON columns and may contain duplicates. Update Policies are used to extract data from JSON columns and de-duplicate it in real-time from bronze tables. Each Events table has a corresponding Update Policy that calls a Kusto function expand...() to create Expanded... Kusto tables as the silver layer. At the end of this stage, **workspaceEventsExpanded**, **jobEventsExpanded**, and **storageEventsExpanded** are created.
 5. Finally, Kusto Materialized Views are used to obtain daily snapshots of events data from the silver tables. These views—dailyAggWorkspaceEvents, dailyAggJobEvents, and dailyAggStorageEvents—form the gold layer for reporting and alerts.
 
-In summary, the final mapping looks like this
+In summary, the mapping from source to destination looks like this
 
 |Connector|Data source|Bronze (Kusto table)|Update Policy Function|Silver(Kusto table)|Gold (kusto materialized view)|
 |---------|-----------|--------------------|---------------------|------------------|-----------------------------|
