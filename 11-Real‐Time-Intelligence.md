@@ -13,8 +13,8 @@ Fabric items created to implement [observability](https://github.com/bennyaustin
 ## 1.2 KQL Database [kdb_fabricEvents](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/kdb_fabricEvents.KQLDatabase)
 KQL database is located in Eventhouse [eh_fabricAccelerator](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/eh_fabricAccelerator.Eventhouse). The medallion layers for this RTI workload is implemented here.
 
-|Connector|Data source|Bronze (Kusto table)|Update Policy Function|Silver(Kusto table)|Gold (kusto materialized view)|
-|---------|-----------|--------------------|---------------------|------------------|-----------------------------|
-|Fabric Workspace Item Events| The default workspace for this accelerator|workspaceEvent|expandWorkspaceEvents()|workspaceEventsExpanded|dailyAggWorkspaceEvents|
-|Fabric Job Events|Master ETL ASQL data pipeline<br> Optimize DeltaLake Tables Spark notebook|jobEvent|expandJobEvents()|jobEventsExpanded|dailyAggJobEvents|
-|Fabric OneLake Events|lh_bronze lakehouse<br>lh_silver lakehouse<br>dw_gold datawarehouse|storageEvent|expandStorageEvents()|storageEventsExpanded|dailyAggStorageEvents|
+|Bronze (Kusto table)|Update Policy Function|Silver(Kusto table)|Gold (kusto materialized view)|
+|--------------------|---------------------|------------------|-----------------------------|
+|workspaceEvent|expandWorkspaceEvents()|workspaceEventsExpanded|dailyAggWorkspaceEvents|
+|jobEvent|expandJobEvents()|jobEventsExpanded|dailyAggJobEvents|
+|storageEvent|expandStorageEvents()|storageEventsExpanded|dailyAggStorageEvents|
