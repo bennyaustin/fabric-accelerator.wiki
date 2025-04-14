@@ -33,11 +33,8 @@ In summary, the mapping from source to destination looks like this
 |Fabric Job Events|Master ETL ASQL data pipeline<br> Optimize DeltaLake Tables Spark notebook|jobEvent|expandJobEvents()|jobEventsExpanded|dailyAggJobEvents|
 |Fabric OneLake Events|lh_bronze lakehouse<br>lh_silver lakehouse<br>dw_gold datawarehouse|storageEvent|expandStorageEvents()|storageEventsExpanded|dailyAggStorageEvents|
 
-Event Stream
-KQL Database
-Update Policies
-Materialized Tables
-Real-Time Dashboards
-Alerts
+6. The Real-Time Dashboard is created from gold layer materialized views, with each tile representing a KQL query.
+7. Data Activator alerts is created from Real-Time Dashboard tiles. 
+
 ## What's the output look like?
 ## Alerts
