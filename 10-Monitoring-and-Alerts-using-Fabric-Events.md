@@ -18,7 +18,7 @@ The Eventstream [es_fabricEvents](https://github.com/bennyaustin/fabric-accelera
 |Fabric Job Events|Master ETL ASQL data pipeline<br> Optimize DeltaLake Tables Spark notebook|
 |Fabric OneLake Events|lh_bronze lakehouse<br>lh_silver lakehouse<br>dw_gold datawarehouse|
 
-The eventstream then filters data based on the schema of data source type (workspace/job/OneLake) and lands them in [kdb_fabricEvents](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/kdb_fabricEvents.KQLDatabase) KQL database in the Eventhouse [eh_fabricAccelerator](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/eh_fabricAccelerator.Eventhouse). This is the bronze layer. There is one Kusto table for each type of data source. These are named workspaceEvents, jobEvents and storageEvents respectively.
+The eventstream then filters data based on the schema of data source type (workspace/job/OneLake) and lands them as-is in [kdb_fabricEvents](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/kdb_fabricEvents.KQLDatabase) KQL database in the Eventhouse [eh_fabricAccelerator](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/eh_fabricAccelerator.Eventhouse). This is the bronze layer. Each data source type has a dedicated Kusto table named workspaceEvents, jobEvents, and storageEvents respectively.
 
 |Connector|Data source|Bronze|
 |---------|-----------|------|
