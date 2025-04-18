@@ -50,7 +50,7 @@ Frequently used OneLake actions by users.
 Data pipeline and Spark jobs execution anomalies
 ![Job Anomalies](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/observability/JobAnomalies.png)
 ### OneLake Anomalies
-Unusual patterns in OneLake usage
+Unusual usage patterns in OneLake usage
 ![OneLake Anomalies](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/observability/OneLakeAnomaliespng.png)
 
 ## What's currently notified?
