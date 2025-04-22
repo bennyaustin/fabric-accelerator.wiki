@@ -65,3 +65,7 @@ Use the tiles in the alert page of Real-Time dashboard to configure your [alerts
 
 
 ![Data Activator Alerts](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/observability/Alerts.png)
+
+
+## Related Content
+* [Reusable RTI items](https://github.com/bennyaustin/fabric-accelerator/wiki/11-Real%E2%80%90Time-Intelligence)
