@@ -19,11 +19,15 @@ Supported functions at the dataframe scope include:
 [DeltaLakeFunctions](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/DeltaLakeFunctions%26%2332%3B.Notebook) is a collection of functions for common Lakehouse tasks, such as reading, writing, and upserting data to a Lakehouse table.
 
 Supported functions include:
+- **getAbfsPath**: Gets the Azure Blob File System (ABFS) path of the OneLake Medallion layer.
 - **readFile**: Reads a data file from OneLake and returns it as a Spark dataframe.
+- **readMedallionLHTable**: Retrieves a Lakehouse Table from the medallion layers, allowing for table filtering and specific column selection.
+- **readLHTable**: Retrieves a any Lakehouse Table from OneLake, allowing for table filtering and specific column selection. Use this function to read from any Lakehouse in Onelake outside data platform for e.g. a mirrored database, Fabric SQL etc.
 - **insertDelta**: Inserts a dataframe into a Lakehouse table as an append or overwrite. If the table doesn't already exist, a new one is created with the schema of the dataframe.
 - **upsertDelta**: Inserts or updates a dataframe in a Lakehouse table. Inserts new records and updates existing records if the version is newer than the existing one.
+- **getHighWaterMark**: Retrieves High Watermark from a Lakehouse table for a given date range
 - **optimizeDelta**: Compacts small files and removes unused files beyond the default retention period for a Delta table.
-- **getAbfsPath**: Gets the Azure Blob File System (ABFS) path of the OneLake Medallion layer.
+
 
 # entra-functions
 [entra-functions](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/entra-functions.Notebook) is a collection of functions for common Entra tasks, such as obtaining a bearer token.
