@@ -6,6 +6,19 @@ Ingestion pipelines transfer data as-is from source systems to the OneLake bronz
 ## [a] [SQL Server Ingestion Pipelines](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/Master%20ELT%20ASQL.DataPipeline)
 This generic pipeline connects to a SQL Server and ingests data from tables, views, and queries, supporting both full and delta loads. The SQL Server instance can be either cloud-based or on-premise. Data is stored in the OneLake bronze layer as parquet files. The pipeline utilizes metadata from the ELT Framework to manage source queries for both full and incremental loads, as well as file, folder, and partition management of parquet files in the OneLake bronze layer. It also creates the necessary metadata for subsequent transformation pipelines.
 
+|Parameter|Description|Default Value|
+|---------|-----------|-------------|
+|SourceSystemName|SourceSystemName from ELT.IngestDefinition|WWI|
+|StreamName|StreamName from from ELT.IngestDefinition. Leave it blank to fetch all streams within the source|Null|
+|DelayTransformation|Flag to indicate whether the Level 1 Transformation of data is done as part of ingestion or delayed and done in another schedule. 1=Delay, 0=No Delay|0|
+|BronzeObjectID|Fabric object Id of the Bronze Lakehouse| e.g c6c5024f-de55-45ca-a79a-decbe16235e3 |
+|BronzeWorkspaceID|Fabric Workspace Id where bronze lakehouse||
+|SilverObjectID|||
+|SilverWorkspaceID|||
+|GoldObjectID|||
+|GoldWorkspaceID|||
+|GoldDWEndpoint|||
+
 ## [b] File Ingestion Pipelines
 This generic pipeline ingests data from files dropped in OneLake or any HDFS-compliant storage. This feature is planned for a future release.
 
