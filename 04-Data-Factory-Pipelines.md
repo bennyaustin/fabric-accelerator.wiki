@@ -9,15 +9,15 @@ This generic pipeline connects to a SQL Server and ingests data from tables, vie
 |Parameter|Description|Default Value|
 |---------|-----------|-------------|
 |SourceSystemName|SourceSystemName from ELT.IngestDefinition|WWI|
-|StreamName|StreamName from from ELT.IngestDefinition. Leave it blank to fetch all streams within the source|Null|
-|DelayTransformation|Flag to indicate whether the Level 1 Transformation of data is either run as part of this ingestion or delayed and run as another job. 1=Delay, 0=No Delay|0|
+|StreamName|(Optional) StreamName from ELT.IngestDefinition. If left blank, it will ingest all streams from the source; otherwise, it will only ingest the specified stream|Null|
+|DelayTransformation|This flag indicates whether the Level 1 Transformation of data is executed during this ingestion process or postponed to be run as a separate job. A value of 1 means the transformation is delayed, while a value of 0 means there is no delay|0|
 |BronzeObjectID|Fabric object Id of the Bronze Lakehouse| e.g. c6c5024f-de55-45ca-a79a-decbe16235e3 |
 |BronzeWorkspaceID|Fabric Workspace Id of Bronze Lakehouse| e.g. 8d8d00a7-0e8a-4e3b-8c0e-8dcafac7adec|
-|SilverObjectID|Fabric object Id of the Silver Lakehouse||
-|SilverWorkspaceID|Fabric Workspace Id of Silver Lakehouse||
-|GoldObjectID|Fabric object Id of the Gold Data Warehouse||
-|GoldWorkspaceID|Fabric Workspace Id of Gold Data Warehouse||
-|GoldDWEndpoint|SQL end point of Gold Data Warehouse||
+|SilverObjectID|Fabric object Id of the Silver Lakehouse| e.g. c6c5024f-de55-45ca-a79a-decbe16235e3|
+|SilverWorkspaceID|Fabric Workspace Id of Silver Lakehouse| e.g. 8d8d00a7-0e8a-4e3b-8c0e-8dcafac7adec|
+|GoldObjectID|Fabric object Id of the Gold Data Warehouse| e.g. 7e2bbf6b-43fb-498c-90e3-56199c8c3b5e|
+|GoldWorkspaceID|Fabric Workspace Id of Gold Data Warehouse| e.g. 8d8d00a7-0e8a-4e3b-8c0e-8dcafac7adec|
+|GoldDWEndpoint|SQL end point of Gold Data Warehouse| e.g. guid.datawarehouse.fabric.microsoft.com|
 
 ## [b] File Ingestion Pipelines
 This generic pipeline ingests data from files dropped in OneLake or any HDFS-compliant storage. This feature is planned for a future release.
