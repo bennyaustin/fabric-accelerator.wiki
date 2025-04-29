@@ -11,8 +11,8 @@ This generic pipeline connects to a SQL Server and ingests data from tables, vie
 |SourceSystemName|SourceSystemName from ELT.IngestDefinition|WWI|
 |StreamName|StreamName from from ELT.IngestDefinition. Leave it blank to fetch all streams within the source|Null|
 |DelayTransformation|Flag to indicate whether the Level 1 Transformation of data is either run as part of this ingestion or delayed and run as another job. 1=Delay, 0=No Delay|0|
-|BronzeObjectID|Fabric object Id of the Bronze Lakehouse| e.g c6c5024f-de55-45ca-a79a-decbe16235e3 |
-|BronzeWorkspaceID|Fabric Workspace Id of Bronze Lakehouse||
+|BronzeObjectID|Fabric object Id of the Bronze Lakehouse| e.g. c6c5024f-de55-45ca-a79a-decbe16235e3 |
+|BronzeWorkspaceID|Fabric Workspace Id of Bronze Lakehouse| e.g. 8d8d00a7-0e8a-4e3b-8c0e-8dcafac7adec|
 |SilverObjectID|Fabric object Id of the Silver Lakehouse||
 |SilverWorkspaceID|Fabric Workspace Id of Silver Lakehouse||
 |GoldObjectID|Fabric object Id of the Gold Data Warehouse||
