@@ -10,14 +10,14 @@ This generic pipeline connects to a SQL Server and ingests data from tables, vie
 |---------|-----------|-------------|
 |SourceSystemName|SourceSystemName from ELT.IngestDefinition|WWI|
 |StreamName|StreamName from from ELT.IngestDefinition. Leave it blank to fetch all streams within the source|Null|
-|DelayTransformation|Flag to indicate whether the Level 1 Transformation of data is done as part of ingestion or delayed and done in another schedule. 1=Delay, 0=No Delay|0|
+|DelayTransformation|Flag to indicate whether the Level 1 Transformation of data is either run as part of this ingestion or delayed and run as another job. 1=Delay, 0=No Delay|0|
 |BronzeObjectID|Fabric object Id of the Bronze Lakehouse| e.g c6c5024f-de55-45ca-a79a-decbe16235e3 |
-|BronzeWorkspaceID|Fabric Workspace Id where bronze lakehouse||
-|SilverObjectID|||
-|SilverWorkspaceID|||
-|GoldObjectID|||
-|GoldWorkspaceID|||
-|GoldDWEndpoint|||
+|BronzeWorkspaceID|Fabric Workspace Id of Bronze Lakehouse||
+|SilverObjectID|Fabric object Id of the Silver Lakehouse||
+|SilverWorkspaceID|Fabric Workspace Id of Silver Lakehouse||
+|GoldObjectID|Fabric object Id of the Gold Data Warehouse||
+|GoldWorkspaceID|Fabric Workspace Id of Gold Data Warehouse||
+|GoldDWEndpoint|SQL end point of Gold Data Warehouse||
 
 ## [b] File Ingestion Pipelines
 This generic pipeline ingests data from files dropped in OneLake or any HDFS-compliant storage. This feature is planned for a future release.
