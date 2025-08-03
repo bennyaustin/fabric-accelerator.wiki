@@ -1,7 +1,7 @@
 # ELT Framework
 The [Extract Load Transform (ELT) framework](https://github.com/bennyaustin/elt-framework) is a metadata-driven orchestration tool designed for modern cloud data platforms. It simplifies ingestion and transformation pipelines, ensuring a consistent development experience and ease of maintenance. The framework supports batch ingestion and is extensively tested with Microsoft Fabric and Azure managed services like Azure Databricks and Azure Synapse. It uses an ANSI-compatible [control database](https://github.com/bennyaustin/elt-framework/tree/main/elt-framework/ControlDB) as the metadata repository.
 
-# Key Features
+# Key Features of ELT Framework
 * **Configurable and Extendable:** Easily adapt the framework to meet specific needs.
 
 * **Data Source Agnostic:** Ingest data from various sources such as databases, Delta Lake, REST API, flat files, JSON, XML, without storing connection strings as metadata.
@@ -32,8 +32,8 @@ To know more about ELT Framework, visit [ELT Framework Wiki](https://github.com/
 2. **Run the ControlDB Deployment**: The GitHub Action [bennyaustin/elt-framework/blob/main/.github/workflows/ControlDB-deployment.yml](https://github.com/bennyaustin/elt-framework/blob/main/.github/workflows/ControlDB-deployment.yml) executes the workflow to deploy controlDB objects.
 
 **Pre-Requisites** 
-* controlDB is already provisioned by IaC process like [07-IaC-Bicep](https://github.com/bennyaustin/fabric-accelerator/wiki/07-IaC-Bicep)
-* Create <sup>[1](https://learn.microsoft.com/en-us/entra/identity-platform/howto-create-service-principal-portal)</sup> or reuse an existing Service Principal. Take note of the Application (client) ID and the secret, they will be required later.
+* Create a blank Fabric SQL database as controlDB<sup>[1](https://learn.microsoft.com/en-us/fabric/database/sql/create)</sup>.
+* Create <sup>[2](https://learn.microsoft.com/en-us/entra/identity-platform/howto-create-service-principal-portal)</sup> or reuse an existing Service Principal. Take note of the Application (client) ID and the secret, they will be required later.
 * Grant _db_owner_ permission to the Service Principal
 ```sql
 CREATE USER [<service_principal>] FROM EXTERNAL PROVIDER
@@ -48,8 +48,9 @@ This GitHub Action requires the following repository secrets:
 1. **CLIENT_SECRET**: Service Principal Secret.
 1. **SUBSCRIPTION_ID**: Azure Subscription ID of controlDB
 1. **TENANT_ID**: Entra Tenant ID of controlDB
-1. **CONTROLDB_CONNECTIONSTRING**: controlDB connection string in service principal authentication format.
+1. **CONTROLDB_CONNECTIONSTRING**: controlDB connection string in service principal authentication format<sup>[3](https://learn.microsoft.com/en-us/fabric/database/sql/connect#find-sql-connection-string)</sup>.
 ```
-Server=<SQL Server>;Authentication=Active Directory Service Principal; Encrypt=True;Database=controlDB;User Id=<Service Principal Client/Application ID>;Password=<Service Principal Secret>
+Data Source=<Fabric SQL Server>.database.fabric.microsoft.com,1433;Initial Catalog=<controlDB Name>;Multiple Active Result Sets=False;Connect Timeout=30;Encrypt=True;Trust Server Certificate=False;Authentication=Active Directory Service Principal;User Id=<Service Principal Client/Application ID>;Password=<Service Principal Secret>
+
 ```
 Now, hit the Run Workflow on GitHub action [ControlDB-deployment.yml](https://github.com/bennyaustin/elt-framework/actions/workflows/ControlDB-deployment.yml) to deploy database objects.
