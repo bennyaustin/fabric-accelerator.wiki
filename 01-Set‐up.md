@@ -18,7 +18,9 @@ GO
 EXEC sp_addrolemember 'db_owner', [<service_principal>]
 GO
 ```
-* From the Fabric portal, create connection to controlDB<sup>[7](https://learn.microsoft.com/en-us/fabric/data-factory/connector-azure-sql-database#set-up-your-connection-in-a-data-pipeline)</sup>. Authenticate using Service Principal method with credentials from previous step. Take note of the Connection ID, you will need this later.
+* Grant the Service Principal contributor permission to the Fabric workspace
+
+* From the Fabric portal, create connection to controlDB<sup>[7](https://learn.microsoft.com/en-us/fabric/data-factory/connector-azure-sql-database#set-up-your-connection-in-a-data-pipeline)</sup>. Use the server and database name from the connection string noted earlier. Authenticate using Service Principal method with credentials from previous step. Take note of the Connection ID, you will need this later.
 
 7. **Wide World Importers**: This accelerator uses Wide World Importer database as a sample data source. 
 * If you don't already have it, install Wide World Importers<sup>[8](https://learn.microsoft.com/en-us/sql/samples/wide-world-importers-oltp-install-configure?view=sql-server-ver16#azure-sql-database)</sup> as Azure SQL database. An S0 DTU on Standard tier with 50GB would be sufficient.
