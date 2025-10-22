@@ -3,7 +3,7 @@
 Fabric items created to implement [observability](https://github.com/bennyaustin/fabric-accelerator/wiki/10-Monitoring-and-Alerts-using-Fabric-Events) in data platforms using Fabric Events
 ![Observability](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/Observability.png)
 
-## 1.1 EventStream [es_fabricEvents](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/es_fabricEvents.Eventstream)
+## 1.1 EventStream [es_fabricEvents](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/rti/eventstream/es_fabricEvents.Eventstream)
 
 |Connector|Data source|Destination|
 |---------|-----------|--------------------|
