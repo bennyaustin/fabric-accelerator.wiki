@@ -20,7 +20,7 @@ The Fabric Accelerator leverages Fabric events <sup>[[1]](https://learn.microsof
 |Fabric Job Events|Master ETL ASQL data pipeline<br> Optimize DeltaLake Tables Spark notebook|
 |Fabric OneLake Events|lh_bronze lakehouse<br>lh_silver lakehouse<br>dw_gold datawarehouse|
 
-3. The Eventstream then filters data based on the schema of data source type (workspace/job/OneLake) and lands them as-is in [kdb_fabricEvents](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/kdb_fabricEvents.KQLDatabase) KQL database in the Eventhouse [eh_fabricAccelerator](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/eh_fabricAccelerator.Eventhouse). This is the bronze layer. Each data source type has a dedicated Kusto table named **workspaceEvents**, **jobEvents**, and **storageEvents** respectively.
+3. The Eventstream then filters data based on the schema of data source type (workspace/job/OneLake) and lands them as-is in [kdb_fabricEvents](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/rti/eventhouse/kdb_fabricEvents.KQLDatabase) KQL database in the Eventhouse [eh_fabricAccelerator](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/rti/eventhouse/eh_fabricAccelerator.Eventhouse). This is the bronze layer. Each data source type has a dedicated Kusto table named **workspaceEvents**, **jobEvents**, and **storageEvents** respectively.
 
 4. Data in bronze Kusto tables embed key information in JSON columns and may contain duplicates. Update Policies are used to extract data from JSON columns and de-duplicate it in real-time from bronze tables. Each Events table has a corresponding Update Policy that calls a Kusto function expand...() to create Expanded... Kusto tables as the silver layer. At the end of this stage, **workspaceEventsExpanded**, **jobEventsExpanded**, and **storageEventsExpanded** are created.
 5. Finally, Kusto Materialized Views are used to obtain daily snapshots of events data from the silver tables. These views — **dailyAggWorkspaceEvents**, **dailyAggJobEvents** and **dailyAggStorageEvents** form the gold layer for reporting and alerts.
@@ -33,7 +33,7 @@ In summary, the mapping from source to destination looks like this
 |Fabric Job Events|Master ETL ASQL data pipeline<br> Optimize DeltaLake Tables Spark notebook|jobEvent|expandJobEvents()|jobEventsExpanded|dailyAggJobEvents|
 |Fabric OneLake Events|lh_bronze lakehouse<br>lh_silver lakehouse<br>dw_gold datawarehouse|storageEvent|expandStorageEvents()|storageEventsExpanded|dailyAggStorageEvents|
 
-6. The Real-Time Dashboard [fabricEventsDashboard](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/fabricEventsDashboard.KQLDashboard) is created from gold layer materialized views, with each tile representing a KQL query.
+6. The Real-Time Dashboard [fabricEventsDashboard](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/rti/dashboard/fabricEventsDashboard.KQLDashboard) is created from gold layer materialized views, with each tile representing a KQL query.
 7. Data Activator alerts is created from Real-Time Dashboard tiles. 
 
 ## What's currently monitored?
