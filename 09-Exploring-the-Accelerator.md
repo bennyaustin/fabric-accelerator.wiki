@@ -66,4 +66,6 @@ order by L1TransformInstanceID
 
 With these parameters, the pipeline will fetch metadata from controlB, land data from Wide World Importer tables to OneLake lh_bronze, perform a Level 1 transformation to OneLake lh_silver using Spark notebooks, and finally create an aggregated snapshot as Level 2 Transformation in dw_gold using stored procedures.
 
+Check out the video for an [overview](https://youtu.be/xuCPuezUm7E) of Fabric Accelerator.
+
 
