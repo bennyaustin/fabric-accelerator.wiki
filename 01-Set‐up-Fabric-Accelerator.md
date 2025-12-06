@@ -23,4 +23,11 @@
 > 1. Admin API settings: Service principals can access read-only admin APIs
 > 1. Admin API settings: Service principals can access admin APIs used for updates
 
+5. **GitHub Repository Secrets:** In your forked repository, create the following repository secrets: <sup>[4](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets#creating-secrets-for-a-repository)</sup>
+
+> - **ACTION_SPN_CLIENTID**: Client/Application ID of the Service Principal.
+> - **ACTION_SPN_SECRET**: Service Principal Secret.
+> - **AZURE_RG**: Resource Group where the Fabric capacity in Azure will be provisioned. 
+> - **SUBSCRIPTION_ID**: ID of the Azure Subscription where the resources will be provisioned.
+> - **TENANT_ID**: ID of the Entra Tenant where the resources will be provisioned.
 
