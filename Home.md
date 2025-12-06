@@ -10,5 +10,5 @@ The Fabric Accelerator uses a medallion architecture. The medallion layers can b
 * [Reusable Spark Notebooks](https://github.com/bennyaustin/fabric-accelerator/wiki/05-Spark-Notebooks)
 * [Reusable RTI Items](https://github.com/bennyaustin/fabric-accelerator/wiki/11-Real%E2%80%90Time-Intelligence)
 * [Lakehouse Optimizations](https://github.com/bennyaustin/fabric-accelerator/wiki/06-Lakehouse-Optimizations)
-* [IaC Bicep](https://github.com/bennyaustin/fabric-accelerator/wiki/07-IaC-Bicep)
+* [Deployments using Fabric CLI](https://github.com/bennyaustin/fabric-accelerator/blob/main/.github/workflows/deploy-fabric-accelerator.yml)
 * [ELT Insights](https://github.com/bennyaustin/fabric-accelerator/wiki/08-ELT-Insights)
