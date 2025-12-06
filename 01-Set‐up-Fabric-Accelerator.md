@@ -62,3 +62,4 @@ env:
   GOLD_DW: gold_fabric_accelerator
   WIDE_WORLD_IMPORTERS_CONNECTION_ID: a0a57e51-5032-4e46-b0f0-493c9d2f51c9
 ```
+Click Run Workflow to kick-off deployment. The deployment takes about 15-20 minutes.
