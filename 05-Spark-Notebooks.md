@@ -1,7 +1,7 @@
 This accelerator includes pre-built Spark Notebooks that can be invoked from data factory pipelines with minimal configuration updates. Our primary design principle is to write reusable code for repeatable data patterns, such as upserts, Type 2 SCD, replacing empty values with defaults, time zone conversions, and so on.
 
 # CommonTransforms
-[CommonTransforms](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/CommonTransforms.Notebook) is a Python class that uses PySpark to apply common transformations to a Spark dataframe. While PySpark has built-in capabilities to cleanse and enrich data at the column level, this library extends PySpark's functionality to the dataframe scope. Consequently, common activities like trimming and replacing empty values with defaults can be performed with a single function call for the entire dataframe, rather than calling multiple functions for each column. This class is adapted from [pyspark-utils](https://github.com/bennyaustin/pyspark-utils/blob/main/CommonTransforms/README.md)
+[CommonTransforms](https://github.com/bennyaustin/fabric-accelerator/tree/d32f315487a92659fcb80716505d211db81a096f/workspace/notebook/reusable/common-pyspark) is a Python class that uses PySpark to apply common transformations to a Spark dataframe. While PySpark has built-in capabilities to cleanse and enrich data at the column level, this library extends PySpark's functionality to the dataframe scope. Consequently, common activities like trimming and replacing empty values with defaults can be performed with a single function call for the entire dataframe, rather than calling multiple functions for each column. This class is adapted from [pyspark-utils](https://github.com/bennyaustin/pyspark-utils/blob/main/CommonTransforms/README.md)
 
 Supported functions at the dataframe scope include:
 - **trim**: Removes leading and trailing spaces from all string columns in the dataframe.
@@ -16,7 +16,7 @@ Supported functions at the dataframe scope include:
 - **addLitCols**: Adds a set of literal value columns to the dataframe, passed as a dictionary parameter (e.g., adding audit columns to a dataframe).
 
 # DeltaLakeFunctions
-[DeltaLakeFunctions](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/DeltaLakeFunctions%26%2332%3B.Notebook) is a collection of functions for common Lakehouse tasks, such as reading, writing, and upserting data to a Lakehouse table.
+[DeltaLakeFunctions](https://github.com/bennyaustin/fabric-accelerator/tree/d32f315487a92659fcb80716505d211db81a096f/workspace/notebook/reusable/delta-lake/DeltaLakeFunctions%26%2332%3B.Notebook) is a collection of functions for common Lakehouse tasks, such as reading, writing, and upserting data to a Lakehouse table.
 
 Supported functions include:
 - **getAbfsPath**: Gets the Azure Blob File System (ABFS) path of the OneLake Medallion layer.
@@ -30,22 +30,22 @@ Supported functions include:
 
 
 # entra-functions
-[entra-functions](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/entra-functions.Notebook) is a collection of functions for common Entra tasks, such as obtaining a bearer token.
+[entra-functions](https://github.com/bennyaustin/fabric-accelerator/tree/d32f315487a92659fcb80716505d211db81a096f/workspace/notebook/reusable/entra/entra-functions.Notebook) is a collection of functions for common Entra tasks, such as obtaining a bearer token.
 
 Supported functions include:
 - **getBearerToken**: Returns a bearer token for service principal Entra authentication.
 
 # Optimize Delta Lake Tables
-[This notebook](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/Optimize%20Delta%20Lake%20Tables.Notebook) iterates through all tables in the Lakehouse and runs OPTIMIZE and VACUUM commands. It is recommended to schedule this notebook weekly to keep your Lakehouses healthy and performing optimally by addressing the problem of small files and removing unused historical versions.
+[This notebook](https://github.com/bennyaustin/fabric-accelerator/tree/d32f315487a92659fcb80716505d211db81a096f/workspace/notebook/reusable/delta-lake/Optimize%20Delta%20Lake%20Tables.Notebook) iterates through all tables in the Lakehouse and runs OPTIMIZE and VACUUM commands. It is recommended to schedule this notebook weekly to keep your Lakehouses healthy and performing optimally by addressing the problem of small files and removing unused historical versions.
 
 # L1Transform-Generic-Fabric
-[This notebook](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/L1Transform-Generic-Fabric.Notebook) exemplifies a typical Level 1 Transformation. 
+[This notebook](https://github.com/bennyaustin/fabric-accelerator/tree/d32f315487a92659fcb80716505d211db81a096f/workspace/notebook/reusable/level1-transform/L1Transform-Generic-Fabric.Notebook) exemplifies a typical Level 1 Transformation. 
 * It calls functions from the CommonTransforms notebook to cleanse, enrich, and curate raw data from the OneLake bronze layer. 
 * It then calls functions from the DeltaLakeFunctions notebook to insert, update, or upsert data into the Lakehouse in the OneLake silver layer. 
 * The number of rows impacted is returned to the calling data factory pipeline.
 
 # EnvSettings
-Use the [EnvSettings](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/EnvSettings.Notebook) notebook to set environment (prod/non-prod) specific variables that can be referenced in other spark notebooks. These variables need to set once in each environment
+Use the [EnvSettings](https://github.com/bennyaustin/fabric-accelerator/tree/d32f315487a92659fcb80716505d211db81a096f/workspace/notebook/reusable/EnvSettings.Notebook) notebook to set environment (prod/non-prod) specific variables that can be referenced in other spark notebooks. These variables need to set once in each environment
 - **bronzeWorkspaceId**: Fabric Workspace ID for the Bronze medallion layer
 - **bronzeLakehouseName**: Bronze Lakehouse name. Set to None if not applicable.
 - **bronzeDatawarehouseName**: Bronze data warehouse name. Set to None if not applicable
