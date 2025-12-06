@@ -31,7 +31,7 @@
 > - **SUBSCRIPTION_ID**: ID of the Azure Subscription where the resources will be provisioned.
 > - **TENANT_ID**: ID of the Entra Tenant where the resources will be provisioned.
 
-6. **Deploy Fabric Accelerator:** From your forked repository, navigate to Actions and select the **Deploy Fabric Accelerator** workflow. Click the [deploy-fabric-accelerator.yml](https://github.com/bennyaustin/fabric-accelerator/blob/main/.github/workflows/deploy-fabric-accelerator.yml). Edit and update the following env variables:
+6. **Deploy Fabric Accelerator:** From your forked repository, navigate to Actions and select the **Deploy Fabric Accelerator** workflow. Click the [deploy-fabric-accelerator.yml](https://github.com/bennyaustin/fabric-accelerator/blob/main/.github/workflows/deploy-fabric-accelerator.yml). Edit and update the following env variables to look like the one below:
 > *   FABRIC_CAPACITY_NAME: Name of the Fabric capacity. Specify an existing capacity or provide a name for a new one to be created during deployment.
 > *   FABRIC_CAPACITY_LOCATION: Fabric Capacity region
 > *   FABRIC_CAPACITY_SKU: Default is F2. Recommended F4.
