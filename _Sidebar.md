@@ -7,10 +7,10 @@
 ### Metadata-driven Orchestration
 * [ELT Framework](https://github.com/bennyaustin/fabric-accelerator/wiki/03-Metadata%E2%80%90driven-Orchestration)
 ### Reusable Fabric Items
-* [IaC Bicep](https://github.com/bennyaustin/fabric-accelerator/wiki/07-IaC-Bicep)
 * [Reusable Data Factory Pipelines](https://github.com/bennyaustin/fabric-accelerator/wiki/04-Data-Factory-Pipelines)
 * [Reusable Spark Notebooks](https://github.com/bennyaustin/fabric-accelerator/wiki/05-Spark-Notebooks)
 * [Reusable RTI items](https://github.com/bennyaustin/fabric-accelerator/wiki/11-Real%E2%80%90Time-Intelligence)
+* [Code Deployment using Fabric CLI](https://github.com/bennyaustin/fabric-accelerator/blob/main/.github/workflows/deploy-fabric-accelerator.yml)
 * [Lakehouse Optimizations](https://github.com/bennyaustin/fabric-accelerator/wiki/06-Lakehouse-Optimizations)
 ### Observability
 * [Fabric Events and Alerts](https://github.com/bennyaustin/fabric-accelerator/wiki/10-Monitoring-and-Alerts-using-Fabric-Events)
