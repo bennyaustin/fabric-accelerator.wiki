@@ -36,8 +36,8 @@ This GitHub Action requires the following repository secrets:
 
 1. **CLIENT_ID**: Client/Application ID of the Service Principal.
 1. **CLIENT_SECRET**: Service Principal Secret.
-1. **SUBSCRIPTION_ID**: Azure Subscription ID of controlDB
-1. **TENANT_ID**: Entra Tenant ID of controlDB
+1. **SUBSCRIPTION_ID**: Azure Subscription ID of Fabric capacity.
+1. **TENANT_ID**: Entra Tenant ID of Fabric capacity.
 1. **CONTROLDB_CONNECTIONSTRING**: controlDB connection string in service principal authentication format<sup>[3](https://learn.microsoft.com/en-us/fabric/database/sql/connect#find-sql-connection-string)</sup>.
 ```
 Data Source=<Fabric SQL Server>.database.fabric.microsoft.com,1433;Initial Catalog=<controlDB Name>;Multiple Active Result Sets=False;Connect Timeout=30;Encrypt=True;Trust Server Certificate=False;Authentication=Active Directory Service Principal;User Id=<Service Principal Client/Application ID>;Password=<Service Principal Secret>
