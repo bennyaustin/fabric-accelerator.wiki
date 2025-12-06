@@ -1,5 +1,5 @@
 ### Getting Started
-* [Set-up](https://github.com/bennyaustin/fabric-accelerator/wiki/01-Set%E2%80%90up)
+* [Set-up](https://github.com/bennyaustin/fabric-accelerator/wiki/01-Set%E2%80%90up-Fabric-Accelerator)
 * [Explore](https://github.com/bennyaustin/fabric-accelerator/wiki/09-Exploring-the-Accelerator)
 ### Architecture
 * [Hot Path](https://github.com/bennyaustin/fabric-accelerator/wiki/02-Architecture#hot-path)
