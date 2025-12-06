@@ -30,15 +30,15 @@ This generic pipeline ingests data from REST APIs, landing the data as JSON in t
 # Transformation Pipelines
 Transformation pipelines process data from the OneLake bronze layer, cleansing, enriching, curating, and applying business rules to make the data available in the silver and gold layers of OneLake through Level 1 and Level 2 transformations, respectively.
 
-## [a] [Level 1 Transformation Pipelines - Bronze to Silver](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/Master%20Level1%20Transform.DataPipeline)
+## [a] [Level 1 Transformation Pipelines - Bronze to Silver](https://github.com/bennyaustin/fabric-accelerator/tree/ad889c7e642789eb18eccc96b72a67c3863997a8/workspace/pipeline/reusable/level1-transform/Master%20Level1%20Transform.DataPipeline)
 Level 1 transformation pipelines are reusable data factory pipelines that take data from the OneLake bronze layer, cleanse, enrich, curate, and land it in the OneLake silver layer while maintaining data granularity. Only one instance of these pipelines is needed in your data platform. Spark notebooks handle the heavy-lifting data transformations and can be switched in and out of this pipeline using metadata from the ELT Framework. This accelerator includes [pre-built spark notebooks](https://github.com/bennyaustin/fabric-accelerator/wiki/05-Reusable-Spark-Notebooks) that can be used with minimal configuration changes in this pipeline. You can also add new spark notebooks and orchestrate them through the ELT Framework configuration.
 
-## [b] [Level 2 Transformation Pipelines - Silver to Gold](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/Master%20Level2%20Transform.DataPipeline)
+## [b] [Level 2 Transformation Pipelines - Silver to Gold](https://github.com/bennyaustin/fabric-accelerator/tree/ad889c7e642789eb18eccc96b72a67c3863997a8/workspace/pipeline/reusable/level2-transform/Master%20Level2%20Transform.DataPipeline)
 Level 2 transformation pipelines are reusable data factory pipelines that take data from the OneLake silver layer, and occasionally from the bronze layer, and apply custom business rules to land the data in the OneLake gold layer. The original data granularity is usually lost in this layer due to the application of business rules. Typical transformations include aggregation, consolidation, merging data from different source systems, snapshots, and star schema. Only one instance of these pipelines is needed in your data platform. Either spark notebooks or stored procedures handle the heavy-lifting business rules data transformations and can be switched in and out of this pipeline using metadata from the ELT Framework.
 
 # Utility Pipelines
 
-## [wwi-elt-framework](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/wwi-elt-framework.DataPipeline)
+## [wwi-elt-framework](https://github.com/bennyaustin/fabric-accelerator/tree/ad889c7e642789eb18eccc96b72a67c3863997a8/workspace/pipeline/elt-framework/wwi-elt-framework.DataPipeline)
 A pipeline that serves as a useful reference for populating ELT Framework metadata. In this instance preparing metadata for all tables in Wide World Importers (WWI) SQL database.
 
 |Variable|Description|Default Value|
