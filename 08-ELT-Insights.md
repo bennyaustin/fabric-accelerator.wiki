@@ -1,1 +1,1 @@
-The ELT framework utilizes an Azure SQL (Serverless) database as metadata repository. In a future release, this database will be mirrored into the Fabric workspace with real-time reporting via direct lake semantic models. Power BI will serve as the analytics layer, supported by PBI Copilot for self-service capabilities.
+The ELT framework uses a Fabric SQL database as its metadata repository. Upcoming releases will enable real-time reporting via direct lake semantic models. Power BI will act as the analytics layer, enhanced by PBI Copilot for self-service capabilities.
