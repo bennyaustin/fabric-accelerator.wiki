@@ -63,3 +63,9 @@ env:
   WIDE_WORLD_IMPORTERS_CONNECTION_ID: a0a57e51-5032-4e46-b0f0-493c9d2f51c9
 ```
 Click Run Workflow to kick-off deployment. The deployment takes about 15-20 minutes.
+
+7. **Deploy controlDB objects:** Follow the instructions in [Deploy controlDB](https://github.com/bennyaustin/fabric-accelerator/wiki/03-Metadata%E2%80%90driven-Orchestration#deploy-controldb) to deploy ELT Framework database objects.
+
+**The baseline deployment of the Fabric Accelerator is now complete.** 
+
+You can now explore the features and extend them as needed. To get a good feel of how all these hang together, it's highly recommended to take a [quick look at the accelerator](09-Exploring-the-Accelerator) before taking the plunge.
