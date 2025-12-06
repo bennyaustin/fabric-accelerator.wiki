@@ -32,16 +32,6 @@ To know more about ELT Framework, visit [ELT Framework Wiki](https://github.com/
 2. **Run the ControlDB Deployment**: The GitHub Action [bennyaustin/elt-framework/blob/main/.github/workflows/ControlDB-deployment.yml](https://github.com/bennyaustin/elt-framework/blob/main/.github/workflows/ControlDB-deployment.yml) executes the workflow to deploy controlDB objects.
 
 **Pre-Requisites** 
-* Create a blank Fabric SQL database as controlDB<sup>[1](https://learn.microsoft.com/en-us/fabric/database/sql/create)</sup>.
-* Create <sup>[2](https://learn.microsoft.com/en-us/entra/identity-platform/howto-create-service-principal-portal)</sup> or reuse an existing Service Principal. Take note of the Application (client) ID and the secret, they will be required later.
-* Grant _db_owner_ permission to the Service Principal
-```sql
-CREATE USER [<service_principal>] FROM EXTERNAL PROVIDER
-GO
-EXEC sp_addrolemember 'db_owner', [<service_principal>]
-GO
-```
-
 This GitHub Action requires the following repository secrets:
 
 1. **CLIENT_ID**: Client/Application ID of the Service Principal.
