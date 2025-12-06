@@ -42,4 +42,4 @@ This GitHub Action requires the following repository secrets:<sup>[1](https://do
 Data Source=<Fabric SQL Server>.database.fabric.microsoft.com,1433;Initial Catalog=<controlDB Name>;Multiple Active Result Sets=False;Connect Timeout=30;Encrypt=True;Trust Server Certificate=False;Authentication=Active Directory Service Principal;User Id=<Service Principal Client/Application ID>;Password=<Service Principal Secret>
 
 ```
-Now, hit the Run Workflow on GitHub action [ControlDB-deployment.yml](https://github.com/bennyaustin/elt-framework/actions/workflows/ControlDB-deployment.yml) to deploy database objects.
+Now, hit the **Run Workflow** on workflow to deploy database objects.
