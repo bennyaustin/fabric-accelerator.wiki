@@ -2,7 +2,7 @@
 
 1. **Fork the Repository:** [github.com/bennyaustin/fabric-accelerator](https://github.com/bennyaustin/fabric-accelerator/wiki/github.com/bennyaustin/fabric-accelerator)
 
-1. **Create a Service Principal:** Create or reuse an existing Service Principal. The Service Principal requires Contributor and User Access Administrator roles to the subscription. Take note of the Application (client) ID and the secret, as they will be used later <sup>[1](https://learn.microsoft.com/en-us/entra/identity-platform/howto-create-service-principal-portal)</sup>.
+1. **Create a Service Principal:** Create or reuse an existing Service Principal. The Service Principal requires Contributor and User Access Administrator roles to the subscription. Take note of the Application (client) ID, Object ID and the secret, as they will be used later <sup>[1](https://learn.microsoft.com/en-us/entra/identity-platform/howto-create-service-principal-portal)</sup>.
 
 1. **Fabric Connection to Wide World Importers:** This accelerator uses Wide World Importer database as a sample data source. 
 > * If you don't already have it, install Wide World Importers<sup>[2](https://learn.microsoft.com/en-us/sql/samples/wide-world-importers-oltp-install-configure?view=sql-server-ver16#azure-sql-database)</sup> as Azure SQL database. An S0 DTU on Standard tier with 50GB would be sufficient.
@@ -31,3 +31,34 @@
 > - **SUBSCRIPTION_ID**: ID of the Azure Subscription where the resources will be provisioned.
 > - **TENANT_ID**: ID of the Entra Tenant where the resources will be provisioned.
 
+6. **Deploy Fabric Accelerator:** From your forked repository, navigate to Actions and select the **Deploy Fabric Accelerator** workflow. Click the [deploy-fabric-accelerator.yml](https://github.com/bennyaustin/fabric-accelerator/blob/main/.github/workflows/deploy-fabric-accelerator.yml). Edit and update the following env variables:
+  > * FABRIC_CAPACITY_NAME: Name of the Fabric capacity. Specify an existing capacity or a name for a new one to be created during deployment.
+> *   FABRIC_CAPACITY_LOCATION: Fabric Capacity region
+> *   FABRIC_CAPACITY_SKU: Default is F2. Recommended F4.
+> *   FABRIC_CAPACITY_ADMIN_ID: The _Object ID_ of the Service Principal. 
+> *   RESOURCE_GROUP: Resource Group of the Fabric capacity.
+> *   WORKSPACE_NAME: Workspace where the Fabric Accelerator will be deployed.
+> *   WORKSPACE_ADMIN_ID: _Object ID_ of an Entra user or Security Group to be granted administrator rights for WOKSPACE_NAME
+> *   WORKSPACE_ADMIN_TYPE: Specify _user_ or _group_ depending on type of WORKSPACE_ADMIN_ID
+> *   FABRIC_SQL_DB_NAME: controldb-fabric-accelerator
+> *   BRONZE_LH: bronze_fabric_accelerator
+> *   SILVER_LH: silver_fabric_accelerator
+> *   GOLD_DW: gold_fabric_accelerator
+> *   WIDE_WORLD_IMPORTERS_CONNECTION_ID: a0a57e51-5032-4e46-b0f0-493c9d2f51c9
+
+```yml
+env:
+  FABRIC_CAPACITY_NAME: fabricaccelerator
+  FABRIC_CAPACITY_LOCATION: australiaeast
+  FABRIC_CAPACITY_SKU: F2
+  FABRIC_CAPACITY_ADMIN_ID: f307cb4e-10d6-440b-b3c1-6face6aca616
+  RESOURCE_GROUP: rg-fabric-accelerator
+  WORKSPACE_NAME: FabricAccelerator
+  WORKSPACE_ADMIN_ID: 688ad7c8-d7bb-4f32-884a-05601c9762a2
+  WORKSPACE_ADMIN_TYPE: user # valid values: user, group
+  FABRIC_SQL_DB_NAME: controldb-fabric-accelerator
+  BRONZE_LH: bronze_fabric_accelerator
+  SILVER_LH: silver_fabric_accelerator
+  GOLD_DW: gold_fabric_accelerator
+  WIDE_WORLD_IMPORTERS_CONNECTION_ID: a0a57e51-5032-4e46-b0f0-493c9d2f51c9
+```
