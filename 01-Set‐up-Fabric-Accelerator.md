@@ -69,3 +69,5 @@ Click Run Workflow to kick-off deployment. The job takes about 15-20 minutes to 
 **The baseline deployment of the Fabric Accelerator is now complete.** 
 
 You can now explore the features and extend them as needed. To get a good feel of how all these hang together, it's highly recommended to take a [quick look at the accelerator](09-Exploring-the-Accelerator) before taking the plunge.
+
+Check out the video for an [overview](https://youtu.be/xuCPuezUm7E) of Fabric Accelerator.
