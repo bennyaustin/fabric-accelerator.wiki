@@ -29,16 +29,15 @@ To know more about ELT Framework, visit [ELT Framework Wiki](https://github.com/
 
 1. **Fork the Repository**: [github.com/bennyaustin/elt-framework](https://github.com/bennyaustin/elt-framework).
 
-2. **Run the ControlDB Deployment**: The GitHub Action [bennyaustin/elt-framework/blob/main/.github/workflows/ControlDB-deployment.yml](https://github.com/bennyaustin/elt-framework/blob/main/.github/workflows/ControlDB-deployment.yml) executes the workflow to deploy controlDB objects.
+2. **Run the ControlDB Deployment**: The GitHub Action **ControlDB Deployment** deploys the controlDB objects.
 
-**Pre-Requisites** 
-This GitHub Action requires the following repository secrets:
+This GitHub Action requires the following repository secrets:<sup>[1](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets#creating-secrets-for-a-repository)</sup>
 
-1. **CLIENT_ID**: Client/Application ID of the Service Principal.
-1. **CLIENT_SECRET**: Service Principal Secret.
-1. **SUBSCRIPTION_ID**: Azure Subscription ID of Fabric capacity.
-1. **TENANT_ID**: Entra Tenant ID of Fabric capacity.
-1. **CONTROLDB_CONNECTIONSTRING**: controlDB connection string in service principal authentication format<sup>[3](https://learn.microsoft.com/en-us/fabric/database/sql/connect#find-sql-connection-string)</sup>.
+> 1. **CLIENT_ID**: Client/Application ID of the Service Principal.
+> 1. **CLIENT_SECRET**: Service Principal Secret.
+> 1. **SUBSCRIPTION_ID**: Azure Subscription ID of Fabric capacity.
+> 1. **TENANT_ID**: Entra Tenant ID of Fabric capacity.
+> 1. **CONTROLDB_CONNECTIONSTRING**: controlDB connection string in service principal authentication format<sup>[2](https://learn.microsoft.com/en-us/fabric/database/sql/connect#find-sql-connection-string)</sup>.
 ```
 Data Source=<Fabric SQL Server>.database.fabric.microsoft.com,1433;Initial Catalog=<controlDB Name>;Multiple Active Result Sets=False;Connect Timeout=30;Encrypt=True;Trust Server Certificate=False;Authentication=Active Directory Service Principal;User Id=<Service Principal Client/Application ID>;Password=<Service Principal Secret>
 
