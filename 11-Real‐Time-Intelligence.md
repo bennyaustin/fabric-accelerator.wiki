@@ -12,7 +12,7 @@ Fabric items created to implement [observability](https://github.com/bennyaustin
 |Fabric OneLake Events|[lh_bronze](https://github.com/bennyaustin/fabric-accelerator/tree/d32f315487a92659fcb80716505d211db81a096f/workspace/lakehouse/lh_bronze.Lakehouse) lakehouse<br>[lh_silver](https://github.com/bennyaustin/fabric-accelerator/tree/d32f315487a92659fcb80716505d211db81a096f/workspace/lakehouse/lh_silver.Lakehouse) lakehouse<br>[dw_gold](https://github.com/bennyaustin/fabric-accelerator/tree/d32f315487a92659fcb80716505d211db81a096f/workspace/warehouse/dw_gold.Warehouse/gold) datawarehouse|KQL Database [kdb_fabricEvents](https://github.com/bennyaustin/fabric-accelerator/tree/d32f315487a92659fcb80716505d211db81a096f/workspace/rti/eventhouse/kdb_fabricEvents.KQLDatabase), Kusto table **storageEvent**|
 
 ## 1.2 KQL Database [kdb_fabricEvents](https://github.com/bennyaustin/fabric-accelerator/tree/d32f315487a92659fcb80716505d211db81a096f/workspace/rti/eventhouse/kdb_fabricEvents.KQLDatabase)
-The medallion layers for this RTI workload are implemented in this KQL database, which is located in Eventhouse [eh_fabricAccelerator](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/eh_fabricAccelerator.Eventhouse). 
+The medallion layers for this RTI workload are implemented in this KQL database, which is located in Eventhouse [eh_fabricAccelerator](https://github.com/bennyaustin/fabric-accelerator/tree/d32f315487a92659fcb80716505d211db81a096f/workspace/rti/eventhouse/eh_fabricAccelerator.Eventhouse). 
 
 |Bronze (Kusto table)|Update Policy Function|Silver(Kusto table)|Gold (kusto materialized view)|
 |--------------------|---------------------|------------------|-----------------------------|
