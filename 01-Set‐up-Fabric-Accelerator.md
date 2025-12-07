@@ -62,7 +62,7 @@ env:
   GOLD_DW: gold_fabric_accelerator
   WIDE_WORLD_IMPORTERS_CONNECTION_ID: a0a57e51-5032-4e46-b0f0-493c9d2f51c9
 ```
-Click _Run Workflow_ to start the deployment. It typically completes in 15–20 minutes. After completion, go to the workspace and enable high concurrency for notebooks and pipelines running multiple notebooks.
+Click _Run Workflow_ to start the deployment. It typically completes in 15–20 minutes. After completion, go to the workspace and enable high concurrency for notebooks<sup>[5](https://learn.microsoft.com/en-us/fabric/data-engineering/configure-high-concurrency-session-notebooks)</sup> and pipelines running multiple notebooks<sup>[6](https://learn.microsoft.com/en-us/fabric/data-engineering/configure-high-concurrency-session-notebooks-in-pipelines)</sup>
 
 7. **Deploy controlDB objects:** Follow the instructions in [Deploy controlDB](https://github.com/bennyaustin/fabric-accelerator/wiki/03-Metadata%E2%80%90driven-Orchestration#deploy-controldb) to deploy ELT Framework database objects.
 
