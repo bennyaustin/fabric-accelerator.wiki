@@ -62,7 +62,7 @@ env:
   GOLD_DW: gold_fabric_accelerator
   WIDE_WORLD_IMPORTERS_CONNECTION_ID: a0a57e51-5032-4e46-b0f0-493c9d2f51c9
 ```
-Click Run Workflow to kick-off deployment. The job takes about 15-20 minutes to complete.
+Click _Run Workflow_ to start the deployment. It typically completes in 15–20 minutes. After completion, go to the workspace and enable high concurrency for notebooks and pipelines running multiple notebooks.
 
 7. **Deploy controlDB objects:** Follow the instructions in [Deploy controlDB](https://github.com/bennyaustin/fabric-accelerator/wiki/03-Metadata%E2%80%90driven-Orchestration#deploy-controldb) to deploy ELT Framework database objects.
 
