@@ -35,7 +35,7 @@
 > *   FABRIC_CAPACITY_NAME: Name of the Fabric capacity. Specify an existing capacity or provide a name for a new one to be created during deployment.
 > *   FABRIC_CAPACITY_LOCATION: Fabric Capacity region
 > *   FABRIC_CAPACITY_SKU: Default is F2. Recommended F4.
-> *   FABRIC_CAPACITY_ADMIN_ID: The _Object ID_ of the Service Principal. 
+> *   FABRIC_CAPACITY_ADMIN_ID: The _Object ID_ of the Service Principal. If using an existing Fabric capacity, add the Service Principal as Capacity Administrator
 > *   RESOURCE_GROUP: Resource Group of the Fabric capacity.
 > *   WORKSPACE_NAME: Workspace where the Fabric Accelerator will be deployed.
 > *   WORKSPACE_ADMIN_ID: _Object ID_ of an Entra user or Security Group to be granted administrator rights for WOKSPACE_NAME
