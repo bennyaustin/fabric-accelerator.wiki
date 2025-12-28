@@ -6,6 +6,8 @@ Ingestion pipelines transfer data as-is from source systems to the OneLake bronz
 ## [a] [SQL Server Ingestion Pipelines](https://github.com/bennyaustin/fabric-accelerator/tree/ad889c7e642789eb18eccc96b72a67c3863997a8/workspace/pipeline/reusable/azure-sql/Master%20ELT%20ASQL.DataPipeline)
 This generic pipeline connects to a SQL Server and ingests data from tables, views, and queries, supporting both full and delta loads. The SQL Server instance can be either cloud-based or on-premise. Data is stored in the OneLake bronze layer as parquet files. The pipeline utilizes metadata from the ELT Framework to manage source queries for both full and incremental loads, as well as file, folder, and partition management of parquet files in the OneLake bronze layer. It also creates the necessary metadata for subsequent transformation pipelines.
 
+### ![Master ELT ASQL](https://github.com/bennyaustin/fabric-accelerator/tree/dbd0ebfa8701c5ae88d568ebd1ae53950c73a19e/workspace/pipeline/reusable/azure-sql/Master%20ELT%20ASQL.DataPipeline)
+
 |Parameter|Description|Default Value|
 |---------|-----------|-------------|
 |SourceSystemName|SourceSystemName from ELT.IngestDefinition|WWI|
@@ -19,7 +21,8 @@ This generic pipeline connects to a SQL Server and ingests data from tables, vie
 |GoldWorkspaceID|Fabric Workspace Id of Gold Data Warehouse| e.g. 8d8d00a7-0e8a-4e3b-8c0e-8dcafac7adec|
 |GoldDWEndpoint|SQL end point of Gold Data Warehouse| e.g. guid.datawarehouse.fabric.microsoft.com|
 
-![Master ELT ASQL](images/pipelines/Ingest_ASQL_Table.png "Master ELT ASQL")
+![Master ELT ASQL](https://github.com/bennyaustin/fabric-accelerator/blob/dbd0ebfa8701c5ae88d568ebd1ae53950c73a19e/images/pipelines/Master_ELT_ASQL.png "Master ELT ASQL")
+
 
 ## [b] File Ingestion Pipelines
 This generic pipeline ingests data from files dropped in OneLake or any HDFS-compliant storage. This feature is planned for a future release.
