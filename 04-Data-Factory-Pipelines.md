@@ -63,6 +63,11 @@ This diagram illustrates the process flow for the Level1 Transform pipeline, whi
 ## [b] [Level 2 Transformation Pipelines - Silver to Gold](https://github.com/bennyaustin/fabric-accelerator/tree/ad889c7e642789eb18eccc96b72a67c3863997a8/workspace/pipeline/reusable/level2-transform/Master%20Level2%20Transform.DataPipeline)
 Level 2 transformation pipelines are reusable data factory pipelines that take data from the OneLake silver layer, and occasionally from the bronze layer, and apply custom business rules to land the data in the OneLake gold layer. The original data granularity is usually lost in this layer due to the application of business rules. Typical transformations include aggregation, consolidation, merging data from different source systems, snapshots, and star schema. Only one instance of these pipelines is needed in your data platform. Either spark notebooks or stored procedures handle the heavy-lifting business rules data transformations and can be switched in and out of this pipeline using metadata from the ELT Framework.
 
+As with ingestion and Level 1 transformations, Level 2 transformations are implemented using a two‑pipeline pattern:
+
+* **Master Level 2 Transform:** The parent orchestration pipeline that coordinates business rule transformations by invoking a child pipeline for each OneLake file, table, or query, promoting data from the Silver layer to the Gold layer.
+* **Level 2 Transform:** The child pipeline that applies business rule transformations from Silver to Gold layer.
+
 # Utility Pipelines
 
 ## [wwi-elt-framework](https://github.com/bennyaustin/fabric-accelerator/tree/ad889c7e642789eb18eccc96b72a67c3863997a8/workspace/pipeline/elt-framework/wwi-elt-framework.DataPipeline)
