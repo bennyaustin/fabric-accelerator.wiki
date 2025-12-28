@@ -68,6 +68,15 @@ As with ingestion and Level 1 transformations, Level 2 transformations are imple
 * **Master Level 2 Transform:** The parent orchestration pipeline that coordinates business rule transformations by invoking a child pipeline for each OneLake file, table, or query, promoting data from the Silver layer to the Gold layer.
 * **Level 2 Transform:** The child pipeline that applies business rule transformations from Silver to Gold layer.
 
+### [Master Level2 Transform Pipeline](https://github.com/bennyaustin/fabric-accelerator/tree/dbd0ebfa8701c5ae88d568ebd1ae53950c73a19e/workspace/pipeline/reusable/level2-transform/Master%20Level2%20Transform.DataPipeline)
+This diagram illustrates the process flow for the Master Level 2 Transform pipeline, which acts as the parent orchestration layer coordinating business rule transformations by invoking a child pipeline for each OneLake file, table, or query, promoting data from the Silver layer to the Gold layer.
+![Master Level2 Transform Pipeline](https://github.com/bennyaustin/fabric-accelerator/blob/dbd0ebfa8701c5ae88d568ebd1ae53950c73a19e/images/pipelines/Master_Level2_Transform.png "Master Level2 Transform Pipeline")
+
+### [Level2 Transform Pipeline](https://github.com/bennyaustin/fabric-accelerator/tree/dbd0ebfa8701c5ae88d568ebd1ae53950c73a19e/workspace/pipeline/reusable/level2-transform/Level2%20Transform.DataPipeline)
+This diagram illustrates the Level 2 Transform process flow, where the child pipeline applies business rule transformations to promote data from the Silver layer to the Gold layer.
+
+![Level2 Transform Pipeline](https://github.com/bennyaustin/fabric-accelerator/blob/dbd0ebfa8701c5ae88d568ebd1ae53950c73a19e/images/pipelines/Level2_Transform.png "Level2 Transform Pipeline")
+
 # Utility Pipelines
 
 ## [wwi-elt-framework](https://github.com/bennyaustin/fabric-accelerator/tree/ad889c7e642789eb18eccc96b72a67c3863997a8/workspace/pipeline/elt-framework/wwi-elt-framework.DataPipeline)
