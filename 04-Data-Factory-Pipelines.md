@@ -19,6 +19,8 @@ This generic pipeline connects to a SQL Server and ingests data from tables, vie
 |GoldWorkspaceID|Fabric Workspace Id of Gold Data Warehouse| e.g. 8d8d00a7-0e8a-4e3b-8c0e-8dcafac7adec|
 |GoldDWEndpoint|SQL end point of Gold Data Warehouse| e.g. guid.datawarehouse.fabric.microsoft.com|
 
+![Master ELT ASQL](images/pipelines/Ingest_ASQL_Table.png "Master ELT ASQL")
+
 ## [b] File Ingestion Pipelines
 This generic pipeline ingests data from files dropped in OneLake or any HDFS-compliant storage. This feature is planned for a future release.
 
