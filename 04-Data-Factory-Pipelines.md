@@ -10,7 +10,7 @@ Ingestion is handled through two pipelines:
 * **Master ELT ASQL:** A parent pipeline that orchestrates ingestion for a SQL Server source by invoking an inner pipeline for each table, view, or query.
 * **Ingest ASQL Table:** A pipeline responsible for ingesting individual SQL Server tables into OneLake.
 
-### [Master ELT ASQL](https://github.com/bennyaustin/fabric-accelerator/tree/dbd0ebfa8701c5ae88d568ebd1ae53950c73a19e/workspace/pipeline/reusable/azure-sql/Master%20ELT%20ASQL.DataPipeline)
+### [Master ELT ASQL Pipeline](https://github.com/bennyaustin/fabric-accelerator/tree/dbd0ebfa8701c5ae88d568ebd1ae53950c73a19e/workspace/pipeline/reusable/azure-sql/Master%20ELT%20ASQL.DataPipeline)
 This diagram illustrates the process flow for the Master ELT ASQL pipeline, which serves as the primary orchestration layer for SQL Server sources and triggers a child pipeline for each table, view, or query.
 
 ![Master ELT ASQL](https://github.com/bennyaustin/fabric-accelerator/blob/dbd0ebfa8701c5ae88d568ebd1ae53950c73a19e/images/pipelines/Master_ELT_ASQL.png "Master ELT ASQL")
@@ -28,10 +28,10 @@ This diagram illustrates the process flow for the Master ELT ASQL pipeline, whic
 |GoldWorkspaceID|Fabric Workspace Id of Gold Data Warehouse| e.g. 8d8d00a7-0e8a-4e3b-8c0e-8dcafac7adec|
 |GoldDWEndpoint|SQL end point of Gold Data Warehouse| e.g. guid.datawarehouse.fabric.microsoft.com|
 
-### [Ingest ASQL Table](https://github.com/bennyaustin/fabric-accelerator/tree/dbd0ebfa8701c5ae88d568ebd1ae53950c73a19e/workspace/pipeline/reusable/azure-sql/Ingest%20ASQL%20Table.DataPipeline)
+### [Ingest ASQL Table Pipeline](https://github.com/bennyaustin/fabric-accelerator/tree/dbd0ebfa8701c5ae88d568ebd1ae53950c73a19e/workspace/pipeline/reusable/azure-sql/Ingest%20ASQL%20Table.DataPipeline) 
 This diagram illustrates the process flow for the Ingest ASQL Table pipeline, which performs the actual ingestion of individual SQL Server tables into OneLake.
 
-![Ingest ASQL Table](https://github.com/bennyaustin/fabric-accelerator/blob/dbd0ebfa8701c5ae88d568ebd1ae53950c73a19e/images/pipelines/Ingest_ASQL_Table.png "Ingest ASQL Table")
+![Ingest ASQL Table](https://github.com/bennyaustin/fabric-accelerator/blob/dbd0ebfa8701c5ae88d568ebd1ae53950c73a19e/images/pipelines/Ingest_ASQL_Table.png  "Ingest ASQL Table")
 
 
 ## [b] File Ingestion Pipelines
