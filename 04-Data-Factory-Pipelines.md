@@ -48,6 +48,18 @@ Transformation pipelines process data from the OneLake bronze layer, cleansing, 
 ## [a] [Level 1 Transformation Pipelines - Bronze to Silver](https://github.com/bennyaustin/fabric-accelerator/tree/ad889c7e642789eb18eccc96b72a67c3863997a8/workspace/pipeline/reusable/level1-transform/Master%20Level1%20Transform.DataPipeline)
 Level 1 transformation pipelines are reusable data factory pipelines that take data from the OneLake bronze layer, cleanse, enrich, curate, and land it in the OneLake silver layer while maintaining data granularity. Only one instance of these pipelines is needed in your data platform. Spark notebooks handle the heavy-lifting data transformations and can be switched in and out of this pipeline using metadata from the ELT Framework. This accelerator includes [pre-built spark notebooks](https://github.com/bennyaustin/fabric-accelerator/wiki/05-Reusable-Spark-Notebooks) that can be used with minimal configuration changes in this pipeline. You can also add new spark notebooks and orchestrate them through the ELT Framework configuration.
 
+As with ingestion, transformations are handled through two pipelines:
+
+* **Master Level1 Transform:** A parent orchestration pipeline that coordinates transformations by invoking a child pipeline for each OneLake file, table, or query, moving data from the Bronze layer to the Silver layer.
+* **Level1 Transform:** A pipeline that performs dataset-level transformations from Bronze to Silver.
+### [Master Level1 Transform Pipeline](https://github.com/bennyaustin/fabric-accelerator/tree/dbd0ebfa8701c5ae88d568ebd1ae53950c73a19e/workspace/pipeline/reusable/level1-transform/Master%20Level1%20Transform.DataPipeline)
+This diagram illustrates the process flow for the Master Level1 Transform pipeline, which orchestrates the transformation process by triggering a child pipeline for each OneLake file, table, or query in the Bronze layer.
+![Master Level1 Transform Pipeline](https://github.com/bennyaustin/fabric-accelerator/blob/dbd0ebfa8701c5ae88d568ebd1ae53950c73a19e/images/pipelines/Master_Level1_Transform.png "Master Level1 Transform Pipeline")
+
+### [Level1 Transform Pipeline](https://github.com/bennyaustin/fabric-accelerator/tree/dbd0ebfa8701c5ae88d568ebd1ae53950c73a19e/workspace/pipeline/reusable/level1-transform/Level1%20Transform.DataPipeline)
+This diagram illustrates the process flow for the Level1 Transform pipeline, which performs dataset‑level transformations from the Bronze layer to the Silver layer.
+![Level1 Transform Pipeline](https://github.com/bennyaustin/fabric-accelerator/blob/dbd0ebfa8701c5ae88d568ebd1ae53950c73a19e/images/pipelines/Level1_Transform.png "Level1 Transform Pipeline")
+
 ## [b] [Level 2 Transformation Pipelines - Silver to Gold](https://github.com/bennyaustin/fabric-accelerator/tree/ad889c7e642789eb18eccc96b72a67c3863997a8/workspace/pipeline/reusable/level2-transform/Master%20Level2%20Transform.DataPipeline)
 Level 2 transformation pipelines are reusable data factory pipelines that take data from the OneLake silver layer, and occasionally from the bronze layer, and apply custom business rules to land the data in the OneLake gold layer. The original data granularity is usually lost in this layer due to the application of business rules. Typical transformations include aggregation, consolidation, merging data from different source systems, snapshots, and star schema. Only one instance of these pipelines is needed in your data platform. Either spark notebooks or stored procedures handle the heavy-lifting business rules data transformations and can be switched in and out of this pipeline using metadata from the ELT Framework.
 
