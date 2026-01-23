@@ -38,12 +38,9 @@ This GitHub Action requires the following repository secrets:<sup>[1](https://do
 > 1. **SUBSCRIPTION_ID**: Azure Subscription ID of Fabric capacity.
 > 1. **TENANT_ID**: Entra Tenant ID of Fabric capacity.
 > 1. **CONTROLDB_CONNECTIONSTRING**: controlDB connection string in service principal authentication format<sup>[2](https://learn.microsoft.com/en-us/fabric/database/sql/connect#find-sql-connection-string)</sup>.
-```
-Data Source=<Fabric SQL Server>.database.fabric.microsoft.com,1433;Initial Catalog=<controlDB Name>;Multiple Active Result Sets=False;Connect Timeout=30;Encrypt=True;Trust Server Certificate=False;Authentication=Active Directory Service Principal;User Id=<Service Principal Client/Application ID>;Password=<Service Principal Secret>
 
 ```
-```
-Server=tcp:<Fabric SQL Server>.database.fabric.microsoft.com,1433;Initial Catalog=<controlDB Name>;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;Authentication=Active Directory Service Principal; User Id={SERVICE PRINCIPAL CLIENT ID}; Password={SERVICE PRINCIPAL SECRET}
+Server=tcp:<Fabric SQL Server>.database.fabric.microsoft.com,1433;Initial Catalog=<controlDB Name>;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;Authentication=Active Directory Service Principal; User Id=<Service Principal Client/Application ID>; Password=<Service Principal Secret>
 ```
 
 Now, hit the **Run Workflow** on workflow to deploy database objects.
