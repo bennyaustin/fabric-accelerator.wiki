@@ -36,10 +36,13 @@ This diagram illustrates the process flow for the Ingest ASQL Table pipeline, wh
 ## [b] [MirrorDB Ingestion Pipelines](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/pipeline/reusable/mirrordb/Master%20ELT%20MirrorDB.DataPipeline)
 These generic pipelines support the Fabric Accelerator ELT framework for Mirrored Databases. Since mirroring already replicates source data into OneLake, the data effectively lands in the bronze layer, eliminating the need for a separate ingestion process.
 
-Rather than creating another copy of the data, these pipelines manage the metadata required to orchestrate downstream transformations. This includes tracking mirrored data changes through high-watermark management and generating the metadata needed to drive transformations into the silver and gold layers.
+Rather than creating another copy of the data, these pipelines manage the metadata required to orchestrate downstream transformations. This includes tracking mirrored data changes through high-watermark management and generating the metadata needed to drive transformations into the silver and gold layers. This creates a consistent ELT pattern.
 
 Aligned with Fabric's One Copy architecture, this pattern enables organizations to build governed data products directly from existing OneLake assets without re-ingestion or duplication. While initially focused on Mirrored Databases, the same approach can be extended to other OneLake-native sources, including Fabric SQL Databases, Lakehouses, Warehouses, Data Mesh domains, and OneLake Shortcuts owned and managed by other teams across the organization.
 
+Ingestion is handled through two pipelines:
+* **Master ELT ASQL:** A parent pipeline that orchestrates ingestion for a SQL Server source by invoking an inner pipeline for each table, view, or query.
+* **Ingest ASQL Table:** A pipeline responsible for ingesting individual SQL Server tables into OneLake.
 ## [c] File Ingestion Pipelines
 This generic pipeline ingests data from files dropped in OneLake or any HDFS-compliant storage. This feature is planned for a future release.
 
