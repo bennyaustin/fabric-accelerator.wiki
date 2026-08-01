@@ -33,11 +33,14 @@ This diagram illustrates the process flow for the Ingest ASQL Table pipeline, wh
 
 ![Ingest ASQL Table](https://github.com/bennyaustin/fabric-accelerator/blob/dbd0ebfa8701c5ae88d568ebd1ae53950c73a19e/images/pipelines/Ingest_ASQL_Table.png  "Ingest ASQL Table")
 
+## [b] [MirrorDB Ingestion Pipelines](https://github.com/bennyaustin/fabric-accelerator/tree/main/workspace/pipeline/reusable/mirrordb/Master%20ELT%20MirrorDB.DataPipeline)
+These generic pipelines are used to manage the ingestion of data from mirrored databases. 
+ updates the high watermark of mirrored data and creates the meatadata required for transformation the manage the metadata required to flag ingestion and subsequent transformation of the mirrored data. and as well as creates the transformation seeds the ELT for  for mirrored databases and existing OneLake-native data sources like Fabric SQL Databases, Lakehouses, Datawarehouses, Shortcuts
 
-## [b] File Ingestion Pipelines
+## [c] File Ingestion Pipelines
 This generic pipeline ingests data from files dropped in OneLake or any HDFS-compliant storage. This feature is planned for a future release.
 
-## [c] REST API Ingestion Pipelines
+## [d] REST API Ingestion Pipelines
 This generic pipeline ingests data from REST APIs, landing the data as JSON in the OneLake bronze layer. This feature is planned for a future release.
 
 ***
