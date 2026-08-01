@@ -1,0 +1,1 @@
+Metadata-Driven ELT Pattern for Mirrored Databases
