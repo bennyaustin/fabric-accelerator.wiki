@@ -1,4 +1,4 @@
-# Metadata‐Driven ELT Pattern for Mirrored Databases
+# Fabric Accelerator and Mirrored Databases
 >Ingest once, reuse everywhere. Build data products directly on OneLake without creating another copy of the data.
 
 Microsoft Fabric Mirroring provides low-cost, low-latency replication of operational data into OneLake, enabling near real-time analytics without complex ingestion pipelines. As the catalog of supported source systems continues to grow, data practitioners can increasingly adopt a OneLake-native approach, treating mirrored data as the bronze layer and focusing engineering effort on creating trusted data products.
