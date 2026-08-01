@@ -41,8 +41,9 @@ Rather than creating another copy of the data, these pipelines manage the metada
 Aligned with Fabric's One Copy architecture, this pattern enables organizations to build governed data products directly from existing OneLake assets without re-ingestion or duplication. While initially focused on Mirrored Databases, the same approach can be extended to other OneLake-native sources, including Fabric SQL Databases, Lakehouses, Warehouses, Data Mesh domains, and OneLake Shortcuts owned and managed by other teams across the organization.
 
 Ingestion is handled through two pipelines:
-* **Master ELT ASQL:** A parent pipeline that orchestrates ingestion for a SQL Server source by invoking an inner pipeline for each table, view, or query.
-* **Ingest ASQL Table:** A pipeline responsible for ingesting individual SQL Server tables into OneLake.
+* **Master ELT MirrorDB:** A parent pipeline that orchestrates a Mirror database source by invoking an inner pipeline for each table.
+* **Ingest MirrorDB Table:** A pipeline responsible for managing the ELT metadata for individual Mirror database tables.
+
 ## [c] File Ingestion Pipelines
 This generic pipeline ingests data from files dropped in OneLake or any HDFS-compliant storage. This feature is planned for a future release.
 
