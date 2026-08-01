@@ -6,6 +6,7 @@
 * [Cold Path](https://github.com/bennyaustin/fabric-accelerator/wiki/02-Architecture#cold-path)
 ### Metadata-driven Orchestration
 * [ELT Framework](https://github.com/bennyaustin/fabric-accelerator/wiki/03-Metadata%E2%80%90driven-Orchestration)
+* [Metadata‐Driven ELT for Mirrored Databases](https://github.com/bennyaustin/fabric-accelerator/wiki/12-Metadata%E2%80%90Driven-ELT-Pattern-for-Mirrored-Databases)
 ### Reusable Fabric Items
 * [Reusable Data Factory Pipelines](https://github.com/bennyaustin/fabric-accelerator/wiki/04-Data-Factory-Pipelines)
 * [Reusable Spark Notebooks](https://github.com/bennyaustin/fabric-accelerator/wiki/05-Spark-Notebooks)
