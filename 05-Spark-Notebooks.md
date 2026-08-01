@@ -26,7 +26,8 @@ Supported functions include:
 - **insertDelta**: Inserts a dataframe into a Lakehouse table as an append or overwrite. If the table doesn't already exist, a new one is created with the schema of the dataframe.
 - **upsertDelta**: Inserts or updates a dataframe in a Lakehouse table. Inserts new records and updates existing records if the version is newer than the existing one.
 - **getHighWaterMark**: Retrieves High Watermark from a Lakehouse table for a given date range
-- **optimizeDelta**: Compacts small files and removes unused files beyond the default retention period for a Delta table.
+- **optimizeDelta**: Compacts small files, reorgs and removes unused files beyond the default retention period for a Delta table.
+- **readMirrorDBTable**: Reads from a mirrored DB table
 
 
 # entra-functions
