@@ -29,6 +29,7 @@ Aligned with Fabric's **One Copy** architecture, this pattern enables organizati
   * Sales.Orders
 * Fabric Connection **<WORKSPACE_NAME>-WWI-mirror** pointing to the mirrored database WideWorldImporters-mirror
 * Pipelines - **Master ELT MirrorDB** and **Ingest MirrorDB Table**. These pipelines [manage ELT metadata](https://github.com/bennyaustin/fabric-accelerator/wiki/04-Data-Factory-Pipelines#b-mirrordb-ingestion-pipelines) and do not re-ingest the data 
+* ELT Metadata for this mirrored database is created during the initial setup. It is available in controlDB tables **ELT.IngestDefinition, ELT.L1TransformDefinition, ELT.L2TransformDefinition** as SourceSystemName=**'WWI-mirror'**
 
 
 
