@@ -16,7 +16,20 @@ Aligned with Fabric's **One Copy** architecture, this pattern enables organizati
 * Provides a consistent metadata-driven approach regardless of data origin
 
 ## Fabric Accelerator Implementation for Mirrored Databases
-1. This accelerator uses the publicly available **[Wide World Importers](https://learn.microsoft.com/en-us/sql/samples/wide-world-importers-oltp-install-configure?view=sql-server-ver17#azure-sql-database)** Azure SQL Database as the source for Fabric Mirroring. Ensure the database meets the [pre-requisites](https://learn.microsoft.com/en-us/fabric/mirroring/azure-sql-database-tutorial), including the required compute tier for mirroring. Once deployed, follow the [set-up guide](https://github.com/bennyaustin/fabric-accelerator/wiki/01-Set%E2%80%90up-Fabric-Accelerator) to complete the configuration and deployment.
+1. This accelerator uses the publicly available **[Wide World Importers](https://learn.microsoft.com/en-us/sql/samples/wide-world-importers-oltp-install-configure?view=sql-server-ver17#azure-sql-database)** Azure SQL Database as the source for Fabric Mirroring. Deploy in your Azure tenant and ensure the database meets the [pre-requisites](https://learn.microsoft.com/en-us/fabric/mirroring/azure-sql-database-tutorial), including the required compute tier for mirroring. Once deployed, follow the [set-up guide](https://github.com/bennyaustin/fabric-accelerator/wiki/01-Set%E2%80%90up-Fabric-Accelerator) to complete the configuration and deployment.
+1. The setup deploys the following Fabric items
+* WideWorldImporters-mirror database in mirror folder of your workspace. 
+* The deployment initializes and starts the mirroring. It will create 3 schemas - Application, Purchasing and Sales and the following tables
+  * Application.PaymentMethods
+  * Application.People
+  * Application.TransactionTypes
+  * Purchasing.PurchaseOrders
+  * Purchasing.SupplierTransactions
+  * Sales.CustomerTransactions
+  * Sales.Orders
+
+Fabric Connection <WORKSPACE_NAME>-WWI-mirror pointing to the mirrored database WideWorldImporters-mirror
+
 
 
 
