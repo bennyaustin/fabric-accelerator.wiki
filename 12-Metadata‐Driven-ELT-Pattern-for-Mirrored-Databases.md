@@ -35,6 +35,15 @@ Aligned with Fabric's **One Copy** architecture, this pattern enables organizati
 3. Ensure the mirroring is running. It takes few minutes for the data to be mirrored to OneLake. If any issues, check the [troubleshooting guide](https://learn.microsoft.com/en-us/fabric/mirroring/azure-sql-database-troubleshoot) first. There is a known issue highlighted in the troubleshooting guide that impacts API/CI-CD based deployments like Fabric Accelerator that needs to remediated manually for now. In the section [T-SQL queries for troubleshooting](https://learn.microsoft.com/en-us/fabric/mirroring/azure-sql-database-troubleshoot#t-sql-queries-for-troubleshooting), point 4 is relevant here. Grant Read, Write permissions to Azure SQL Managed Identity manually
 ![Manage Permission](https://github.com/bennyaustin/fabric-accelerator/blob/main/images/mirroring/Manage%20Permissions.png "Manage Permission")
 
+4. Run the ELT Pipelines with appropriate parameters- [Master ELT MirrorDB](https://github.com/bennyaustin/fabric-accelerator/wiki/04-Data-Factory-Pipelines#b-mirrordb-ingestion-pipelines), [Master Level1 Transform](https://github.com/bennyaustin/fabric-accelerator/wiki/04-Data-Factory-Pipelines#a-level-1-transformation-pipelines---bronze-to-silver) and [Master Level2 Transform](https://github.com/bennyaustin/fabric-accelerator/wiki/04-Data-Factory-Pipelines#a-level-1-transformation-pipelines---bronze-to-silver)
+5. Validate the result
+Confirm that:
+- Mirrored source data is accessible.
+- The expected Silver Delta tables are populated.
+- ELT control tables contain successful instances.
+- Gold snapshot tables are populated.
+- Pipeline and notebook events appear in the observability experience.
+
 
 
 
