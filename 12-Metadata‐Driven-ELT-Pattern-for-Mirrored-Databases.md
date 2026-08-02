@@ -16,5 +16,9 @@ Aligned with Fabric's **One Copy** architecture, this pattern enables organizati
 * Provides a consistent metadata-driven approach regardless of data origin
 
 ## Fabric Accelerator Implementation for Mirrored Databases
+This accelerator uses the publicly available **[Wide World Importers](https://learn.microsoft.com/en-us/sql/samples/wide-world-importers-oltp-install-configure?view=sql-server-ver17#azure-sql-database)** Azure SQL Database as the source for Fabric Mirroring. Ensure the database meets the [pre-requisites](https://learn.microsoft.com/en-us/fabric/mirroring/azure-sql-database-tutorial), including the required compute tier for mirroring.
+
+Once deployed, follow the [set-up guide](https://github.com/bennyaustin/fabric-accelerator/wiki/01-Set%E2%80%90up-Fabric-Accelerator) to complete the configuration and deployment.
+
 This Accelerator uses the publicly available Azure SQL database Wide World Importers as mirroring data source. Make sure this database meets the mirroring [pre-requisites](https://learn.microsoft.com/en-us/fabric/mirroring/azure-sql-database-tutorial) including compute tier requirements for mirroring. Once you have the Wide World Importers, follow the [setup guide](https://github.com/bennyaustin/fabric-accelerator/wiki/01-Set%E2%80%90up-Fabric-Accelerator) to complete the deployment.
 
