@@ -51,17 +51,11 @@ This implementation showcases the **OneLake-Native ELT Pattern** using Microsoft
 
 ## 1. Deploy the Mirroring Source
 
-This accelerator uses the **Wide World Importers** Azure SQL Database as the source for Fabric Mirroring.
+This accelerator uses the **[Wide World Importers](https://learn.microsoft.com/en-us/sql/samples/wide-world-importers-oltp-install-configure?view=sql-server-ver17#azure-sql-database)** Azure SQL Database as the source for Fabric Mirroring.
 
 - Deploy Wide World Importers in your Azure subscription.
-- Ensure the database meets the Fabric Mirroring prerequisites, including compute tier requirements.
-- Complete the Fabric Accelerator deployment by following the https://github.com/bennyaustin/fabric-accelerator/wiki/01-Set%E2%80%90up-Fabric-Accelerator.
-
-### References
-- [Wide World Importers](https://learn.microsoft.com/en-us/sql/samples/wide-world-importers-oltp-install-configure?view=sql-server-ver17#azure-sql-database)
-- https://learn.microsoft.com/en-us/fabric/mirroring/azure-sql-database-tutorial
-
----
+- Ensure the database meets the Fabric Mirroring [prerequisites](https://learn.microsoft.com/en-us/fabric/mirroring/azure-sql-database-tutorial), including compute tier requirements.
+- Complete the Fabric Accelerator deployment by following the [set-up guide](https://github.com/bennyaustin/fabric-accelerator/wiki/01-Set%E2%80%90up-Fabric-Accelerator)
 
 ## 2. Deployed Fabric Assets
 
@@ -142,16 +136,9 @@ https://github.com/bennyaustin/fabric-accelerator/blob/main/images/mirroring/Man
 
 Execute the pipelines in the following order:
 
-1. **Master ELT MirrorDB**
-2. **Master Level1 Transform** (Bronze → Silver)
+1. **[Master ELT MirrorDB](https://github.com/bennyaustin/fabric-accelerator/wiki/04-Data-Factory-Pipelines#b-mirrordb-ingestion-pipelines)**
+2. **[Master Level1 Transform](https://github.com/bennyaustin/fabric-accelerator/wiki/04-Data-Factory-Pipelines#a-level-1-transformation-pipelines---bronze-to-silver)** (Bronze → Silver)
 3. **Master Level2 Transform** (Silver → Gold)
-
-### References
-
-- [MirrorDB ELT Pipelines](https://github.com/bennyaustin/fabric-accelerator/wiki/04-Data-Factory-Pipelines#b-mirrordb-ingestion-pipelines)
-- [Level 1 Transformation Pipelines](https://github.com/bennyaustin/fabric-accelerator/wiki/04-Data-Factory-Pipelines#a-level-1-transformation-pipelines---bronze-to-silver)
-
----
 
 ## 5. Validate Results
 
