@@ -22,6 +22,7 @@
 > 1. Developer settings: Service principals can call Fabric public APIs
 > 1. Admin API settings: Service principals can access read-only admin APIs
 > 1. Admin API settings: Service principals can access admin APIs used for updates
+> 1. OneLake settings: Users can access data stored in OneLake with apps external to Fabric (mirroring requirement)
 
 5. **GitHub Repository Secrets:** In your forked repository, create the following repository secrets: <sup>[4](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets#creating-secrets-for-a-repository)</sup>
 
