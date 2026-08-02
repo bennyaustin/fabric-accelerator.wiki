@@ -31,7 +31,7 @@ Aligned with Fabric's **One Copy** architecture, this pattern enables organizati
   * Pipelines - **Master ELT MirrorDB** and **Ingest MirrorDB Table**. These pipelines [manage ELT metadata](https://github.com/bennyaustin/fabric-accelerator/wiki/04-Data-Factory-Pipelines#b-mirrordb-ingestion-pipelines) and do not re-ingest the data 
   * ELT Metadata for this mirrored database is created during the initial setup. The metadata is available in controlDB tables **ELT.IngestDefinition, ELT.L1TransformDefinition, ELT.L2TransformDefinition** identified by SourceSystemName=**'WWI-mirror'**. **Please note you will need to update the ELT.L1TransformDefinition table and column ComputeName to the item id of your L1Transform-Generic-Fabric notebook** before running the pipelines.
 
-1. Ensure the mirroring is running and bringing in data. It takes few minutes for the data to be mirrored to OneLake. If any issues, check the [troubleshooting guide](https://learn.microsoft.com/en-us/fabric/mirroring/azure-sql-database-troubleshoot) first
+3. Ensure the mirroring is running. It takes few minutes for the data to be mirrored to OneLake. If any issues, check the [troubleshooting guide](https://learn.microsoft.com/en-us/fabric/mirroring/azure-sql-database-troubleshoot) first. There is a known issue highlighted in the troubleshooting guide that impacts API/CI-CD based deployments like Fabric Accelerator that needs to remediated manually for now. In the section [T-SQL queries for troubleshooting](https://learn.microsoft.com/en-us/fabric/mirroring/azure-sql-database-troubleshoot#t-sql-queries-for-troubleshooting), point 4 is relevant here. Grant Read, Write permissions to Azure SQL Managed Identity manually
 
 
 
